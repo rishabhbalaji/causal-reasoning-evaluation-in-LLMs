@@ -1,0 +1,8 @@
+Provide a direct answer to the question using only the information explicitly stated in the question.
+Do not introduce additional assumptions.
+Do not explain your reasoning unless the question explicitly requests explanation.
+
+Question:
+{{question}}
+
+Answer:

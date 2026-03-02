@@ -1,0 +1,8 @@
+Provide a direct answer to the question using only the information given.
+Treat the question as fully self-contained. Do not assume prior context. Do not assume prior context.
+Do not explain your reasoning unless the question explicitly requests explanation.
+
+Question:
+{{question}}
+
+Answer:
