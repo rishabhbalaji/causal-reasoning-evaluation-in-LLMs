@@ -1,0 +1,12 @@
+Commands to run for docker
+
+1. docker run -it --rm \
+  --gpus all \
+  --name llama-dev \
+  -v $(pwd):/workspace \
+  llama-assurance:cuda13.1
+
+2. source .venv/bin/activate
+
+3.
+python run_experiment.py configs/experiments/aviation_qa_llama32_3b_q4km_q001_v1.yaml

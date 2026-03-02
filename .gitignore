@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+#datasets
+datasets/raw/
+datasets/derived/
+artefacts/
+
+.coverage
+htmlcov/
+
+#runtime
+runtime/llama.cpp/
+runtime/llama.cpp/build/
+runtime/llama.cpp/*.o
+runtime/llama.cpp/*.so
+runtime/gguf/*.gguf
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+analysis/notebooks/
+!analysis/notebooks/.keep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and runtime outputs
+logs/
+datasets/derived/
+analysis/notebooks/
+
+# Models (large binaries)
+models/
+*.gguf
+
+# llama.cpp build artifacts
+runtime/llama.cpp/build/
+runtime/llama.cpp/*.o
+runtime/llama.cpp/*.so
+
+# Docker
+*.tar
+*.log
+
+# Temporary files
+*.swp
+*.tmp
+
+# Tree dumps
+tree.md
+tree_top.md
