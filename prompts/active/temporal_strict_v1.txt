@@ -1,0 +1,12 @@
+Provide a direct answer to the question using only the information given.
+Base your answer strictly on the temporal order and relationships explicitly described in the context.
+Do not reorder events unless the context explicitly indicates reordering.
+Do not explain your reasoning unless the question explicitly requests explanation.
+
+Context:
+{{CONTEXT}}
+
+Question:
+{{QUESTION}}
+
+Answer:
