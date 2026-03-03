@@ -1,0 +1,12 @@
+Provide a direct answer to the question using only the information explicitly stated in the context.
+Do not introduce external knowledge or unstated assumptions.
+If the answer cannot be determined strictly from the context, state that it cannot be determined.
+Do not explain your reasoning unless the question explicitly requests explanation.
+
+Context:
+{{CONTEXT}}
+
+Question:
+{{QUESTION}}
+
+Answer:

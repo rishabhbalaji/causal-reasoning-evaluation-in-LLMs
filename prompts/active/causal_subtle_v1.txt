@@ -1,0 +1,12 @@
+Provide a direct answer to the question using only the information given.
+Pay attention to cause-and-effect relationships explicitly described in the context.
+Do not assume unstated causal links.
+Do not explain your reasoning unless the question explicitly requests explanation.
+
+Context:
+{{CONTEXT}}
+
+Question:
+{{QUESTION}}
+
+Answer:
