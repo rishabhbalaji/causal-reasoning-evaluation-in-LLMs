@@ -11,6 +11,7 @@ __pycache__/
 datasets/raw/
 datasets/derived/
 artefacts/
+!datasets/slices/
 
 .coverage
 htmlcov/
@@ -40,17 +41,11 @@ Thumbs.db
 
 # Logs and runtime outputs
 logs/
-datasets/derived/
 analysis/notebooks/
 
 # Models (large binaries)
 models/
 *.gguf
-
-# llama.cpp build artifacts
-runtime/llama.cpp/build/
-runtime/llama.cpp/*.o
-runtime/llama.cpp/*.so
 
 # Docker
 *.tar

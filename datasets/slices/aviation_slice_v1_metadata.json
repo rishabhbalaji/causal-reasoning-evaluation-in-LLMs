@@ -1,0 +1,9 @@
+{
+  "slice_name": "aviation_slice_v1",
+  "seed": 42,
+  "slice_size": 50,
+  "dataset_path": "datasets/raw/aviation_qa_v1.1.json",
+  "dataset_sha256": "a709d854944f5dea09a6417a18e86275d03024129b1df8c0f7e574cfb2631ca0",
+  "slice_sha256": "0a598f2e853eb0c8ca1fcb700d19eef04fc481254dd1b277814e54c4bcc0aa06",
+  "total_unique_pairs": 309744
+}
