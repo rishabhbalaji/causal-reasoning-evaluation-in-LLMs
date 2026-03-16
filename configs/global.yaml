@@ -5,6 +5,7 @@ study:
   version: "v1.0.0"
 
 runtime:
+  n_gpu_layers: 99
   llama_cpp_binary: runtime/llama.cpp/build/bin/llama-completion
   timeout_seconds: 300
   threads: 8
@@ -12,8 +13,8 @@ runtime:
 sampling:
   seed: 42
   temperature: 0.0
-  top_p: 1.0
+  top_p: 1
   top_k: 1
   repeat_penalty: 1.0
   max_tokens: 512
-  ctx_size: 4096
+  ctx_size: 16384

@@ -34,6 +34,7 @@ env/
 .ipynb_checkpoints/
 analysis/notebooks/
 !analysis/notebooks/.keep
+!analysis/notebooks/aviation_dataset_audit.ipynb
 
 # OS
 .DS_Store

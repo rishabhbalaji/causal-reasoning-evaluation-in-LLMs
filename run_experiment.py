@@ -40,10 +40,11 @@ def build_config(
         experiment_name=experiment_yaml["experiment_name"],
 
         dataset_path=project_root / data_cfg["derived_question_path"],
-
         derived_question_path=project_root / data_cfg["derived_question_path"],
 
         template_path=project_root / prompt_cfg["template_path"],
+
+        active_prompt_root=project_root / "prompts" / "active",
 
         model_file_path=project_root / model_cfg["file"],
 
@@ -54,9 +55,10 @@ def build_config(
         threads=runtime_cfg["threads"],
         timeout_seconds=runtime_cfg["timeout_seconds"],
 
+        n_gpu_layers=runtime_cfg.get("n_gpu_layers", 0),
+
         log_output_path=project_root / logging_cfg["output_dir"],
     )
-
 
 def main():
 

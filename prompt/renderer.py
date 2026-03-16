@@ -6,10 +6,6 @@ def render_prompt(
     context: str,
     question: str,
 ) -> str:
-    """
-    Deterministic placeholder substitution.
-    No stripping, no normalization.
-    """
 
     rendered = template.replace(CONTEXT_TOKEN, context)
     rendered = rendered.replace(QUESTION_TOKEN, question)

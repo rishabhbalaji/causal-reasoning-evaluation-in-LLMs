@@ -1,16 +1,18 @@
 # Base image: pinned CUDA + OS
-FROM nvidia/cuda:13.1.1-cudnn-devel-ubuntu24.04
+FROM nvidia/cuda:12.6.3-cudnn-devel-ubuntu24.04
 
 # Prevent interactive prompts
 ENV DEBIAN_FRONTEND=noninteractive
 
-# System dependencies
+# System dependencies (all in one layer)
 RUN apt-get update && apt-get install -y \
     git \
     build-essential \
     cmake \
     python3 \
+    python3-dev \
     python3-pip \
+    python3-venv \
     curl \
     ca-certificates \
     && rm -rf /var/lib/apt/lists/*
@@ -18,21 +20,16 @@ RUN apt-get update && apt-get install -y \
 # Set workspace
 WORKDIR /workspace
 
-# Create a dedicated Python virtual environment
-RUN apt-get update && apt-get install -y \
-    python3-venv \
-    && rm -rf /var/lib/apt/lists/*
-
-# Create venv
+# Create venv and activate for all subsequent RUN/CMD
 RUN python3 -m venv /opt/venv
-
-# Activate venv and install Python deps
 ENV PATH="/opt/venv/bin:$PATH"
 
+# Install Python deps
 RUN pip install --no-cache-dir \
     numpy \
     pandas \
-    tqdm
+    tqdm \
+    pyyaml
 
 # Default command (override later)
 CMD ["/bin/bash"]
