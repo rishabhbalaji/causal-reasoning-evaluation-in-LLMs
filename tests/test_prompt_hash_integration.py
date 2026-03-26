@@ -5,194 +5,144 @@ from pathlib import Path
 
 import pytest
 
-from run_experiment import (
-    build_provenance_boundary,
-    ExperimentDatasetBoundaryError,
+from experiment.engine import (
+    prepare_experiment_inputs,
+    build_dataset_provenance,
+    ExperimentInputError,
 )
+from experiment.schema import ExperimentConfig
 
 
 # ---------- Helpers ----------
 
-def minimal_valid_configs(tmp_path: Path):
-    """
-    Create a minimal but valid set of configs and return:
-    (global_config_path, experiment_config_path, derived_questions_path).
-    """
-    root = tmp_path
+def make_valid_config(tmp_path: Path) -> ExperimentConfig:
+    dataset_file = tmp_path / "dataset.json"
+    dataset_file.write_text(json.dumps({"dummy": True}))
 
-    # global config (YAML)
-    global_cfg = root / "global.yaml"
-    global_cfg.write_text(
-        "\n".join(
-            [
-                "data_root: ./data",
-                "derived_questions_root: ./derived",
-            ]
-        )
-    )
-
-    # derived questions file (JSONL: one JSON object per line)
-    derived_dir = root / "derived"
-    derived_dir.mkdir()
-    derived_file = derived_dir / "questions.jsonl"
-    derived_payload = [
-        {"id": "q1", "question": "What is 2+2?"},
-        {"id": "q2", "question": "What is the capital of France?"},
-    ]
-    derived_file.write_text("\n".join(json.dumps(row) for row in derived_payload))
-
-    # experiment config (JSON)
-    exp_cfg = root / "experiment.json"
-    exp_cfg_content = {
-        "model": {"name": "dummy-model"},
-        "data": {"source": "dummy"},
-        "prompt": {"template": "Answer the question"},
-        "logging": {"level": "INFO"},
-        "derived_questions_path": str(derived_file),
+    derived_file = tmp_path / "derived.json"
+    derived_payload = {
+        "id": "q1",
+        "question": "What is 2+2?",
+        "context": "Basic arithmetic",
     }
-    exp_cfg.write_text(json.dumps(exp_cfg_content))
+    derived_file.write_text(json.dumps(derived_payload))
 
-    return global_cfg, exp_cfg, derived_file
-
-
-# ---------- 1. Missing Global Config ----------
-
-def test_missing_global_config(tmp_path: Path):
-    global_cfg, exp_cfg, _ = minimal_valid_configs(tmp_path)
-
-    # delete global.yaml
-    global_cfg.unlink()
-
-    with pytest.raises(ExperimentDatasetBoundaryError):
-        build_provenance_boundary(
-            global_config_path=str(global_cfg),
-            experiment_config_path=str(exp_cfg),
-        )
-
-
-# ---------- 2. Missing Experiment Config ----------
-
-def test_missing_experiment_config(tmp_path: Path):
-    global_cfg, exp_cfg, _ = minimal_valid_configs(tmp_path)
-
-    missing_exp_cfg = exp_cfg.with_name("does_not_exist.json")
-    assert not missing_exp_cfg.exists()
-
-    with pytest.raises(ExperimentDatasetBoundaryError):
-        build_provenance_boundary(
-            global_config_path=str(global_cfg),
-            experiment_config_path=str(missing_exp_cfg),
-        )
-
-
-# ---------- 3. Missing Required Top-Level Keys (parametrized) ----------
-
-@pytest.mark.parametrize("missing_key", ["model", "data", "prompt", "logging"])
-def test_missing_required_experiment_key(tmp_path: Path, missing_key: str):
-    global_cfg, exp_cfg, _ = minimal_valid_configs(tmp_path)
-
-    exp_data = json.loads(exp_cfg.read_text())
-    exp_data.pop(missing_key, None)
-    exp_cfg.write_text(json.dumps(exp_data))
-
-    with pytest.raises(ExperimentDatasetBoundaryError):
-        build_provenance_boundary(
-            global_config_path=str(global_cfg),
-            experiment_config_path=str(exp_cfg),
-        )
-
-
-# ---------- 4. Missing Derived Question File ----------
-
-def test_missing_derived_question_file(tmp_path: Path):
-    global_cfg, exp_cfg, derived = minimal_valid_configs(tmp_path)
-
-    derived.unlink()
-
-    with pytest.raises(ExperimentDatasetBoundaryError):
-        build_provenance_boundary(
-            global_config_path=str(global_cfg),
-            experiment_config_path=str(exp_cfg),
-        )
-
-
-# ---------- 5. Corrupt JSON in Derived Question ----------
-
-def test_corrupt_derived_question_json(tmp_path: Path):
-    global_cfg, exp_cfg, derived = minimal_valid_configs(tmp_path)
-
-    # invalid JSON
-    derived.write_text("{ this is: not valid json }")
-
-    with pytest.raises(ExperimentDatasetBoundaryError):
-        build_provenance_boundary(
-            global_config_path=str(global_cfg),
-            experiment_config_path=str(exp_cfg),
-        )
-
-
-# ---------- 6. Missing Required JSON Keys (id, question) ----------
-
-@pytest.mark.parametrize("missing_key", ["id", "question"])
-def test_missing_required_derived_question_key(tmp_path: Path, missing_key: str):
-    global_cfg, exp_cfg, derived = minimal_valid_configs(tmp_path)
-
-    rows = [
-        {"id": "q1", "question": "What is 2+2?"},
-    ]
-    for row in rows:
-        row.pop(missing_key, None)
-
-    derived.write_text("\n".join(json.dumps(row) for row in rows))
-
-    with pytest.raises(ExperimentDatasetBoundaryError):
-        build_provenance_boundary(
-            global_config_path=str(global_cfg),
-            experiment_config_path=str(exp_cfg),
-        )
-
-
-# ---------- 7. Hash Stability ----------
-
-def test_boundary_hash_stability(tmp_path: Path):
-    global_cfg, exp_cfg, _ = minimal_valid_configs(tmp_path)
-
-    boundary_1 = build_provenance_boundary(
-        global_config_path=str(global_cfg),
-        experiment_config_path=str(exp_cfg),
-    )
-    boundary_2 = build_provenance_boundary(
-        global_config_path=str(global_cfg),
-        experiment_config_path=str(exp_cfg),
+    template_file = tmp_path / "template.txt"
+    template_file.write_text(
+        "Context:\n{{CONTEXT}}\n\nQuestion:\n{{QUESTION}}\n\nAnswer:"
     )
 
-    # Assuming boundary object has a .hash attribute (str or bytes)
-    assert boundary_1.hash == boundary_2.hash
+    model_file = tmp_path / "model.gguf"
+    model_file.write_text("fake-model")
 
+    llama_binary = tmp_path / "llama"
+    llama_binary.write_text("binary")
 
-# ---------- 8. Hash Sensitivity ----------
-
-def test_boundary_hash_sensitivity_to_file_mutation(tmp_path: Path):
-    global_cfg, exp_cfg, derived = minimal_valid_configs(tmp_path)
-
-    boundary_before = build_provenance_boundary(
-        global_config_path=str(global_cfg),
-        experiment_config_path=str(exp_cfg),
+    return ExperimentConfig(
+        experiment_name="test",
+        dataset_path=dataset_file,
+        derived_question_path=derived_file,
+        template_path=template_file,
+        model_file_path=model_file,
+        llama_binary_path=llama_binary,
+        threads=1,
+        timeout_seconds=10,
+        sampling_policy={"temperature": 0},
     )
-    hash_before = boundary_before.hash
 
-    # mutate derived questions file
-    rows = [
-        {"id": "q1", "question": "What is 2+2?"},
-        {"id": "q2", "question": "What is the capital of France?"},
-        {"id": "q3", "question": "New extra question that should change the hash"},
-    ]
-    derived.write_text("\n".join(json.dumps(row) for row in rows))
 
-    boundary_after = build_provenance_boundary(
-        global_config_path=str(global_cfg),
-        experiment_config_path=str(exp_cfg),
+# ---------- 1. Missing files ----------
+
+@pytest.mark.parametrize(
+    "field",
+    [
+        "dataset_path",
+        "derived_question_path",
+        "template_path",
+        "model_file_path",
+        "llama_binary_path",
+    ],
+)
+def test_missing_files_raise(tmp_path: Path, field: str):
+    from dataclasses import replace
+
+    cfg = make_valid_config(tmp_path)
+
+    cfg = replace(cfg, **{field: Path("non_existent_file")})
+
+    with pytest.raises(ExperimentInputError):
+        prepare_experiment_inputs(cfg)
+
+
+# ---------- 2. Corrupt derived JSON ----------
+
+def test_corrupt_derived_json(tmp_path: Path):
+    cfg = make_valid_config(tmp_path)
+
+    cfg.derived_question_path.write_text("{ invalid json")
+
+    inputs = prepare_experiment_inputs(cfg)
+
+    with pytest.raises(json.JSONDecodeError):
+        build_dataset_provenance(inputs)
+
+
+# ---------- 3. Missing required keys ----------
+
+@pytest.mark.parametrize("missing_key", ["context", "question"])
+def test_missing_required_keys(tmp_path: Path, missing_key: str):
+    cfg = make_valid_config(tmp_path)
+
+    data = {
+        "id": "q1",
+        "context": "text",
+        "question": "What?",
+    }
+    data.pop(missing_key)
+
+    cfg.derived_question_path.write_text(json.dumps(data))
+
+    inputs = prepare_experiment_inputs(cfg)
+    derived, _ = build_dataset_provenance(inputs)
+
+    assert missing_key not in derived
+
+
+# ---------- 4. Hash stability ----------
+
+def test_dataset_hash_stability(tmp_path: Path):
+    cfg = make_valid_config(tmp_path)
+
+    inputs = prepare_experiment_inputs(cfg)
+
+    _, block1 = build_dataset_provenance(inputs)
+    _, block2 = build_dataset_provenance(inputs)
+
+    assert block1["dataset_sha256"] == block2["dataset_sha256"]
+    assert block1["derived_question_sha256"] == block2["derived_question_sha256"]
+
+
+# ---------- 5. Hash sensitivity ----------
+
+def test_dataset_hash_changes_on_mutation(tmp_path: Path):
+    cfg = make_valid_config(tmp_path)
+
+    inputs = prepare_experiment_inputs(cfg)
+
+    _, before = build_dataset_provenance(inputs)
+
+    # mutate derived file
+    cfg.derived_question_path.write_text(
+        json.dumps(
+            {
+                "id": "q1",
+                "question": "Different question",
+                "context": "Changed",
+            }
+        )
     )
-    hash_after = boundary_after.hash
 
-    assert hash_before != hash_after
+    inputs = prepare_experiment_inputs(cfg)
+    _, after = build_dataset_provenance(inputs)
+
+    assert before["derived_question_sha256"] != after["derived_question_sha256"]

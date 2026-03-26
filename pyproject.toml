@@ -8,6 +8,5 @@ version = "0.1.0"
 description = "Causal reasoning evaluation instrument"
 requires-python = ">=3.12"
 
-[tool.setuptools.packages.find]
-where = ["."]
-include = ["extraction*", "prompt*"]
+[tool.setuptools]
+packages = ["experiment", "prompt", "extraction"]
