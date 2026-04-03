@@ -58,4 +58,6 @@ models/
 
 # Tree dumps
 tree.md
-tree_top.md
+tree_top.mdoutput.md
+output.txt
+summary.md
