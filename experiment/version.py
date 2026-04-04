@@ -1,1 +1,2 @@
+#version.py
 ORCHESTRATOR_VERSION = "1.0.0"
