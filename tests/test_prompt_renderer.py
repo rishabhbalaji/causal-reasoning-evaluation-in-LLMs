@@ -108,3 +108,15 @@ def test_template_inside_root_accepted(tmp_path: Path):
 
     assert "{{CONTEXT}}" in template_str
     assert "{{QUESTION}}" in template_str
+
+def test_renderer_substitutes_given_info():
+    template = "Given info:\n{{GIVEN_INFO}}\nQuestion:\n{{QUESTION}}"
+    given_info = "Some fact."
+    question = "Why?"
+
+    rendered = render_prompt(template, given_info=given_info, question=question)
+
+    assert "Some fact." in rendered
+    assert "Why?" in rendered
+    assert "{{GIVEN_INFO}}" not in rendered
+    assert "{{QUESTION}}" not in rendered
