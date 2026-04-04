@@ -23,9 +23,8 @@ class ExperimentConfig:
     threads: int
     timeout_seconds: int
 
-    # -------------------------
-    # Optional / defaults
-    # -------------------------
+    dataset_type: str  # "aviation" | "copa" | "causalbench" | "counterbench"
+
     active_prompt_root: Path = field(default_factory=lambda: Path("."))
     log_output_path: Path = field(default_factory=lambda: Path("logs/output.log"))
     n_gpu_layers: int = 99

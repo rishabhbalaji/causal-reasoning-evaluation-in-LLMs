@@ -1,0 +1,17 @@
+experiment_name: copa_llama32_3b_q4km
+
+model:
+  name: llama-3.2-3b-instruct
+  file: models/gguf/Llama-3.2-3B-Instruct-Q4_K_M.gguf
+  quantisation: Q4_K_M
+
+data:
+  dataset_type: copa
+  dataset_path: datasets/slices/copa_slice_v1.json
+  derived_question_path: datasets/slices/copa_slice_v1.json
+
+prompt:
+  template_path: prompts/active/copa_choice_v1.txt
+
+logging:
+  output_dir: logs/runs

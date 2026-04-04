@@ -1,0 +1,6 @@
+Given the following causal information:
+{{GIVEN_INFO}}
+
+{{QUESTION}}
+
+Answer (ONLY write Yes or No):

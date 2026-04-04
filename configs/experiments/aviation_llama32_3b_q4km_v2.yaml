@@ -8,6 +8,7 @@ model:
   quantisation: Q4_K_M
 
 data:
+  dataset_type: aviation
   dataset_path: datasets/raw/aviation_qa_v1.1json
   derived_question_path: datasets/derived/aviation_slice_v1/aviation347821subq036.json
 prompt:

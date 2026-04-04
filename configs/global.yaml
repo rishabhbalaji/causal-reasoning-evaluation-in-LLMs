@@ -6,7 +6,7 @@ study:
 
 runtime:
   n_gpu_layers: 99
-  llama_cpp_binary: runtime/llama.cpp/build/bin/llama-completion
+  llama_cpp_binary: runtime/llama.cpp/build/bin/llama-cli
   timeout_seconds: 300
   threads: 8
 

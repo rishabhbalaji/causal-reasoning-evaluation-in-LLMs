@@ -1,0 +1,59 @@
+{
+    "causalbench_baseline_messy": {
+        "path": "/home/rbk/causal-assurance/datasets/processed/CausalBench_Baseline_Messy.csv",
+        "rows": 100,
+        "gt_distribution": {
+            "Yes": 73,
+            "No": 27
+        },
+        "bucket_distribution": {},
+        "leaky_templates_count": 96,
+        "duplicates_count": 0,
+        "format": "QA_JSON_Ready"
+    },
+    "causalbench_cleaned_natural": {
+        "path": "/home/rbk/causal-assurance/datasets/processed/CausalBench_Cleaned_Natural.csv",
+        "rows": 100,
+        "gt_distribution": {
+            "No": 50,
+            "Yes": 50
+        },
+        "bucket_distribution": {
+            "C_probability": 50,
+            "A_directional": 50
+        },
+        "leaky_templates_count": 70,
+        "duplicates_count": 0,
+        "format": "QA_JSON_Ready"
+    },
+    "causalbench_cleaned_balanced": {
+        "path": "/home/rbk/causal-assurance/datasets/processed/CausalBench_Cleaned_Balanced.csv",
+        "rows": 100,
+        "gt_distribution": {
+            "No": 50,
+            "Yes": 50
+        },
+        "bucket_distribution": {
+            "A_directional": 50,
+            "C_probability": 50
+        },
+        "leaky_templates_count": 70,
+        "duplicates_count": 0,
+        "format": "QA_JSON_Ready"
+    },
+    "causalbench_perfect_study": {
+        "path": "/home/rbk/causal-assurance/datasets/processed/CausalBench_Perfect_Study.csv",
+        "rows": 100,
+        "gt_distribution": {
+            "No": 50,
+            "Yes": 50
+        },
+        "bucket_distribution": {
+            "C_probability": 50,
+            "A_directional": 50
+        },
+        "leaky_templates_count": 70,
+        "duplicates_count": 0,
+        "format": "QA_JSON_Ready"
+    }
+}

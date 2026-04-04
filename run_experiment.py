@@ -38,7 +38,7 @@ def build_config(
 
     return ExperimentConfig(
         experiment_name=experiment_yaml["experiment_name"],
-
+        dataset_type=data_cfg["dataset_type"],
         dataset_path=project_root / data_cfg["derived_question_path"],
         derived_question_path=project_root / data_cfg["derived_question_path"],
 

@@ -1,7 +1,7 @@
-import cmd
+# engine.py
+
 import json
 import subprocess
-
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -13,10 +13,15 @@ from prompt.schema import PromptConfig
 from prompt.validator import load_and_validate_template
 from prompt.renderer import render_prompt
 from prompt.version import PROMPT_LAYER_VERSION
+from experiment.adapters import get_adapter
+
+
 
 from extraction.hashing import sha256_bytes, sha256_file_bytes
 
-import re
+# ✅ Adapter import (explicit)
+from experiment.adapters.aviation import AviationAdapter
+
 
 class ExperimentInputError(Exception):
     pass
@@ -104,9 +109,6 @@ def build_stimulus_block(
 
     template_path = Path(experiment_inputs["inputs"]["template_path"])
 
-    context = derived_question["context"]
-    question = derived_question["question"]
-
     cfg = PromptConfig(
         template_path=template_path,
         active_root=prompts_root,
@@ -135,19 +137,10 @@ def build_stimulus_block(
 
     return rendered_prompt, stimulus_block
 
-def extract_answer(stdout: str) -> str:
-    matches = list(re.finditer(r"Answer:\s*", stdout))
-    if not matches:
-        return None
 
-    last_match = matches[-1]
-    answer_raw = stdout[last_match.end():]
-
-    answer_clean = re.sub(r"\[end of text\].*", "", answer_raw, flags=re.DOTALL)
-    answer_clean = answer_clean.strip()
-
-    return answer_clean if answer_clean else None
-
+# -----------------------------
+# Phase 3 — Model Execution
+# -----------------------------
 
 def build_execution_provenance(
     rendered_prompt: str,
@@ -177,14 +170,12 @@ def build_execution_provenance(
         f'--seed {sampling["seed"]} '
         f'-t {threads} '
         f'-ngl {n_gpu_layers} '
-        f'-no-cnv '
+        f'--no-cnv '
+        f'-e '
         f'--prompt {json.dumps(rendered_prompt)}'
     )
 
     start_time = time.monotonic()
-
-
-    duration = time.monotonic() - start_time
 
     try:
         result = subprocess.run(
@@ -196,7 +187,6 @@ def build_execution_provenance(
             timeout=timeout_seconds,
             shell=True,
         )
-
     except subprocess.TimeoutExpired as e:
         raise LlamaExecutionError(
             f"llama.cpp execution timed out after {timeout_seconds}s"
@@ -204,7 +194,6 @@ def build_execution_provenance(
 
     duration = time.monotonic() - start_time
 
-    # --- EXACT stdout (do not modify) ---
     stdout_text = result.stdout
     stderr_text = result.stderr
 
@@ -220,26 +209,60 @@ def build_execution_provenance(
         "return_code": result.returncode,
     }
 
-    answer_text = extract_answer(stdout_text)
-
-    output_block = {
-        "stdout": stdout_text,
-        "stdout_sha256": stdout_sha256,
-        "stderr": stderr_text,
-        "extracted_answer": answer_text,
-    }
-
     if result.returncode != 0:
         raise LlamaExecutionError(
             f"llama.cpp returned non-zero exit code {result.returncode}"
         )
 
+    output_block = {
+        "stdout": stdout_text,
+        "stdout_sha256": stdout_sha256,
+        "stderr": stderr_text,
+    }
+
     return runtime_block, output_block
 
 
+# -----------------------------
+# Phase 4 — Evaluation (NEW)
+# -----------------------------
+
+def evaluate_output(
+    dataset_type: str,
+    derived_question: dict,
+    stdout_text: str,
+) -> dict:
+
+    adapter = get_adapter(dataset_type)
+
+    input_data = adapter.build_input(derived_question)
+
+    prediction = adapter.parse_output(stdout_text)
+
+    # dataset-specific evaluation
+    if dataset_type == "aviation":
+        score = adapter.evaluate(
+            prediction,
+            input_data["ground_truth"],
+        )
+
+    elif dataset_type == "copa":
+        score = adapter.evaluate(
+            prediction,
+            input_data["label"],
+        )
+
+    else:
+        score = None
+
+    return {
+        "prediction": prediction,
+        "score": score,
+        "task_type": dataset_type,
+    }
 
 # -----------------------------
-# Phase 4 — Experiment Assembly
+# Phase 5 — Assembly
 # -----------------------------
 
 def run_experiment(
@@ -264,6 +287,12 @@ def run_experiment(
         experiment_inputs,
     )
 
+    evaluation_block = evaluate_output(
+        cfg.dataset_type,
+        derived_question,
+        output_block["stdout"],
+    )
+
     return {
         "experiment": experiment_inputs,
         "dataset": dataset_block,
@@ -274,4 +303,5 @@ def run_experiment(
             "rendered_prompt": rendered_prompt,
             **output_block,
         },
+        "evaluation": evaluation_block,
     }

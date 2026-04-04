@@ -48,6 +48,7 @@ def make_valid_config(tmp_path: Path) -> ExperimentConfig:
         threads=1,
         timeout_seconds=10,
         sampling_policy={"temperature": 0},
+        dataset_type="aviation",
     )
 
 
