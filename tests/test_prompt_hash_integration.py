@@ -147,3 +147,51 @@ def test_dataset_hash_changes_on_mutation(tmp_path: Path):
     _, after = build_dataset_provenance(inputs)
 
     assert before["derived_question_sha256"] != after["derived_question_sha256"]
+
+# ---------- 6. CounterBench Hash Stability ----------
+
+def make_counterbench_config(tmp_path: Path) -> ExperimentConfig:
+    dataset_file = tmp_path / "dataset.json"
+    dataset_file.write_text(json.dumps({"dummy": True}))
+
+    derived_file = tmp_path / "derived.json"
+    derived_payload = {
+        "id": "q1",
+        "question": "What is the effect?",
+        "given_info": "The switch was flipped.",
+    }
+    derived_file.write_text(json.dumps(derived_payload))
+
+    template_file = tmp_path / "template.txt"
+    template_file.write_text(
+        "Given:\n{{GIVEN_INFO}}\n\nQuestion:\n{{QUESTION}}\n\nAnswer:"
+    )
+
+    model_file = tmp_path / "model.gguf"
+    model_file.write_text("fake-model")
+
+    llama_binary = tmp_path / "llama"
+    llama_binary.write_text("binary")
+
+    return ExperimentConfig(
+        experiment_name="test-counter",
+        dataset_path=dataset_file,
+        derived_question_path=derived_file,
+        template_path=template_file,
+        model_file_path=model_file,
+        llama_binary_path=llama_binary,
+        threads=1,
+        timeout_seconds=10,
+        sampling_policy={"temperature": 0},
+        dataset_type="counterbench",
+    )
+
+def test_counterbench_derived_hash_stability(tmp_path: Path):
+    cfg = make_counterbench_config(tmp_path)
+    inputs = prepare_experiment_inputs(cfg)
+
+    _, block1 = build_dataset_provenance(inputs)
+    _, block2 = build_dataset_provenance(inputs)
+
+    assert block1["dataset_sha256"] == block2["dataset_sha256"]
+    assert block1["derived_question_sha256"] == block2["derived_question_sha256"]
