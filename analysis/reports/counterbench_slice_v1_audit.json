@@ -1,0 +1,77 @@
+{
+  "size": 100,
+  "distribution": {
+    "type": {
+      "basic": 25,
+      "conditional": 25,
+      "joint": 25,
+      "nested": 25
+    },
+    "answer": {
+      "no": 51,
+      "yes": 49
+    }
+  },
+  "template_analysis": {
+    "unique_templates": 3,
+    "total": 100,
+    "entropy": 1.5,
+    "top_templates": [
+      [
+        "entity entity occur if not entity instead of entity?",
+        50
+      ],
+      [
+        "entity entity occur if not entity and not entity?",
+        25
+      ],
+      [
+        "entity not entity, and based on this assumption, further suppose not entity. entity entity occur?",
+        25
+      ]
+    ]
+  },
+  "lengths": {
+    "question_avg": 57.98,
+    "question_min": 44,
+    "question_max": 93,
+    "context_avg": 141.25
+  },
+  "type_answer_matrix": {
+    "basic": {
+      "no": 15,
+      "yes": 10
+    },
+    "conditional": {
+      "no": 8,
+      "yes": 17
+    },
+    "joint": {
+      "yes": 13,
+      "no": 12
+    },
+    "nested": {
+      "yes": 9,
+      "no": 16
+    }
+  },
+  "pattern_coverage": {
+    "if_not": 75,
+    "instead_of": 50,
+    "causes": 100
+  },
+  "dataset_comparison": {
+    "full_distribution": {
+      "basic": 250,
+      "conditional": 250,
+      "joint": 250,
+      "nested": 250
+    },
+    "slice_distribution": {
+      "basic": 25,
+      "conditional": 25,
+      "joint": 25,
+      "nested": 25
+    }
+  }
+}

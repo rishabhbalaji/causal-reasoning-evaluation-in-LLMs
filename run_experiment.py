@@ -7,7 +7,12 @@ from pathlib import Path
 
 from experiment.engine import run_experiment
 from experiment.schema import ExperimentConfig
+from experiment.adapters.aviation import AviationAdapter
 
+adapter = AviationAdapter()  # later switch via config
+input_data = adapter.build_input(derived_question)
+prediction = adapter.parse_output(stdout_text)
+score = adapter.evaluate(prediction, input_data["ground_truth"])
 
 def load_yaml(path: Path) -> dict:
     try:

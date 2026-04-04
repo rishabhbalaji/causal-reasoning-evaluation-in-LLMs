@@ -1,0 +1,502 @@
+[
+  {
+    "question_id": "0",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "1",
+    "type": "basic",
+    "answer": "yes"
+  },
+  {
+    "question_id": "10",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "11",
+    "type": "basic",
+    "answer": "yes"
+  },
+  {
+    "question_id": "12",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "13",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "14",
+    "type": "basic",
+    "answer": "yes"
+  },
+  {
+    "question_id": "17",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "2",
+    "type": "basic",
+    "answer": "yes"
+  },
+  {
+    "question_id": "20",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "200",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "201",
+    "type": "basic",
+    "answer": "yes"
+  },
+  {
+    "question_id": "202",
+    "type": "basic",
+    "answer": "yes"
+  },
+  {
+    "question_id": "203",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "204",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "206",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "207",
+    "type": "basic",
+    "answer": "yes"
+  },
+  {
+    "question_id": "208",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "21",
+    "type": "basic",
+    "answer": "yes"
+  },
+  {
+    "question_id": "210",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "211",
+    "type": "basic",
+    "answer": "yes"
+  },
+  {
+    "question_id": "212",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "213",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "214",
+    "type": "basic",
+    "answer": "yes"
+  },
+  {
+    "question_id": "217",
+    "type": "basic",
+    "answer": "no"
+  },
+  {
+    "question_id": "15",
+    "type": "conditional",
+    "answer": "no"
+  },
+  {
+    "question_id": "16",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "18",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "19",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "205",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "209",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "215",
+    "type": "conditional",
+    "answer": "no"
+  },
+  {
+    "question_id": "216",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "218",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "219",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "226",
+    "type": "conditional",
+    "answer": "no"
+  },
+  {
+    "question_id": "227",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "229",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "232",
+    "type": "conditional",
+    "answer": "no"
+  },
+  {
+    "question_id": "244",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "248",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "250",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "251",
+    "type": "conditional",
+    "answer": "no"
+  },
+  {
+    "question_id": "252",
+    "type": "conditional",
+    "answer": "no"
+  },
+  {
+    "question_id": "253",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "254",
+    "type": "conditional",
+    "answer": "no"
+  },
+  {
+    "question_id": "255",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "256",
+    "type": "conditional",
+    "answer": "no"
+  },
+  {
+    "question_id": "257",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "258",
+    "type": "conditional",
+    "answer": "yes"
+  },
+  {
+    "question_id": "100",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "101",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "102",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "103",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "104",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "105",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "106",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "107",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "108",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "109",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "110",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "111",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "112",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "113",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "114",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "115",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "116",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "117",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "118",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "119",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "120",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "121",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "122",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "123",
+    "type": "joint",
+    "answer": "yes"
+  },
+  {
+    "question_id": "124",
+    "type": "joint",
+    "answer": "no"
+  },
+  {
+    "question_id": "150",
+    "type": "nested",
+    "answer": "yes"
+  },
+  {
+    "question_id": "151",
+    "type": "nested",
+    "answer": "yes"
+  },
+  {
+    "question_id": "152",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "153",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "154",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "155",
+    "type": "nested",
+    "answer": "yes"
+  },
+  {
+    "question_id": "156",
+    "type": "nested",
+    "answer": "yes"
+  },
+  {
+    "question_id": "157",
+    "type": "nested",
+    "answer": "yes"
+  },
+  {
+    "question_id": "158",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "159",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "160",
+    "type": "nested",
+    "answer": "yes"
+  },
+  {
+    "question_id": "161",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "162",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "163",
+    "type": "nested",
+    "answer": "yes"
+  },
+  {
+    "question_id": "164",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "165",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "166",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "167",
+    "type": "nested",
+    "answer": "yes"
+  },
+  {
+    "question_id": "168",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "169",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "170",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "171",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "172",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "173",
+    "type": "nested",
+    "answer": "no"
+  },
+  {
+    "question_id": "174",
+    "type": "nested",
+    "answer": "yes"
+  }
+]
