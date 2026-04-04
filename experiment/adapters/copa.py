@@ -24,34 +24,18 @@ class CopaAdapter:
 
     @staticmethod
     def build_input(item: Dict[str, Any]) -> Dict[str, Any]:
+        qtype = item.get("meta", {}).get("question_type", item.get("question", ""))
+        if qtype == "cause":
+            question = "Which is the most likely cause?"
+        else:
+            question = "Which is the most likely effect?"
         return {
-            "premise": item["context"],
-            "question": item["question"],  # already mapped: cause/effect
-            "choices": item["choices"],
-            "label": item["label"],  # 0 or 1
+            "context": item["context"],
+            "question": question,
+            "choice_1": item["choices"][0],
+            "choice_2": item["choices"][1],
+            "label": item["label"],
         }
-
-    # -------------------------
-    # Prompt Helper (IMPORTANT)
-    # -------------------------
-
-    @staticmethod
-    def format_for_prompt(data: Dict[str, Any]) -> str:
-        """
-        Converts COPA structure into a deterministic prompt string.
-
-        NOTE: This bypasses {{CONTEXT}}/{{QUESTION}} template constraint.
-        You should create COPA-specific templates later if needed.
-        """
-
-        return (
-            f"Premise:\n{data['premise']}\n\n"
-            f"Question:\nWhich is the most likely {data['question']}?\n\n"
-            f"Options:\n"
-            f"1. {data['choices'][0]}\n"
-            f"2. {data['choices'][1]}\n\n"
-            f"Answer (1 or 2):"
-        )
 
     # -------------------------
     # Output Parsing
