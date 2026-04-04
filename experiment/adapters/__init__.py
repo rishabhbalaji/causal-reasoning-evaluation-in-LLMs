@@ -1,8 +1,7 @@
-
 from .aviation import AviationAdapter
 from .copa import CopaAdapter
-
-# (we will add causalbench next)
+from .causalbench import CausalBenchAdapter
+from .counterbench import CounterBenchAdapter
 
 
 def get_adapter(dataset_type: str):
@@ -10,5 +9,9 @@ def get_adapter(dataset_type: str):
         return AviationAdapter()
     elif dataset_type == "copa":
         return CopaAdapter()
+    elif dataset_type == "causalbench":
+        return CausalBenchAdapter()
+    elif dataset_type == "counterbench":
+        return CounterBenchAdapter()
     else:
         raise ValueError(f"Unsupported dataset_type: {dataset_type}")

@@ -109,9 +109,6 @@ def build_stimulus_block(
 
     template_path = Path(experiment_inputs["inputs"]["template_path"])
 
-    context = derived_question["context"]
-    question = derived_question["question"]
-
     cfg = PromptConfig(
         template_path=template_path,
         active_root=prompts_root,
