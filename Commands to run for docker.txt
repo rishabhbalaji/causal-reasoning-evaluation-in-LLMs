@@ -10,3 +10,5 @@ Commands to run for docker
 
 3.
 python run_experiment.py configs/experiments/aviation_qa_llama32_3b_q4km_q001_v1.yaml
+
+gemini --resume 465546f2-89b2-4dac-97b1-711ae7e87227
