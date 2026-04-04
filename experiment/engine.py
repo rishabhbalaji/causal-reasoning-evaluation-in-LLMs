@@ -1,6 +1,5 @@
-# engine.py
-
 import json
+import shlex
 import subprocess
 import time
 from datetime import datetime, timezone
@@ -16,8 +15,9 @@ from prompt.version import PROMPT_LAYER_VERSION
 from experiment.adapters import get_adapter
 from output.extractor import extract
 
-
 from extraction.hashing import sha256_bytes, sha256_file_bytes
+
+from uuid import uuid4
 
 class ExperimentInputError(Exception):
     pass
@@ -31,6 +31,7 @@ class LlamaExecutionError(Exception):
 # Utilities
 # -----------------------------
 
+
 def _ensure_file_exists(path: Path, label: str) -> None:
     if not path.is_file():
         raise ExperimentInputError(f"{label} not found: {path}")
@@ -40,8 +41,8 @@ def _ensure_file_exists(path: Path, label: str) -> None:
 # Phase 0 — Input Boundary
 # -----------------------------
 
-def prepare_experiment_inputs(cfg: ExperimentConfig) -> dict:
 
+def prepare_experiment_inputs(cfg: ExperimentConfig) -> dict:
     _ensure_file_exists(cfg.dataset_path, "Dataset file")
     _ensure_file_exists(cfg.derived_question_path, "Derived question file")
     _ensure_file_exists(cfg.template_path, "Template file")
@@ -73,8 +74,8 @@ def prepare_experiment_inputs(cfg: ExperimentConfig) -> dict:
 # Phase 1 — Dataset Provenance
 # -----------------------------
 
-def build_dataset_provenance(experiment_inputs: dict) -> tuple[dict, dict]:
 
+def build_dataset_provenance(experiment_inputs: dict) -> tuple[dict, dict]:
     dataset_path = Path(experiment_inputs["inputs"]["dataset_path"])
     derived_path = Path(experiment_inputs["inputs"]["derived_question_path"])
 
@@ -98,13 +99,13 @@ def build_dataset_provenance(experiment_inputs: dict) -> tuple[dict, dict]:
 # Phase 2 — Stimulus Construction
 # -----------------------------
 
+
 def build_stimulus_block(
     derived_question: dict,
     dataset_type: str,
     experiment_inputs: dict,
     prompts_root: Path,
 ) -> tuple[str, dict]:
-
     template_path = Path(experiment_inputs["inputs"]["template_path"])
 
     cfg = PromptConfig(
@@ -113,7 +114,6 @@ def build_stimulus_block(
     )
 
     template_str = load_and_validate_template(cfg)
-
     template_sha256 = sha256_file_bytes(template_path)
 
     question = derived_question["question"]
@@ -132,9 +132,7 @@ def build_stimulus_block(
             question=question,
         )
 
-    rendered_prompt_sha256 = sha256_bytes(
-        rendered_prompt.encode("utf-8")
-    )
+    rendered_prompt_sha256 = sha256_bytes(rendered_prompt.encode("utf-8"))
 
     stimulus_block = {
         "prompt_layer_version": PROMPT_LAYER_VERSION,
@@ -154,14 +152,12 @@ def build_execution_provenance(
     rendered_prompt: str,
     experiment_inputs: dict,
 ) -> tuple[dict, dict]:
-
     model_file_path = Path(experiment_inputs["inputs"]["model_file_path"])
     llama_binary_path = Path(experiment_inputs["inputs"]["llama_binary_path"])
 
     sampling = experiment_inputs["inputs"]["sampling_policy"]
     threads = experiment_inputs["inputs"]["threads"]
     timeout_seconds = experiment_inputs["inputs"]["timeout_seconds"]
-    n_gpu_layers = experiment_inputs["inputs"]["n_gpu_layers"]
 
     model_sha256 = sha256_file_bytes(model_file_path)
     llama_binary_sha256 = sha256_file_bytes(llama_binary_path)
@@ -169,6 +165,7 @@ def build_execution_provenance(
     cmd = (
         f'{llama_binary_path} '
         f'-m "{model_file_path}" '
+        f'-ngl {experiment_inputs["inputs"]["n_gpu_layers"]} '
         f'-c {sampling["ctx_size"]} '
         f'-n {sampling["max_tokens"]} '
         f'--temp {sampling["temperature"]} '
@@ -177,23 +174,21 @@ def build_execution_provenance(
         f'--repeat-penalty {sampling["repeat_penalty"]} '
         f'--seed {sampling["seed"]} '
         f'-t {threads} '
-        f'-ngl {n_gpu_layers} '
-        f'--no-cnv '
-        f'-e '
+        f'--simple-io '
+        f'--no-conversation '
         f'--prompt {json.dumps(rendered_prompt)}'
     )
 
     start_time = time.monotonic()
 
     try:
-        result = subprocess.run(
-            cmd,
-            input="",
-            capture_output=True,
+        proc = subprocess.run(
+            shlex.split(cmd),
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
             text=True,
             encoding="utf-8",
             timeout=timeout_seconds,
-            shell=True,
         )
     except subprocess.TimeoutExpired as e:
         raise LlamaExecutionError(
@@ -202,9 +197,8 @@ def build_execution_provenance(
 
     duration = time.monotonic() - start_time
 
-    stdout_text = result.stdout
-    stderr_text = result.stderr
-
+    stdout_text = proc.stdout
+    stderr_text = proc.stderr
     stdout_sha256 = sha256_bytes(stdout_text.encode("utf-8"))
 
     runtime_block = {
@@ -214,12 +208,12 @@ def build_execution_provenance(
         "llama_binary_sha256": llama_binary_sha256,
         "command": cmd,
         "duration_seconds": round(duration, 4),
-        "return_code": result.returncode,
+        "return_code": proc.returncode,
     }
 
-    if result.returncode != 0:
+    if proc.returncode != 0:
         raise LlamaExecutionError(
-            f"llama.cpp returned non-zero exit code {result.returncode}"
+            f"llama.cpp returned non-zero exit code {proc.returncode}"
         )
 
     output_block = {
@@ -230,37 +224,32 @@ def build_execution_provenance(
 
     return runtime_block, output_block
 
+# -----------------------------
+# Phase 4 — Evaluation
+# -----------------------------
 
-# -----------------------------
-# Phase 4 — Evaluation (NEW)
-# -----------------------------
 
 def evaluate_output(
     dataset_type: str,
     derived_question: dict,
     stdout_text: str,
 ) -> dict:
-
     adapter = get_adapter(dataset_type)
-
     input_data = adapter.build_input(derived_question)
 
     extraction_result = extract(stdout_text)
     prediction = adapter.parse_output(extraction_result.stripped)
 
-    # dataset-specific evaluation
     if dataset_type == "aviation":
         score = adapter.evaluate(
             prediction,
             input_data["ground_truth"],
         )
-
     elif dataset_type == "copa":
         score = adapter.evaluate(
             prediction,
             input_data["label"],
         )
-
     elif dataset_type == "causalbench":
         score = adapter.evaluate(
             prediction,
@@ -271,7 +260,6 @@ def evaluate_output(
             prediction,
             input_data["ground_truth"],
         )
-
     else:
         score = None
 
@@ -286,20 +274,19 @@ def evaluate_output(
         },
     }
 
+
 # -----------------------------
 # Phase 5 — Assembly
 # -----------------------------
+
 
 def run_experiment(
     cfg: ExperimentConfig,
     prompts_root: Path,
 ) -> dict:
-
     experiment_inputs = prepare_experiment_inputs(cfg)
 
-    derived_question, dataset_block = build_dataset_provenance(
-        experiment_inputs
-    )
+    derived_question, dataset_block = build_dataset_provenance(experiment_inputs)
 
     rendered_prompt, stimulus_block = build_stimulus_block(
         derived_question,
@@ -332,7 +319,6 @@ def run_experiment(
         "evaluation": evaluation_block,
     }
 
-    # JSONL logging
     cfg.log_output_path.parent.mkdir(parents=True, exist_ok=True)
     with cfg.log_output_path.open("a", encoding="utf-8") as f:
         f.write(json.dumps(result) + "\n")
