@@ -1,5 +1,3 @@
-#aviation.py
-
 from typing import Dict, Any, Optional
 import re
 
@@ -12,7 +10,7 @@ class AviationAdapter:
         Context + Question → Answer span
 
     Evaluation:
-        Exact match (string match)
+        Normalised exact match
     """
 
     # -------------------------
@@ -60,9 +58,16 @@ class AviationAdapter:
     # -------------------------
 
     @staticmethod
+    def _normalise(text: str) -> str:
+        text = text.lower().strip()
+        text = re.sub(r"[^\w\s]", "", text)
+        text = re.sub(r"\s+", " ", text)
+        return text
+
+    @staticmethod
     def evaluate(prediction: Optional[str], ground_truth: Optional[str]) -> int:
         if prediction is None or ground_truth is None:
             return 0
-
-        # strict exact match
-        return int(prediction.strip() == ground_truth.strip())
+        return int(
+            AviationAdapter._normalise(prediction) == AviationAdapter._normalise(ground_truth)
+        )
