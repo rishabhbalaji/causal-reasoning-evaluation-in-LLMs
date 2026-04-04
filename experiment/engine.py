@@ -7,21 +7,17 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .schema import ExperimentConfig
-from .version import ORCHESTRATOR_VERSION
+from .version import ORCHESTRATOR_VERSION, OUTPUT_EXTRACTION_VERSION
 
 from prompt.schema import PromptConfig
 from prompt.validator import load_and_validate_template
 from prompt.renderer import render_prompt
 from prompt.version import PROMPT_LAYER_VERSION
 from experiment.adapters import get_adapter
-
+from output.extractor import extract
 
 
 from extraction.hashing import sha256_bytes, sha256_file_bytes
-
-# ✅ Adapter import (explicit)
-from experiment.adapters.aviation import AviationAdapter
-
 
 class ExperimentInputError(Exception):
     pass
@@ -56,6 +52,7 @@ def prepare_experiment_inputs(cfg: ExperimentConfig) -> dict:
 
     return {
         "orchestrator_version": ORCHESTRATOR_VERSION,
+        "output_extraction_version": OUTPUT_EXTRACTION_VERSION,
         "experiment_name": cfg.experiment_name,
         "timestamp_utc": timestamp_utc,
         "inputs": {
@@ -103,6 +100,7 @@ def build_dataset_provenance(experiment_inputs: dict) -> tuple[dict, dict]:
 
 def build_stimulus_block(
     derived_question: dict,
+    dataset_type: str,
     experiment_inputs: dict,
     prompts_root: Path,
 ) -> tuple[str, dict]:
@@ -118,11 +116,21 @@ def build_stimulus_block(
 
     template_sha256 = sha256_file_bytes(template_path)
 
-    rendered_prompt = render_prompt(
-        template_str,
-        context,
-        question,
-    )
+    question = derived_question["question"]
+    if dataset_type == "counterbench":
+        given_info = derived_question["given_info"]
+        rendered_prompt = render_prompt(
+            template_str,
+            question=question,
+            given_info=given_info,
+        )
+    else:
+        context = derived_question["context"]
+        rendered_prompt = render_prompt(
+            template_str,
+            context=context,
+            question=question,
+        )
 
     rendered_prompt_sha256 = sha256_bytes(
         rendered_prompt.encode("utf-8")
@@ -237,7 +245,8 @@ def evaluate_output(
 
     input_data = adapter.build_input(derived_question)
 
-    prediction = adapter.parse_output(stdout_text)
+    extraction_result = extract(stdout_text)
+    prediction = adapter.parse_output(extraction_result.stripped)
 
     # dataset-specific evaluation
     if dataset_type == "aviation":
@@ -252,6 +261,17 @@ def evaluate_output(
             input_data["label"],
         )
 
+    elif dataset_type == "causalbench":
+        score = adapter.evaluate(
+            prediction,
+            input_data["ground_truth"],
+        )
+    elif dataset_type == "counterbench":
+        score = adapter.evaluate(
+            prediction,
+            input_data["ground_truth"],
+        )
+
     else:
         score = None
 
@@ -259,6 +279,11 @@ def evaluate_output(
         "prediction": prediction,
         "score": score,
         "task_type": dataset_type,
+        "extraction": {
+            "raw_stdout": extraction_result.raw_stdout,
+            "stripped": extraction_result.stripped,
+            "status": extraction_result.status,
+        },
     }
 
 # -----------------------------
@@ -278,6 +303,7 @@ def run_experiment(
 
     rendered_prompt, stimulus_block = build_stimulus_block(
         derived_question,
+        cfg.dataset_type,
         experiment_inputs,
         prompts_root,
     )
@@ -293,7 +319,7 @@ def run_experiment(
         output_block["stdout"],
     )
 
-    return {
+    result = {
         "experiment": experiment_inputs,
         "dataset": dataset_block,
         "stimulus": stimulus_block,
@@ -305,3 +331,10 @@ def run_experiment(
         },
         "evaluation": evaluation_block,
     }
+
+    # JSONL logging
+    cfg.log_output_path.parent.mkdir(parents=True, exist_ok=True)
+    with cfg.log_output_path.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(result) + "\n")
+
+    return result
