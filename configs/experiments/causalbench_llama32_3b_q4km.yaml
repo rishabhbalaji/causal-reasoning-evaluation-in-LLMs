@@ -1,0 +1,17 @@
+experiment_name: causalbench_llama32_3b_q4km
+
+model:
+  name: llama-3.2-3b-instruct
+  file: models/gguf/Llama-3.2-3B-Instruct-Q4_K_M.gguf
+  quantisation: Q4_K_M
+
+data:
+  dataset_type: causalbench
+  dataset_path: datasets/processed/CausalBench_Cleaned_Balanced.json
+  derived_question_path: datasets/processed/CausalBench_Cleaned_Balanced.json
+
+prompt:
+  template_path: prompts/active/causalbench_binary_v1.txt
+
+logging:
+  output_dir: logs/runs

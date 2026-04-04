@@ -1,0 +1,6 @@
+Given the following scenario:
+{{CONTEXT}}
+
+{{QUESTION}}
+
+Answer (ONLY write Yes or No):
