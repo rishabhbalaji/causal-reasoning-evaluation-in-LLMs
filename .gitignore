@@ -41,7 +41,7 @@ analysis/notebooks/
 Thumbs.db
 
 # Logs and runtime outputs
-logs/
+logs/tmp/
 analysis/notebooks/
 
 # Models (large binaries)
