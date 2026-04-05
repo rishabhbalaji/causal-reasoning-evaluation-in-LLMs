@@ -1,0 +1,15 @@
+{
+  "id": "copa_val93",
+  "context": "The woman became famous.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "Photographers followed her.",
+    "Her family avoided her."
+  ],
+  "label": 0,
+  "meta": {
+    "question_type": "effect",
+    "source_split": "validation",
+    "source_idx": 93
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val0",
+  "context": "The man turned on the faucet.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The toilet filled with water.",
+    "Water flowed from the spout."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "effect",
+    "source_split": "validation",
+    "source_idx": 0
+  }
+}

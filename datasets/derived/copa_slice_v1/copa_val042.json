@@ -1,0 +1,15 @@
+{
+  "id": "copa_val42",
+  "context": "The pair of students came under scrutiny by the teacher.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The students both received excellent grades.",
+    "Their responses on the assignment were identical."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 42
+  }
+}

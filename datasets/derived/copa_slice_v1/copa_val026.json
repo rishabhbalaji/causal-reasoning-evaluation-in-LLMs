@@ -1,0 +1,15 @@
+{
+  "id": "copa_val26",
+  "context": "My view of the movie screen was blocked.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The couple behind me was whispering.",
+    "A tall person was sitting in front of me."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 26
+  }
+}

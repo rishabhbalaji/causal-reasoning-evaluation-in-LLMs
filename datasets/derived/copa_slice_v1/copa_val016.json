@@ -1,0 +1,15 @@
+{
+  "id": "copa_val16",
+  "context": "The woman banished the children from her property.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The children hit a ball into her yard.",
+    "The children trampled through her garden."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 16
+  }
+}

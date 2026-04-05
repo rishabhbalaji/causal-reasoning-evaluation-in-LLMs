@@ -1,0 +1,15 @@
+{
+  "id": "copa_val34",
+  "context": "The chef hit the egg on the side of the bowl.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The egg cracked.",
+    "The egg rotted."
+  ],
+  "label": 0,
+  "meta": {
+    "question_type": "effect",
+    "source_split": "validation",
+    "source_idx": 34
+  }
+}

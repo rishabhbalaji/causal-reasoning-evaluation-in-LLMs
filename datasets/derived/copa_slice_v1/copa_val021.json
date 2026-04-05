@@ -1,0 +1,15 @@
+{
+  "id": "copa_val21",
+  "context": "I regained composure from my fit of anger.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "My heart pounded.",
+    "I took deep breaths."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 21
+  }
+}

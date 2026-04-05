@@ -1,0 +1,15 @@
+{
+  "id": "copa_val33",
+  "context": "The clock chimed.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "It was the top of the hour.",
+    "The hour seemed to drag on."
+  ],
+  "label": 0,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 33
+  }
+}

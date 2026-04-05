@@ -1,0 +1,15 @@
+{
+  "id": "copa_val96",
+  "context": "I tidied up my house.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "I was swamped with work.",
+    "I was expecting company."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 96
+  }
+}

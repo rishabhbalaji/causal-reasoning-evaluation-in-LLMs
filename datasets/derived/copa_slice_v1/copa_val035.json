@@ -1,0 +1,15 @@
+{
+  "id": "copa_val35",
+  "context": "The police searched the offender's car.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "They were trying to elicit a confession.",
+    "They were looking for illegal drugs."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 35
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val89",
+  "context": "The man won the lottery.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "He became rich.",
+    "He owed money."
+  ],
+  "label": 0,
+  "meta": {
+    "question_type": "effect",
+    "source_split": "validation",
+    "source_idx": 89
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val80",
+  "context": "Everyone in the class turned to stare at the student.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The student's phone rang.",
+    "The student took notes."
+  ],
+  "label": 0,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 80
+  }
+}

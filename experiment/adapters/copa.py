@@ -44,20 +44,32 @@ class CopaAdapter:
     @staticmethod
     def parse_output(stdout: str) -> Optional[int]:
         """
-        Extract model choice (1 or 2)
-
-        Robust to messy outputs like:
-        - "Answer: 1"
-        - "The answer is 2"
-        - "Option 1"
+        Extract model choice (1 or 2) from the text AFTER the last
+        'Answer' marker in stdout.
+        Converts to 0-indexed label: "1" -> 0, "2" -> 1.
         """
+        # The COPA template ends with "Answer (write only 1 or 2):"
+        # We split on this to get what follows.
+        marker = "Answer (write only 1 or 2):"
+        if marker in stdout:
+            parts = stdout.split(marker)
+            after_answer = parts[-1].strip()
+            first_token = after_answer.split()[0] if after_answer.split() else ""
+            if first_token == "1":
+                return 0
+            elif first_token == "2":
+                return 1
 
-        # Look for explicit 1 or 2
-        match = re.search(r"\b([12])\b", stdout)
-        if match:
-            return int(match.group(1)) - 1  # convert to 0/1
+        # Fallback for other potential markers
+        parts = re.split(r"Answer.*?:?\s*", stdout)
+        if len(parts) >= 2:
+            after_answer = parts[-1].strip()
+            first_token = after_answer.split()[0] if after_answer.split() else ""
+            if first_token == "1":
+                return 0
+            elif first_token == "2":
+                return 1
 
-        # Fallback: try matching option text (risky but useful)
         return None
 
     # -------------------------
