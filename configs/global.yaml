@@ -18,3 +18,28 @@ sampling:
   repeat_penalty: 1.0
   max_tokens: 512
   ctx_size: 32768
+
+# MODEL REGISTRY
+# Each key is the short name used in experiment config filenames.
+# model_file_path is relative to the project root.
+models:
+  llama32_3b:
+    model_file_path: models/gguf/Llama-3.2-3B-Instruct-Q4_K_M.gguf
+    full_name: Llama-3.2-3B-Instruct
+    quantization: Q4_K_M
+    parameter_count: 3B
+    family: llama
+
+  phi4:
+    model_file_path: models/gguf/phi-4-Q4_K_S.gguf
+    full_name: Phi-4
+    quantization: Q4_K_S
+    parameter_count: 14B
+    family: phi
+
+  qwen25_14b:
+    model_file_path: models/gguf/qwen2.5-14b-instruct-q4_k_m.gguf
+    full_name: Qwen2.5-14B-Instruct
+    quantization: Q4_K_M
+    parameter_count: 14B
+    family: qwen
