@@ -1,0 +1,15 @@
+{
+  "id": "copa_val95",
+  "context": "My ears were ringing.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "I went to a museum.",
+    "I went to a concert."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 95
+  }
+}

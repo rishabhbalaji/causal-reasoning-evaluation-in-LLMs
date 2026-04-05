@@ -1,0 +1,15 @@
+{
+  "id": "copa_val71",
+  "context": "The tree branch landed in the river.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The branch moved downstream.",
+    "The river's current became stronger."
+  ],
+  "label": 0,
+  "meta": {
+    "question_type": "effect",
+    "source_split": "validation",
+    "source_idx": 71
+  }
+}

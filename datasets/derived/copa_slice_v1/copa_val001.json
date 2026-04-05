@@ -1,0 +1,15 @@
+{
+  "id": "copa_val1",
+  "context": "The girl found a bug in her cereal.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "She poured milk in the bowl.",
+    "She lost her appetite."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "effect",
+    "source_split": "validation",
+    "source_idx": 1
+  }
+}

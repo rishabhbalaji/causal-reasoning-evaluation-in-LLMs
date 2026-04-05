@@ -1,0 +1,15 @@
+{
+  "id": "copa_val75",
+  "context": "I pushed the wagon.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The objects in the wagon fell out.",
+    "The wagon wheels spun forward."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "effect",
+    "source_split": "validation",
+    "source_idx": 75
+  }
+}

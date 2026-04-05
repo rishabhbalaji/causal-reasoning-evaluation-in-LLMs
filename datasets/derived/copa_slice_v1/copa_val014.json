@@ -1,0 +1,15 @@
+{
+  "id": "copa_val14",
+  "context": "The player caught the ball.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "Her teammate threw it to her.",
+    "Her opponent tried to intercept it."
+  ],
+  "label": 0,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 14
+  }
+}

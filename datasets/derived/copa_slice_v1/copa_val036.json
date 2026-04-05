@@ -1,0 +1,15 @@
+{
+  "id": "copa_val36",
+  "context": "The couple travelled south for the winter.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "They were retired.",
+    "They were separated."
+  ],
+  "label": 0,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 36
+  }
+}

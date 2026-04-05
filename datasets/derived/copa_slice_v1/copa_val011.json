@@ -1,0 +1,15 @@
+{
+  "id": "copa_val11",
+  "context": "The community learned of the man's death.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "His family buried him in the cemetery.",
+    "His obituary appeared in the newspaper."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "cause",
+    "source_split": "validation",
+    "source_idx": 11
+  }
+}

@@ -1,0 +1,10 @@
+Select the correct answer. Do not explain your reasoning.
+
+Context: {{ context }}
+Question: {{ question }}
+
+Options:
+1. {{ choice_1 }}
+2. {{ choice_2 }}
+
+Answer (write only 1 or 2):

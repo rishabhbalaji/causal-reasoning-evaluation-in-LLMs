@@ -1,0 +1,15 @@
+{
+  "id": "copa_val38",
+  "context": "The bride got cold feet before the wedding.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The wedding guests brought gifts.",
+    "She called the wedding off."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "effect",
+    "source_split": "validation",
+    "source_idx": 38
+  }
+}

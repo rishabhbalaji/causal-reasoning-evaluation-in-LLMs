@@ -1,0 +1,15 @@
+{
+  "id": "copa_val51",
+  "context": "My subscription to the magazine expired.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "I discarded the new issue.",
+    "I stopped receiving new issues."
+  ],
+  "label": 1,
+  "meta": {
+    "question_type": "effect",
+    "source_split": "validation",
+    "source_idx": 51
+  }
+}

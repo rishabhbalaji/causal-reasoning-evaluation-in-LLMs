@@ -1,0 +1,15 @@
+{
+  "id": "copa_val49",
+  "context": "I pressed my hand into the wet cement.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "My handprint dried in the cement.",
+    "Cracks emerged in the cement."
+  ],
+  "label": 0,
+  "meta": {
+    "question_type": "effect",
+    "source_split": "validation",
+    "source_idx": 49
+  }
+}
