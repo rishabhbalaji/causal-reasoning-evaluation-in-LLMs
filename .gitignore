@@ -69,3 +69,4 @@ output.md
 output.txt
 
 .gemini/
+build/

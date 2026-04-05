@@ -1,5 +1,6 @@
 from typing import Dict, Any, Optional
 import re
+from experiment.metrics import normalize_text, f1_score
 
 
 class AviationAdapter:
@@ -58,16 +59,11 @@ class AviationAdapter:
     # -------------------------
 
     @staticmethod
-    def _normalise(text: str) -> str:
-        text = text.lower().strip()
-        text = re.sub(r"[^\w\s]", "", text)
-        text = re.sub(r"\s+", " ", text)
-        return text
-
-    @staticmethod
-    def evaluate(prediction: Optional[str], ground_truth: Optional[str]) -> int:
+    def evaluate(prediction: Optional[str], ground_truth: Optional[str]) -> dict:
         if prediction is None or ground_truth is None:
-            return 0
-        return int(
-            AviationAdapter._normalise(prediction) == AviationAdapter._normalise(ground_truth)
-        )
+            return {"em": 0, "f1": 0.0}
+
+        em = int(normalize_text(prediction) == normalize_text(ground_truth))
+        f1 = f1_score(prediction, ground_truth)
+
+        return {"em": em, "f1": f1}
