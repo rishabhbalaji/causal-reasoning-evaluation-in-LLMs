@@ -33,7 +33,9 @@ def build_config(
     logging_cfg = experiment_yaml["logging"]
 
     runtime_cfg = global_yaml["runtime"]
-    sampling_cfg = global_yaml["sampling"]
+    sampling_cfg = global_yaml["sampling"].copy()
+    if "sampling" in experiment_yaml:
+        sampling_cfg.update(experiment_yaml["sampling"])
 
     return ExperimentConfig(
         experiment_name=experiment_yaml["experiment_name"],
