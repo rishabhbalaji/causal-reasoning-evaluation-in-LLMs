@@ -240,28 +240,9 @@ def evaluate_output(
     extraction_result = extract(stdout_text)
     prediction = adapter.parse_output(extraction_result.stripped)
 
-    if dataset_type == "aviation":
-        score = adapter.evaluate(
-            prediction,
-            input_data["ground_truth"],
-        )
-    elif dataset_type == "copa":
-        score = adapter.evaluate(
-            prediction,
-            input_data["label"],
-        )
-    elif dataset_type == "causalbench":
-        score = adapter.evaluate(
-            prediction,
-            input_data["ground_truth"],
-        )
-    elif dataset_type == "counterbench":
-        score = adapter.evaluate(
-            prediction,
-            input_data["ground_truth"],
-        )
-    else:
-        score = None
+    # Use "label" for COPA, "ground_truth" for others
+    gt_key = "label" if dataset_type == "copa" else "ground_truth"
+    score = adapter.evaluate(prediction, input_data.get(gt_key))
 
     return {
         "prediction": prediction,
