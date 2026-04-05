@@ -124,18 +124,6 @@ def build_stimulus_block(
             question=question,
             given_info=given_info,
         )
-    elif dataset_type == "copa":
-        context = derived_question["context"]
-        question = derived_question["question"]
-        choice_1 = derived_question["choices"][0]
-        choice_2 = derived_question["choices"][1]
-        rendered_prompt = render_prompt(
-            template_str,
-            context=context,
-            question=question,
-            choice_1=choice_1,
-            choice_2=choice_2,
-        )
     else:
         context = derived_question["context"]
         rendered_prompt = render_prompt(
