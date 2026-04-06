@@ -16,9 +16,11 @@ class CounterBenchAdapter:
     @staticmethod
     def build_input(item: Dict[str, Any]) -> Dict[str, Any]:
         return {
-            "given_info": item["given_info"],
-            "question": item["question"],
-            "ground_truth": item["answer"].strip().lower(),
+            "given_info": item.get("given_info", ""),
+            "question": item.get("question", ""),
+            "ground_truth": str(
+                item.get("ground_truth", item.get("answer", ""))
+            ).strip().lower(),
         }
 
     @staticmethod
@@ -30,7 +32,8 @@ class CounterBenchAdapter:
         return matches[-1].group(1).lower()
 
     @staticmethod
-    def evaluate(prediction: Optional[str], ground_truth: str) -> int:
+    def evaluate(prediction: Optional[str], ground_truth: str) -> dict:
         if prediction is None:
-            return 0
-        return int(prediction.strip().lower() == ground_truth.strip().lower())
+            return {"em": 0, "f1": 0.0}
+        match = int(prediction.strip().lower() == ground_truth.strip().lower())
+        return {"em": match, "f1": float(match)}
