@@ -1,0 +1,1402 @@
+[
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf causes Trune, Trune causes Vork, and Vork causes Lumbo.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "0",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 0,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz causes Pex, Pex causes Zurn, and Zurn causes Zlim.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "200",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 1,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank causes Scud, Scud causes Wrenk, and Wrenk causes Klep.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "400",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 2,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn causes Plim, Plim causes Quaz, and Quaz causes Jext.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "600",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 3,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee causes Blen, Blen causes Druk, and Druk causes Wrox.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "800",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 4,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf and Ziklo together cause Trune, Trune causes not Vork, and Vork causes Lumbo.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "1",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 5,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz and Glent together cause Pex, Pex causes not Zurn, and Zurn causes Zlim.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "201",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 6,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank and Praf together cause Scud, Scud causes not Wrenk, and Wrenk causes Klep.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "401",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 7,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn and Fizo together cause Plim, Plim causes not Quaz, and Quaz causes Jext.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "601",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 8,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee and Nuv together cause Blen, Blen causes not Druk, and Druk causes Wrox.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "801",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 9,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes not Blaf, Blaf causes Trune, Trune and Blaf together cause Vork, and Vork causes Lumbo.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "2",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 10,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes not Razz, Razz causes Pex, Pex and Razz together cause Zurn, and Zurn causes Zlim.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "202",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 11,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes not Vank, Vank causes Scud, Scud and Vank together cause Wrenk, and Wrenk causes Klep.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "402",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 12,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes not Blorn, Blorn causes Plim, Plim and Blorn together cause Quaz, and Quaz causes Jext.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "602",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 13,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes not Splee, Splee causes Blen, Blen and Splee together cause Druk, and Druk causes Wrox.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "802",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 14,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf causes Trune, Trune causes Vork, and Vork and Ziklo together cause Lumbo.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "3",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 15,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz causes Pex, Pex causes Zurn, and Zurn and Glent together cause Zlim.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "203",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 16,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank causes Scud, Scud causes Wrenk, and Wrenk and Praf together cause Klep.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "403",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 17,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn causes Plim, Plim causes Quaz, and Quaz and Fizo together cause Jext.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "603",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 18,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee causes Blen, Blen causes Druk, and Druk and Nuv together cause Wrox.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "803",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 19,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf and Trune together cause Vork, and Vork causes Lumbo.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "4",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 20,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz and Pex together cause Zurn, and Zurn causes Zlim.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "204",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 21,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank and Scud together cause Wrenk, and Wrenk causes Klep.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "404",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 22,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn and Plim together cause Quaz, and Quaz causes Jext.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "604",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 23,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee and Blen together cause Druk, and Druk causes Wrox.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "804",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 24,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes not Blaf, Blaf and Trune together cause Vork, Vork causes Lumbo. We observed Trune",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "5",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 25,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes not Razz, Razz and Pex together cause Zurn, Zurn causes Zlim. We observed Pex",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "205",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 26,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes not Vank, Vank and Scud together cause Wrenk, Wrenk causes Klep. We observed Scud",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "405",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 27,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes not Blorn, Blorn and Plim together cause Quaz, Quaz causes Jext. We observed Plim",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "605",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 28,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes not Splee, Splee and Blen together cause Druk, Druk causes Wrox. We observed Blen",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "805",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 29,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo and Blaf together cause Trune, Trune causes Vork, and Vork causes Lumbo.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "6",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 30,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent and Razz together cause Pex, Pex causes Zurn, and Zurn causes Zlim.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "206",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 31,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf and Vank together cause Scud, Scud causes Wrenk, and Wrenk causes Klep.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "406",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 32,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo and Blorn together cause Plim, Plim causes Quaz, and Quaz causes Jext.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "606",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 33,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv and Splee together cause Blen, Blen causes Druk, and Druk causes Wrox.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "806",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 34,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes not Blaf, Blaf causes Trune, Trune causes Vork, and Vork causes Lumbo.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "7",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 35,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes not Razz, Razz causes Pex, Pex causes Zurn, and Zurn causes Zlim.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "207",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 36,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes not Vank, Vank causes Scud, Scud causes Wrenk, and Wrenk causes Klep.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "407",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 37,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes not Blorn, Blorn causes Plim, Plim causes Quaz, and Quaz causes Jext.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "607",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 38,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes not Splee, Splee causes Blen, Blen causes Druk, and Druk causes Wrox.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "807",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 39,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf causes Trune, Trune and Ziklo together cause Vork, and Vork causes Lumbo.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "8",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 40,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz causes Pex, Pex and Glent together cause Zurn, and Zurn causes Zlim.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "208",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 41,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank causes Scud, Scud and Praf together cause Wrenk, and Wrenk causes Klep.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "408",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 42,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn causes Plim, Plim and Fizo together cause Quaz, and Quaz causes Jext.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "608",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 43,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee causes Blen, Blen and Nuv together cause Druk, and Druk causes Wrox.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "808",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 44,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo or Blaf causes Trune, Trune causes Vork, Vork causes Lumbo. We observed Blaf.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "9",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 45,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent or Razz causes Pex, Pex causes Zurn, Zurn causes Zlim. We observed Razz.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "209",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 46,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf or Vank causes Scud, Scud causes Wrenk, Wrenk causes Klep. We observed Vank.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "409",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 47,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo or Blorn causes Plim, Plim causes Quaz, Quaz causes Jext. We observed Blorn.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "609",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 48,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv or Splee causes Blen, Blen causes Druk, Druk causes Wrox. We observed Splee.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "809",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 49,
+      "graph_id": "graph5"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf causes Trune, Trune causes Vork, Vork causes Sline, and Sline causes Lumbo.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "10",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 50,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz causes Pex, Pex causes Zurn, Zurn causes Melf, and Melf causes Zlim.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "210",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 51,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank causes Scud, Scud causes Wrenk, Wrenk causes Yobb, and Yobb causes Klep.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "410",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 52,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn causes Plim, Plim causes Quaz, Quaz causes Skul, and Skul causes Jext.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "610",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 53,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee causes Blen, Blen causes Druk, Druk causes Plog, and Plog causes Wrox.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "810",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 54,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf and Ziklo together cause Trune, Trune causes Vork, Vork causes not Sline, and Sline causes Lumbo.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "11",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 55,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz and Glent together cause Pex, Pex causes Zurn, Zurn causes not Melf, and Melf causes Zlim.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "211",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 56,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank and Praf together cause Scud, Scud causes Wrenk, Wrenk causes not Yobb, and Yobb causes Klep.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "411",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 57,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn and Fizo together cause Plim, Plim causes Quaz, Quaz causes not Skul, and Skul causes Jext.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "611",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 58,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee and Nuv together cause Blen, Blen causes Druk, Druk causes not Plog, and Plog causes Wrox.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "811",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 59,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf causes Trune, Trune causes Vork, Vork and Blaf together cause Sline, and Sline causes Lumbo.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "12",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 60,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz causes Pex, Pex causes Zurn, Zurn and Razz together cause Melf, and Melf causes Zlim.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "212",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 61,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank causes Scud, Scud causes Wrenk, Wrenk and Vank together cause Yobb, and Yobb causes Klep.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "412",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 62,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn causes Plim, Plim causes Quaz, Quaz and Blorn together cause Skul, and Skul causes Jext.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "612",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 63,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee causes Blen, Blen causes Druk, Druk and Splee together cause Plog, and Plog causes Wrox.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "812",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 64,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf and Ziklo together cause Trune, Trune causes Vork, Vork causes Sline, and Sline and Blaf together cause Lumbo.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "13",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 65,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz and Glent together cause Pex, Pex causes Zurn, Zurn causes Melf, and Melf and Razz together cause Zlim.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "213",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 66,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank and Praf together cause Scud, Scud causes Wrenk, Wrenk causes Yobb, and Yobb and Vank together cause Klep.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "413",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 67,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn and Fizo together cause Plim, Plim causes Quaz, Quaz causes Skul, and Skul and Blorn together cause Jext.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "613",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 68,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee and Nuv together cause Blen, Blen causes Druk, Druk causes Plog, and Plog and Splee together cause Wrox.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "813",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 69,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes not Blaf, Blaf causes Trune, Trune or Ziklo causes Vork, Vork causes Sline, and Sline causes Lumbo.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "14",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 70,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes not Razz, Razz causes Pex, Pex or Glent causes Zurn, Zurn causes Melf, and Melf causes Zlim.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "214",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 71,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes not Vank, Vank causes Scud, Scud or Praf causes Wrenk, Wrenk causes Yobb, and Yobb causes Klep.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "414",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 72,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes not Blorn, Blorn causes Plim, Plim or Fizo causes Quaz, Quaz causes Skul, and Skul causes Jext.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "614",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 73,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes not Splee, Splee causes Blen, Blen or Nuv causes Druk, Druk causes Plog, and Plog causes Wrox.",
+    "answer": "yes",
+    "type": "basic",
+    "question_id": "814",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 74,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf and Trune together cause Vork, Vork causes Sline, and Sline causes Lumbo. We observed not Trune.",
+    "answer": "no",
+    "type": "conditional",
+    "question_id": "15",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 75,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz and Pex together cause Zurn, Zurn causes Melf, and Melf causes Zlim. We observed not Pex.",
+    "answer": "no",
+    "type": "conditional",
+    "question_id": "215",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 76,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank and Scud together cause Wrenk, Wrenk causes Yobb, and Yobb causes Klep. We observed not Scud.",
+    "answer": "no",
+    "type": "conditional",
+    "question_id": "415",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 77,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn and Plim together cause Quaz, Quaz causes Skul, and Skul causes Jext. We observed not Plim.",
+    "answer": "no",
+    "type": "conditional",
+    "question_id": "615",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 78,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee and Blen together cause Druk, Druk causes Plog, and Plog causes Wrox. We observed not Blen.",
+    "answer": "no",
+    "type": "conditional",
+    "question_id": "815",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 79,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo or Blaf causes Trune, Trune causes Vork, Vork causes Sline, and Sline causes Lumbo. We observed Blaf.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "16",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 80,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent or Razz causes Pex, Pex causes Zurn, Zurn causes Melf, and Melf causes Zlim. We observed Razz.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "216",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 81,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf or Vank causes Scud, Scud causes Wrenk, Wrenk causes Yobb, and Yobb causes Klep. We observed Vank.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "416",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 82,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo or Blorn causes Plim, Plim causes Quaz, Quaz causes Skul, and Skul causes Jext. We observed Blorn.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "616",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 83,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv or Splee causes Blen, Blen causes Druk, Druk causes Plog, and Plog causes Wrox. We observed Splee.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "816",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 84,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf causes Trune, Trune causes not Vork, Vork and Blaf causes Sline, and Sline causes Lumbo.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "17",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 85,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz causes Pex, Pex causes not Zurn, Zurn and Razz causes Melf, and Melf causes Zlim.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "217",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 86,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank causes Scud, Scud causes not Wrenk, Wrenk and Vank causes Yobb, and Yobb causes Klep.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "417",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 87,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn causes Plim, Plim causes not Quaz, Quaz and Blorn causes Skul, and Skul causes Jext.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "617",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 88,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee causes Blen, Blen causes not Druk, Druk and Splee causes Plog, and Plog causes Wrox.",
+    "answer": "no",
+    "type": "basic",
+    "question_id": "817",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 89,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes Blaf, Blaf or Trune causes Vork, Vork and Sline together cause Lumbo. We observed Trune and Sline.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "18",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 90,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes Razz, Razz or Pex causes Zurn, Zurn and Melf together cause Zlim. We observed Pex and Melf.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "218",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 91,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes Vank, Vank or Scud causes Wrenk, Wrenk and Yobb together cause Klep. We observed Scud and Yobb.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "418",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 92,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes Blorn, Blorn or Plim causes Quaz, Quaz and Skul together cause Jext. We observed Plim and Skul.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "618",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 93,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes Splee, Splee or Blen causes Druk, Druk and Plog together cause Wrox. We observed Blen and Plog.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "818",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 94,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
+    "given_info": "We know that Ziklo causes not Blaf, Blaf and Trune together cause Vork, Vork causes Sline, and Sline causes Lumbo. We observed Trune.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "19",
+    "meta": {
+      "story_id": "nonsense_0",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 95,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Zlim occur if not Glent instead of Glent?",
+    "given_info": "We know that Glent causes not Razz, Razz and Pex together cause Zurn, Zurn causes Melf, and Melf causes Zlim. We observed Pex.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "219",
+    "meta": {
+      "story_id": "nonsense_1",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 96,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Klep occur if not Praf instead of Praf?",
+    "given_info": "We know that Praf causes not Vank, Vank and Scud together cause Wrenk, Wrenk causes Yobb, and Yobb causes Klep. We observed Scud.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "419",
+    "meta": {
+      "story_id": "nonsense_2",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 97,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Jext occur if not Fizo instead of Fizo?",
+    "given_info": "We know that Fizo causes not Blorn, Blorn and Plim together cause Quaz, Quaz causes Skul, and Skul causes Jext. We observed Plim.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "619",
+    "meta": {
+      "story_id": "nonsense_3",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 98,
+      "graph_id": "graph6"
+    }
+  },
+  {
+    "question": "Would Wrox occur if not Nuv instead of Nuv?",
+    "given_info": "We know that Nuv causes not Splee, Splee and Blen together cause Druk, Druk causes Plog, and Plog causes Wrox. We observed Blen.",
+    "answer": "yes",
+    "type": "conditional",
+    "question_id": "819",
+    "meta": {
+      "story_id": "nonsense_4",
+      "rung": 3,
+      "query_type": "det-counterfactual",
+      "model_id": 99,
+      "graph_id": "graph6"
+    }
+  }
+]

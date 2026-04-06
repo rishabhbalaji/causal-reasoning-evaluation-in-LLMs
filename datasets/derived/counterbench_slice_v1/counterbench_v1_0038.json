@@ -1,0 +1,8 @@
+{
+  "id": "counterbench_v1_0038",
+  "given_info": "We know that Fizo causes not Blorn, Blorn causes Plim, Plim causes Quaz, and Quaz causes Jext.",
+  "question": "Would Jext occur if not Fizo instead of Fizo?",
+  "answer": "yes",
+  "type": "basic",
+  "ground_truth": "yes"
+}
