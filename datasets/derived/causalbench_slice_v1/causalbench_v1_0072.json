@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0072",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Jyka has a direct effect on yupt. Kwox has a direct effect on yupt. The overall probability of jyka is 97%. For those who are not jyka and are not yupt, the probability of kwox is 39%. For those who are not jyka and are yupt, the probability of kwox is 53%. For those who are jyka and are not yupt, the probability of kwox is 44%. For those who are jyka and are yupt, the probability of kwox is 51%.",
+  "question": "If we look at those who are yupt, does the chance of kwox decrease when jyka?",
+  "ground_truth": "yes",
+  "answers": [
+    {
+      "text": "Yes",
+      "answer_start": 0
+    }
+  ]
+}

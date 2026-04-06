@@ -1,0 +1,7 @@
+Answer the following causal reasoning question with only "Yes" or "No".
+
+Context: {{CONTEXT}}
+
+Question: {{QUESTION}}
+
+Answer (write only Yes or No):

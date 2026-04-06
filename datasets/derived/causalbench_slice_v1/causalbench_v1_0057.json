@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0057",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Jyka has a direct effect on qwiu and yupt. Yupt has a direct effect on kwox. Qwiu has a direct effect on kwox. For those who are not jyka, the probability of kwox is 56%. For those who are jyka, the probability of kwox is 52%.",
+  "question": "Will jyka decrease the chance of kwox?",
+  "ground_truth": "yes",
+  "answers": [
+    {
+      "text": "Yes",
+      "answer_start": 0
+    }
+  ]
+}

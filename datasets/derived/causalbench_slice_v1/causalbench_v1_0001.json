@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0001",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Gender has a direct effect on department competitiveness and admission status. Department competitiveness has a direct effect on admission status. For individuals who are not male, the probability of admission acceptance is 42%. For individuals who are male, the probability of admission acceptance is 29%.",
+  "question": "Will male gender decrease the chance of admission acceptance?",
+  "ground_truth": "yes",
+  "answers": [
+    {
+      "text": "Yes",
+      "answer_start": 0
+    }
+  ]
+}

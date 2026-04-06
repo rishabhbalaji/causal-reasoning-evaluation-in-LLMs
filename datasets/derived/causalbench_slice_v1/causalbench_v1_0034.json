@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0034",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Ability to speak English has a direct effect on diabetes and lifespan. Smoking has a direct effect on diabetes and lifespan. Diabetes has a direct effect on lifespan. Smoking is unobserved. For people who do not speak English, the probability of a long lifespan is 68%. For people who speak English, the probability of a long lifespan is 37%.",
+  "question": "Will speaking English increase the chance of a long lifespan?",
+  "ground_truth": "no",
+  "answers": [
+    {
+      "text": "No",
+      "answer_start": 0
+    }
+  ]
+}

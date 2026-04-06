@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0042",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Alice waking up has a direct effect on rainfall. Traffic has a direct effect on rainfall.",
+  "question": "To understand how Alice waking up affects rainfall, should we disregard the effect of traffic?",
+  "ground_truth": "yes",
+  "answers": [
+    {
+      "text": "Yes",
+      "answer_start": 0
+    }
+  ]
+}
