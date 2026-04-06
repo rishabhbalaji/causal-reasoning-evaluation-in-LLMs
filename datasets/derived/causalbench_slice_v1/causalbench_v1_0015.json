@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0015",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Unobserved confounders have a direct effect on education level and salary. Proximity to a college has a direct effect on education level. Education level has a direct effect on salary. Unobserved confounders are unobserved. We know that confounder active and close to a college causes college degree or higher. Confounder active or college degree or higher causes high salary.",
+  "question": "If a person lives close to a college and the confounder is active, does this increase the likelihood of achieving a high salary?",
+  "ground_truth": "yes",
+  "answers": [
+    {
+      "text": "Yes",
+      "answer_start": 0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0041",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Personality has a direct effect on relationship status. Appearance has a direct effect on relationship status. For people in a relationship, the correlation between kindness and attractive appearance is 0.09.",
+  "question": "If we look at people in a relationship, does it mean that kindness does not affect attractive appearance?",
+  "ground_truth": "no",
+  "answers": [
+    {
+      "text": "No",
+      "answer_start": 0
+    }
+  ]
+}

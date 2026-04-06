@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0012",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Wibl has a direct effect on vubr and zuph. Zuph has a direct effect on uvzi. Vubr has a direct effect on uvzi. For those who are not wibl and are not zuph, the probability of uvzi is 25%. For those who are not wibl and are zuph, the probability of uvzi is 60%. For those who are wibl and are not zuph, the probability of uvzi is 41%. For those who are wibl and are zuph, the probability of uvzi is 64%. The overall probability of wibl is 73%.",
+  "question": "Will zuph increase the chance of uvzi?",
+  "ground_truth": "yes",
+  "answers": [
+    {
+      "text": "Yes",
+      "answer_start": 0
+    }
+  ]
+}

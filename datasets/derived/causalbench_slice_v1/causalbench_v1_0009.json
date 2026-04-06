@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0009",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Zuph has a direct effect on wibl and uvzi. Wibl has a direct effect on uvzi. We know that zuph causes wibl. zuph and wibl causes uvzi.",
+  "question": "If zuph occurs, would this increase the likelihood of uvzi?",
+  "ground_truth": "yes",
+  "answers": [
+    {
+      "text": "Yes",
+      "answer_start": 0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0094",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Alice waking up has a direct effect on Alice arriving to school. Traffic has a direct effect on Alice arriving to school.",
+  "question": "To understand Alice's arrival at school, considering both her wake-up time and the traffic conditions, which variable significantly affects her ability to arrive on time?",
+  "ground_truth": "yes",
+  "answers": [
+    {
+      "text": "Yes",
+      "answer_start": 0
+    }
+  ]
+}

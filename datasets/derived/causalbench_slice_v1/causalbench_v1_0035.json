@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0035",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Xevo has a direct effect on tijv and gyzp. Tijw has a direct effect on tijv and gyzp. Tijv has a direct effect on gyzp. Tijw is unobserved. For those who are not xevo and are not tijv, the probability of gyzp is 72%. For those who are not xevo and are tijv, the probability of gyzp is 69%. For those who are xevo and are not tijv, the probability of gyzp is 41%. For those who are xevo and are tijv, the probability of gyzp is 81%. For those who are not xevo and are not tijw, the probability of tijv is 79%. For those who are not xevo and are tijw, the probability of tijv is 75%. For those who are xevo and are not tijw, the probability of tijv is 74%. For those who are xevo and are tijw, the probability of tijv is 82%. The overall probability of tijw is 45%.",
+  "question": "If we disregard the mediation effect through tijv, would xevo positively affect gyzp?",
+  "ground_truth": "yes",
+  "answers": [
+    {
+      "text": "Yes",
+      "answer_start": 0
+    }
+  ]
+}

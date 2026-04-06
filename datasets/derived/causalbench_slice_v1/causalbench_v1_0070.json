@@ -1,0 +1,12 @@
+{
+  "id": "causalbench_v1_0070",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Kwox has a direct effect on kwoz. Swoq has a direct effect on kwoz. For those who are not kwox, the probability of kwoz is 52%. For those who are kwox, the probability of kwoz is 55%.",
+  "question": "Will kwox decrease the chance of kwoz?",
+  "ground_truth": "no",
+  "answers": [
+    {
+      "text": "No",
+      "answer_start": 0
+    }
+  ]
+}
