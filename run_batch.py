@@ -33,8 +33,8 @@ def build_config(
     prompt_cfg = experiment_yaml["prompt"]
     logging_cfg = experiment_yaml["logging"]
 
-    runtime_cfg = global_yaml["runtime"]
-    sampling_cfg = global_yaml["sampling"]
+    runtime_cfg = {**global_yaml["runtime"], **experiment_yaml.get("runtime", {})}
+    sampling_cfg = {**global_yaml["sampling"], **experiment_yaml.get("sampling", {})}
 
     # Use log_output_path from logging_cfg if present, otherwise default
     log_path = project_root / logging_cfg.get("output_dir", "logs/output.log")
@@ -122,10 +122,12 @@ def main():
             
             score = result["evaluation"]["score"]
             if score is not None:
-                correct += int(score)
+                em = score["em"] if isinstance(score, dict) else int(score)
+                correct += em
             
             succeeded += 1
-            print(f"[{i}/{total_items}] {item_id} — score: {score}")
+            em_display = score["em"] if isinstance(score, dict) else score
+            print(f"[{i}/{total_items}] {item_id} — em: {em_display}")
             
         except Exception as e:
             failed += 1
