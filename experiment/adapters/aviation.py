@@ -39,18 +39,34 @@ class AviationAdapter:
 
     @staticmethod
     def parse_output(stdout: str) -> Optional[str]:
-        """
-        Extract answer after last 'Answer:' occurrence.
-        """
-        matches = list(re.finditer(r"Answer:\s*", stdout))
-        if not matches:
+        if not stdout:
             return None
 
-        last = matches[-1]
-        answer_raw = stdout[last.end():]
+        stdout = re.sub(r"\[end of text\].*", "", stdout, flags=re.DOTALL)
 
-        answer_clean = re.sub(r"\[end of text\].*", "", answer_raw, flags=re.DOTALL)
-        answer_clean = answer_clean.strip()
+        match = re.search(r"Answer:\s*", stdout)
+        if not match:
+            return None
+
+        answer_raw = stdout[match.end():].strip()
+
+        markers = [
+            r"\n\s*\n\s*\*\*\*",
+            r"\n\s*\n\s*Context:",
+            r"\n\s*\n\s*Question:",
+            r"\n\s*\n\s*Answer:",
+            r"<\|"
+        ]
+        earliest = len(answer_raw)
+        for marker in markers:
+            m = re.search(marker, answer_raw)
+            if m and m.start() < earliest:
+                earliest = m.start()
+
+        answer_clean = answer_raw[:earliest].strip()
+
+        if "\n\n" in answer_clean:
+            answer_clean = answer_clean.split("\n\n")[0].strip()
 
         return answer_clean if answer_clean else None
 
