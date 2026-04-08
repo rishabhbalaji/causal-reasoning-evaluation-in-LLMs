@@ -7,20 +7,11 @@ model:
 
 data:
   dataset_type: causalbench
-  dataset_path: datasets/derived/causalbench_slice_v1/causalbench_v1_0000.json
-  derived_question_path: datasets/derived/causalbench_slice_v1/causalbench_v1_0000.json
+  dataset_path: datasets/slices/causalbench_slice_v1.json
+  derived_question_dir: datasets/derived/causalbench_slice_v1
 
 prompt:
   template_path: prompts/active/causalbench_v1.txt
 
 logging:
   output_dir: logs/runs/causalbench_llama32_3b_q4km_v1.jsonl
-
-sampling:
-  max_tokens: 8
-
-model_file_path: models/gguf/Llama-3.2-3B-Instruct-Q4_K_M.gguf
-llama_binary_path: runtime/llama.cpp/build/bin/llama-completion
-threads: 8
-timeout_seconds: 300
-n_gpu_layers: 99

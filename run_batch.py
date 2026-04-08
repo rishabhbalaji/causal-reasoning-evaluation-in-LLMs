@@ -45,7 +45,7 @@ def build_config(
         experiment_name=experiment_yaml["experiment_name"],
         dataset_type=data_cfg["dataset_type"],
         dataset_path=project_root / data_cfg["dataset_path"],
-        derived_question_path=project_root / data_cfg["derived_question_path"],
+        derived_question_path=project_root / data_cfg.get("derived_question_path", data_cfg.get("derived_question_dir", "")),
 
         template_path=project_root / prompt_cfg["template_path"],
 

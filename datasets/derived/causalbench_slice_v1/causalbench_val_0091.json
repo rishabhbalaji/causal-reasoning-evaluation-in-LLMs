@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0091",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Personality has a direct effect on relationship status. Appearance has a direct effect on relationship status. The overall probability of kindness is 16%. For people with mean personalities and single people, the probability of attractive appearance is 100%. For people with mean personalities and in a relationship, the probability of attractive appearance is 96%. For people with kind personalities and single people, the probability of attractive appearance is 99%. For people with kind personalities and in a relationship, the probability of attractive appearance is 95%.",
+  "question": "If we look at people in a relationship, does the chance of attractive appearance increase when kindness?",
+  "ground_truth": "No",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

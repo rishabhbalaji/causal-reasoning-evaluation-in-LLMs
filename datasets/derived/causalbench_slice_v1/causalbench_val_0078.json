@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0078",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Respiratory issues have a direct effect on hospitalization status. Broken bones have a direct effect on hospitalization status. For hospitalized individuals, the correlation between respiratory issues and broken bones is 0.01.",
+  "question": "If we look at hospitalized individuals, does it mean that respiratory issues affect broken bones?",
+  "ground_truth": "No",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

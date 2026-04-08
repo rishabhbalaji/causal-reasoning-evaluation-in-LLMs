@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0072",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Jyka has a direct effect on yupt and kwox. Yupt has a direct effect on kwox. For those who are not jyka and are not yupt, the probability of kwox is 96%. For those who are not jyka and are yupt, the probability of kwox is 47%. For those who are jyka and are not yupt, the probability of kwox is 69%. For those who are jyka and are yupt, the probability of kwox is 4%. For those who are not jyka, the probability of yupt is 60%. For those who are jyka, the probability of yupt is 70%.",
+  "question": "If we disregard the mediation effect through yupt, would jyka positively affect kwox?",
+  "ground_truth": "No",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0059",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Drinking coffee has a direct effect on hospitalization status. Broken bones has a direct effect on hospitalization status. For hospitalized individuals, the correlation between drinking coffee and broken bones is -0.02.",
+  "question": "If an individual drinks coffee, does it affect their likelihood of having broken bones?",
+  "ground_truth": "No",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

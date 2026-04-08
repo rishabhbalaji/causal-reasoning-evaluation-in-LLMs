@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0074",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: The captain has a direct effect on the private and the corporal. The corporal has a direct effect on prisoner. The private has a direct effect on prisoner. For captains who release prisoners, the probability of the prisoner's death is 33%. For captains who execute prisoners, the probability of the prisoner's death is 89%.",
+  "question": "Will the captain's order to execute the prisoner decrease the chance of the prisoner's death?",
+  "ground_truth": "No",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

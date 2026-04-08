@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0011",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Eating citrus has a direct effect on vitamin C. Vitamin C has a direct effect on scurvy. For patients not consuming citrus, the probability of scurvy is 64%. For patients consuming citrus, the probability of scurvy is 72%.",
+  "question": "Will citrus intake increase the chance of scurvy?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

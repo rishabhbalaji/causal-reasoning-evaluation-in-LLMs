@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0005",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Zuph has a direct effect on wibl and uvzi. Wibl has a direct effect on uvzi. For those who are not zuph, the probability of uvzi is 37%. For those who are zuph, the probability of uvzi is 90%.",
+  "question": "If an individual is zuph, is the chance of observing uvzi higher?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

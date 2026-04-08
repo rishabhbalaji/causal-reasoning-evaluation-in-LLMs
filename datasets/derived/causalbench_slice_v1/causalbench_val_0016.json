@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0016",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Yupt has a direct effect on zupj and muvq. Xyfo has a direct effect on zupj and muvq. Zupj has a direct effect on muvq. Xyfo is unobserved. For those who are not yupt and are not zupj, the probability of muvq is 79%. For those who are not yupt and are zupj, the probability of muvq is 63%. For those who are yupt and are not zupj, the probability of muvq is 52%. For those who are yupt and are zupj, the probability of muvq is 60%.",
+  "question": "If we disregard the mediation effect through zupj, would yupt positively affect muvq?",
+  "ground_truth": "No",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

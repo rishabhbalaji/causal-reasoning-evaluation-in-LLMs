@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0012",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Cwoi has a direct effect on yomx and xevu. Yomx has a direct effect on gwet. Gwet has a direct effect on xevu. Cwoi is unobserved. For those who are not yomx, the probability of gwet is 82%. For those who are yomx, the probability of gwet is 9%. For those who are not yomx and are not gwet, the probability of xevu is 17%. For those who are not yomx and are gwet, the probability of xevu is 89%. For those who are yomx and are not gwet, the probability of xevu is 54%. For those who are yomx and are gwet, the probability of xevu is 50%. The overall probability of yomx is 64%.",
+  "question": "Will yomx increase the chance of xevu?",
+  "ground_truth": "No",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

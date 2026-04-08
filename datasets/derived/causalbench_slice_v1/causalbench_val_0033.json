@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0033",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: CEO has a direct effect on director and manager. Manager has a direct effect on foot size. Director has a direct effect on foot size. For CEOs who fire employees and managers who don't sign termination letters, the probability of large feet is 52%. For CEOs who fire employees and managers who sign termination letters, the probability of large feet is 14%. For CEOs who fire employees and managers who don't sign termination letters, the probability of large feet is 71%. For CEOs who fire employees and managers who sign termination letters, the probability of large feet is 32%. The overall probability of CEO's decision to fire the employee is 98%.",
+  "question": "Will manager signing the termination letter decrease the chance of large feet?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

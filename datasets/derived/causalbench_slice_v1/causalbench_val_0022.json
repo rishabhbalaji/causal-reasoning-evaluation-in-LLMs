@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0022",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Jyka has a direct effect on lirg. Hwax has a direct effect on lirg. For those who are not jyka, the probability of lirg is 43%. For those who are jyka, the probability of lirg is 19%.",
+  "question": "Will jyka decrease the chance of lirg?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}
