@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_61",
+  "context": "The driver slammed on his brakes.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "A deer appeared on the road.",
+    "The car radio shut off."
+  ],
+  "choice_1": "A deer appeared on the road.",
+  "choice_2": "The car radio shut off.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

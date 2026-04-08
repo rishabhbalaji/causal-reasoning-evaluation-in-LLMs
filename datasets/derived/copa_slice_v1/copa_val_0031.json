@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_31",
+  "context": "The woman walked with crutches.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "She shaved her legs.",
+    "She broke her leg."
+  ],
+  "choice_1": "She shaved her legs.",
+  "choice_2": "She broke her leg.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

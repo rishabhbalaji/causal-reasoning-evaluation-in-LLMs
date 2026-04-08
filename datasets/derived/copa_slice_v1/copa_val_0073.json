@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_73",
+  "context": "The seasons changed from summer to autumn.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "People evacuated their homes.",
+    "Leaves fell from the trees."
+  ],
+  "choice_1": "People evacuated their homes.",
+  "choice_2": "Leaves fell from the trees.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

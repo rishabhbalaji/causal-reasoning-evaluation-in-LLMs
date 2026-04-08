@@ -1,0 +1,17 @@
+experiment_name: copa_phi4_q4ks_v1
+
+model:
+  name: phi-4
+  file: models/gguf/phi-4-Q4_K_S.gguf
+  quantisation: Q4_K_S
+
+data:
+  dataset_type: copa
+  dataset_path: datasets/slices/copa_slice_v1.json
+  derived_question_path: datasets/derived/copa_slice_v1/copa_val_0000.json
+
+prompt:
+  template_path: prompts/active/copa_v1.txt
+
+logging:
+  output_dir: logs/runs/copa_phi4_q4ks_v1.jsonl

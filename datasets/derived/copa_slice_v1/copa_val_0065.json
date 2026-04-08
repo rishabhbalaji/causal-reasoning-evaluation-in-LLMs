@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_65",
+  "context": "The man perceived that the woman looked different.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The woman got her hair cut.",
+    "The woman wore a bracelet."
+  ],
+  "choice_1": "The woman got her hair cut.",
+  "choice_2": "The woman wore a bracelet.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

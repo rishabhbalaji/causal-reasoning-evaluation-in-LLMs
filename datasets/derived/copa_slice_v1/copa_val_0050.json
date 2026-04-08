@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_50",
+  "context": "My skin broke out into a rash.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "I brushed against poison ivy in my yard.",
+    "I eradicated the poison ivy from my yard."
+  ],
+  "choice_1": "I brushed against poison ivy in my yard.",
+  "choice_2": "I eradicated the poison ivy from my yard.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

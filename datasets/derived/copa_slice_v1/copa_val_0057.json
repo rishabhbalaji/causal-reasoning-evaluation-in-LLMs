@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_57",
+  "context": "The key was missing from my pants pocket.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The pocket had a hole.",
+    "The pants were new."
+  ],
+  "choice_1": "The pocket had a hole.",
+  "choice_2": "The pants were new.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

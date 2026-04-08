@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_87",
+  "context": "The couple got engaged.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "They planned a wedding.",
+    "They took some time apart."
+  ],
+  "choice_1": "They planned a wedding.",
+  "choice_2": "They took some time apart.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

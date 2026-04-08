@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_60",
+  "context": "The mother called an ambulance.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "Her son lost his cat.",
+    "Her son fell out of his bed."
+  ],
+  "choice_1": "Her son lost his cat.",
+  "choice_2": "Her son fell out of his bed.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

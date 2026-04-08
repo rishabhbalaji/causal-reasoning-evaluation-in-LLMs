@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_3",
+  "context": "I wanted to conserve energy.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "I swept the floor in the unoccupied room.",
+    "I shut off the light in the unoccupied room."
+  ],
+  "choice_1": "I swept the floor in the unoccupied room.",
+  "choice_2": "I shut off the light in the unoccupied room.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

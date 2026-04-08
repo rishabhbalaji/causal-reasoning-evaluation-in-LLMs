@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_47",
+  "context": "The ring on my finger got stuck.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "My finger swelled.",
+    "I chipped my fingernail."
+  ],
+  "choice_1": "My finger swelled.",
+  "choice_2": "I chipped my fingernail.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

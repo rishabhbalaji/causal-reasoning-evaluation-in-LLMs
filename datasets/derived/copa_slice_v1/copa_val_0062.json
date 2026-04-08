@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_62",
+  "context": "The lock opened.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "I turned the key in the lock.",
+    "I made a duplicate of the key."
+  ],
+  "choice_1": "I turned the key in the lock.",
+  "choice_2": "I made a duplicate of the key.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

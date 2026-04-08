@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_98",
+  "context": "The computer was expensive to fix.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "I got it repaired.",
+    "I bought a new one."
+  ],
+  "choice_1": "I got it repaired.",
+  "choice_2": "I bought a new one.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_25",
+  "context": "The driver got a flat tire.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "He went over the speed limit.",
+    "He ran over a nail."
+  ],
+  "choice_1": "He went over the speed limit.",
+  "choice_2": "He ran over a nail.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

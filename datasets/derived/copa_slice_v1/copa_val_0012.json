@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_12",
+  "context": "My computer crashed.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "I installed new speakers.",
+    "I lost all my data."
+  ],
+  "choice_1": "I installed new speakers.",
+  "choice_2": "I lost all my data.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

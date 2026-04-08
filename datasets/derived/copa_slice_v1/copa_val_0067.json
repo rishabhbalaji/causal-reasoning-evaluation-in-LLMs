@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_67",
+  "context": "The dog barked.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The cat lounged on the couch.",
+    "A knock sounded at the door."
+  ],
+  "choice_1": "The cat lounged on the couch.",
+  "choice_2": "A knock sounded at the door.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

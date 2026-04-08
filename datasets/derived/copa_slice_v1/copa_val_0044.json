@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_44",
+  "context": "The journalist wrote a biography about the humanitarian's life.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The humanitarian was difficult for the journalist to interview.",
+    "The journalist was intrigued by the humanitarian's work."
+  ],
+  "choice_1": "The humanitarian was difficult for the journalist to interview.",
+  "choice_2": "The journalist was intrigued by the humanitarian's work.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

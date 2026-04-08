@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_82",
+  "context": "The jewelry thieves were caught.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The stolen jewelry was returned to its owners.",
+    "The cost of the stolen jewelry was calculated."
+  ],
+  "choice_1": "The stolen jewelry was returned to its owners.",
+  "choice_2": "The cost of the stolen jewelry was calculated.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

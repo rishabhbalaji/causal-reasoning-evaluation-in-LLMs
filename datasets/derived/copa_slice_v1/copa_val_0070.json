@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_70",
+  "context": "The woman asked the man to leave.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "He insulted her.",
+    "He thanked her."
+  ],
+  "choice_1": "He insulted her.",
+  "choice_2": "He thanked her.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

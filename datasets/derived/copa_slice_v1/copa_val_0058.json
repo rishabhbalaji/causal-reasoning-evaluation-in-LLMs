@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_58",
+  "context": "The man fainted.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "He took a nap.",
+    "He ran a marathon."
+  ],
+  "choice_1": "He took a nap.",
+  "choice_2": "He ran a marathon.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

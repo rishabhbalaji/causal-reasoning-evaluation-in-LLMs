@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_55",
+  "context": "The boy skipped dinner.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "His mother cooked his favorite meal.",
+    "He ate a big lunch."
+  ],
+  "choice_1": "His mother cooked his favorite meal.",
+  "choice_2": "He ate a big lunch.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

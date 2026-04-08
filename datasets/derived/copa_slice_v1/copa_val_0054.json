@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_54",
+  "context": "The child learned how to read.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "He began attending school.",
+    "He skipped a grade in school."
+  ],
+  "choice_1": "He began attending school.",
+  "choice_2": "He skipped a grade in school.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

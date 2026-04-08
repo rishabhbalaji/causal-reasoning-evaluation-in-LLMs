@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_4",
+  "context": "The hamburger meat browned.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The cook froze it.",
+    "The cook grilled it."
+  ],
+  "choice_1": "The cook froze it.",
+  "choice_2": "The cook grilled it.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

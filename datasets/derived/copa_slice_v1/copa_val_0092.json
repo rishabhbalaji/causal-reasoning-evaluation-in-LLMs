@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_92",
+  "context": "The man received a parking ticket.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "He parallel parked on the street.",
+    "The parking meter expired."
+  ],
+  "choice_1": "He parallel parked on the street.",
+  "choice_2": "The parking meter expired.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_30",
+  "context": "The secretary put the caller on hold.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The caller's phone lost reception.",
+    "The caller waited on the line."
+  ],
+  "choice_1": "The caller's phone lost reception.",
+  "choice_2": "The caller waited on the line.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

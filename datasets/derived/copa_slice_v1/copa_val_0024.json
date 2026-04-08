@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_24",
+  "context": "The man confessed his love for the woman.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The woman rejected him.",
+    "The woman envied him."
+  ],
+  "choice_1": "The woman rejected him.",
+  "choice_2": "The woman envied him.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

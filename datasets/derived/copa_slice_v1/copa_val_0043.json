@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_43",
+  "context": "The student was in a rush to get to school on time.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "He left his assignment at home.",
+    "He brought his lunch to school."
+  ],
+  "choice_1": "He left his assignment at home.",
+  "choice_2": "He brought his lunch to school.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

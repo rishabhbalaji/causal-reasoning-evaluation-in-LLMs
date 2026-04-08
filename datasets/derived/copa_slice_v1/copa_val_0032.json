@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_32",
+  "context": "I coughed.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "I inhaled smoke.",
+    "I lowered my voice."
+  ],
+  "choice_1": "I inhaled smoke.",
+  "choice_2": "I lowered my voice.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_52",
+  "context": "The detective revealed an anomaly in the case.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "He finalized his theory.",
+    "He scrapped his theory."
+  ],
+  "choice_1": "He finalized his theory.",
+  "choice_2": "He scrapped his theory.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

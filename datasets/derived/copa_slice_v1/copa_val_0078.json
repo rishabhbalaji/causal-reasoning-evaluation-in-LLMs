@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_78",
+  "context": "I stayed up late.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "I had vivid dreams that night.",
+    "I was tired in the morning."
+  ],
+  "choice_1": "I had vivid dreams that night.",
+  "choice_2": "I was tired in the morning.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}
