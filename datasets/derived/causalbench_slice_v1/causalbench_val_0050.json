@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0050",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Unobserved confounders have a direct effect on drug taken and freckles. Treatment assignment has a direct effect on drug taken. Drug taken has a direct effect on freckles. Unobserved confounders are unobserved. We know that confounder active or assignment of drug treatment causes taking of all assigned drugs. Confounder active or taking of all assigned drugs causes freckles.",
+  "question": "If the patient takes all assigned drugs, does this increase the chance of developing freckles?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

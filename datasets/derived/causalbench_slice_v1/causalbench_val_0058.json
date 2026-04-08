@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0058",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Kwox has a direct effect on swoq and kwoz. Swoq has a direct effect on kwoz. For those who are not kwox and are not swoq, the probability of kwoz is 24%. For those who are not kwox and are swoq, the probability of kwoz is 15%. For those who are kwox and are not swoq, the probability of kwoz is 8%. For those who are kwox and are swoq, the probability of kwoz is 51%. For those who are not kwox, the probability of swoq is 12%. For those who are kwox, the probability of swoq is 50%.",
+  "question": "If we disregard the mediation effect through swoq, would kwox negatively affect kwoz?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

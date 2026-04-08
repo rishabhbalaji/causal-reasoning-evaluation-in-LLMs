@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0018",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Jyka has a direct effect on yupt. Yupt has a direct effect on kwox. For those who are not jyka, the probability of kwox is 71%. For those who are jyka, the probability of kwox is 67%.",
+  "question": "Will jyka decrease the chance of kwox?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

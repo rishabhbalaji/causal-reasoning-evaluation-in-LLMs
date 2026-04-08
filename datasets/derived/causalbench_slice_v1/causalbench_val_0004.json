@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0004",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Ability to speak English has a direct effect on diabetes and lifespan. Smoking has a direct effect on diabetes and lifespan. Diabetes has a direct effect on lifespan. Smoking is unobserved. For people who do not speak English and without diabetes, the probability of a long lifespan is 72%. For people who do not speak English and with diabetes, the probability of a long lifespan is 47%. For people who speak English and without diabetes, the probability of a long lifespan is 48%. For people who speak English and with diabetes, the probability of a long lifespan is 22%.",
+  "question": "If we disregard the mediation effect through diabetes, would ability to speak English negatively affect lifespan?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

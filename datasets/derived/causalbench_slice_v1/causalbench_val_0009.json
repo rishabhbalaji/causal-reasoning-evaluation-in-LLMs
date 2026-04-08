@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0009",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Having a sister has a direct effect on blood pressure and heart condition. Blood pressure has a direct effect on heart condition. For people who do not have a sister, the probability of a healthy heart is 80%. For people who have a sister, the probability of a healthy heart is 22%.",
+  "question": "Will having a sister decrease the chance of a healthy heart?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

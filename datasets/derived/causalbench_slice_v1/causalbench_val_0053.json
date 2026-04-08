@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0053",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Yupt has a direct effect on qwiu and jyka. Jyka has a direct effect on kwox. Qwiu has a direct effect on kwox.",
+  "question": "For those who are jyka, does being qwiu decrease the likelihood of seeing kwox?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

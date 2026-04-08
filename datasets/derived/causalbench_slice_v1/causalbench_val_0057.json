@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0057",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Personality has a direct effect on relationship status. Freckles has a direct effect on relationship status. For people in a relationship, the correlation between kindness and freckles is -0.08.",
+  "question": "If kindness increases, will the presence of freckles decrease?",
+  "ground_truth": "No",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

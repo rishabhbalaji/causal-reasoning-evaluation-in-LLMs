@@ -1,0 +1,17 @@
+experiment_name: causalbench_phi4_q4ks_v1
+
+model:
+  name: phi-4
+  file: models/gguf/phi-4-Q4_K_S.gguf
+  quantisation: Q4_K_S
+
+data:
+  dataset_type: causalbench
+  dataset_path: datasets/slices/causalbench_slice_v1.json
+  derived_question_dir: datasets/derived/causalbench_slice_v1
+
+prompt:
+  template_path: prompts/active/causalbench_v1.txt
+
+logging:
+  output_dir: logs/runs/causalbench_phi4_q4ks_v1.jsonl

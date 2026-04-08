@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0031",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Maternal smoking status has a direct effect on infant's birth weight and infant mortality. Health condition has a direct effect on infant's birth weight and infant mortality. Infant's birth weight has a direct effect on infant mortality. Health condition is unobserved. For infants with nonsmoking mothers and low infant birth weight, the probability of high infant mortality is 48%. For infants with nonsmoking mothers and normal infant birth weight, the probability of high infant mortality is 72%. For infants with smoking mothers and low infant birth weight, the probability of high infant mortality is 16%. For infants with smoking mothers and normal infant birth weight, the probability of high infant mortality is 37%.",
+  "question": "If we disregard the mediation effect through infant's birth weight, would maternal smoking status negatively affect infant mortality?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

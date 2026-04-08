@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0056",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Cwoi has a direct effect on yomx and xevu. Gwet has a direct effect on yomx. Yomx has a direct effect on xevu. Cwoi is unobserved.",
+  "question": "Knowing that cwoi or gwet causes yomx, and both are not observed in an individual, would the absence of yomx necessarily lead to the absence of xevu?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

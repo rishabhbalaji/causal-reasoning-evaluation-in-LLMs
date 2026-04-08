@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0040",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Drinking coffee has a direct effect on room. The candle has a direct effect on room. For people who do not drink coffee, the probability of a dark room is 84%. For people who drink coffee, the probability of a dark room is 50%.",
+  "question": "Will drinking coffee decrease the chance of a dark room?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

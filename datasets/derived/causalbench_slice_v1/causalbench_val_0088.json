@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0088",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Swoq has a direct effect on muvy and kwox. Kwox has a direct effect on kwoz. Muvy has a direct effect on kwoz. For those who are not swoq and are not kwox, the probability of kwoz is 66%. For those who are not swoq and are kwox, the probability of kwoz is 62%. For those who are swoq and are not kwox, the probability of kwoz is 65%. For those who are swoq and are kwox, the probability of kwoz is 84%. The overall probability of swoq is 72%.",
+  "question": "Will kwox increase the chance of kwoz?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

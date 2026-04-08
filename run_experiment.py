@@ -4,6 +4,7 @@ import sys
 import yaml
 import json
 from pathlib import Path
+import argparse
 
 from experiment.engine import run_experiment
 from experiment.schema import ExperimentConfig
@@ -25,6 +26,7 @@ def build_config(
     experiment_yaml: dict,
     global_yaml: dict,
     project_root: Path,
+    item_override: str = None,
 ) -> ExperimentConfig:
 
     model_cfg = experiment_yaml["model"]
@@ -35,11 +37,19 @@ def build_config(
     runtime_cfg = global_yaml["runtime"]
     sampling_cfg = global_yaml["sampling"]
 
+    if item_override:
+        derived_question_path = project_root / data_cfg["derived_question_dir"] / f"{item_override}.json"
+    else:
+        derived_question_path = project_root / data_cfg.get("derived_question_path", data_cfg.get("derived_question_dir", ""))
+
+    dataset_path_str = data_cfg.get("dataset_path", data_cfg.get("derived_question_path", ""))
+    dataset_path = project_root / dataset_path_str
+
     return ExperimentConfig(
         experiment_name=experiment_yaml["experiment_name"],
         dataset_type=data_cfg["dataset_type"],
-        dataset_path=project_root / data_cfg["derived_question_path"],
-        derived_question_path=project_root / data_cfg["derived_question_path"],
+        dataset_path=dataset_path,
+        derived_question_path=derived_question_path,
 
         template_path=project_root / prompt_cfg["template_path"],
 
@@ -60,13 +70,14 @@ def build_config(
     )
 
 def main():
-
-    if len(sys.argv) != 2:
-        sys.exit("Usage: run_experiment.py <experiment_config.yaml>")
+    parser = argparse.ArgumentParser(description="Run a single experiment.")
+    parser.add_argument("config", help="Path to experiment_config.yaml")
+    parser.add_argument("--item", help="Optional item ID to run", default=None)
+    args = parser.parse_args()
 
     project_root = Path(__file__).resolve().parent
 
-    experiment_config_path = Path(sys.argv[1]).resolve()
+    experiment_config_path = Path(args.config).resolve()
     global_config_path = project_root / "configs" / "global.yaml"
 
     if not experiment_config_path.is_file():
@@ -82,6 +93,7 @@ def main():
         experiment_yaml,
         global_yaml,
         project_root,
+        args.item,
     )
 
     prompts_root = project_root / "prompts" / "active"

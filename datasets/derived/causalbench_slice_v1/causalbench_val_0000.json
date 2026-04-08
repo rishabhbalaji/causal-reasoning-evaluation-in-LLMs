@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0000",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: CEO has a direct effect on director and having visited England. Having visited England has a direct effect on employee. Director has a direct effect on employee. We know that CEO's decision to fire the employee causes not having visited England and director signing the termination letter. having visited England and director signing the termination letter causes employee being fired. We observed the CEO decides to retain the employee.",
+  "question": "Would changing “having visited England” to “not having visited England” automatically lead to the employee being fired?",
+  "ground_truth": "No",
+  "meta": {
+    "bucket": "A_directional",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}

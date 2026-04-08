@@ -1,0 +1,11 @@
+{
+  "id": "causalbench_val_0077",
+  "context": "Imagine a self-contained, hypothetical world with only the following conditions, and without any unmentioned factors or causal relationships: Talent has a direct effect on elite institution admission status. Effort has a direct effect on elite institution admission status. The overall probability of talent is 47%. For students who are not talented and rejected from elite institutions, the probability of being hard-working is 41%. For students who are not talented and accepted to elite institutions, the probability of being hard-working is 76%. For students who are talented and rejected from elite institutions, the probability of being hard-working is 34%. For students who are talented and accepted to elite institutions, the probability of being hard-working is 61%.",
+  "question": "If we look at students accepted to elite institutions, does the chance of being hard-working decrease when talented?",
+  "ground_truth": "Yes",
+  "meta": {
+    "bucket": "C_probability",
+    "slice_version": "causalbench_l1_v2_strict",
+    "sampling_strategy": "2D_stratified_exclusive"
+  }
+}
