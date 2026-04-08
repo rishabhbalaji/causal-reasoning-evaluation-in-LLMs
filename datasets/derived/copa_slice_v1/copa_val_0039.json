@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_39",
+  "context": "The man grew old.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "His hair turned gray.",
+    "He sold his belongings."
+  ],
+  "choice_1": "His hair turned gray.",
+  "choice_2": "He sold his belongings.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_97",
+  "context": "The airline mishandled my luggage.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "They offered me compensation.",
+    "They cancelled my flight."
+  ],
+  "choice_1": "They offered me compensation.",
+  "choice_2": "They cancelled my flight.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

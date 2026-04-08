@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_41",
+  "context": "I twisted the cap off the soda bottle.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The soda fizzed.",
+    "The soda leaked out."
+  ],
+  "choice_1": "The soda fizzed.",
+  "choice_2": "The soda leaked out.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

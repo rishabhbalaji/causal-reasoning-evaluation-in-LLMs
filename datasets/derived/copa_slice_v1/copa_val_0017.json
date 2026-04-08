@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_17",
+  "context": "The kidnappers released the hostage.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "They accepted ransom money.",
+    "They escaped from jail."
+  ],
+  "choice_1": "They accepted ransom money.",
+  "choice_2": "They escaped from jail.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

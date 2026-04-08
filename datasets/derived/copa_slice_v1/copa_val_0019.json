@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_19",
+  "context": "The woman ran her finger under cold water.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "She burned her finger on the toaster.",
+    "She put a diamond ring on her finger."
+  ],
+  "choice_1": "She burned her finger on the toaster.",
+  "choice_2": "She put a diamond ring on her finger.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

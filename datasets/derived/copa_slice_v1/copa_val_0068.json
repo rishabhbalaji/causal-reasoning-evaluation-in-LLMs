@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_68",
+  "context": "Plans were announced to replace a local park with a shopping mall.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "Environmentalists started a petition.",
+    "Environmentalists produced a documentary."
+  ],
+  "choice_1": "Environmentalists started a petition.",
+  "choice_2": "Environmentalists produced a documentary.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

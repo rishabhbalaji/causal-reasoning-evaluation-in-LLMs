@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_77",
+  "context": "My closet was messy.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "I organized it.",
+    "I decorated it."
+  ],
+  "choice_1": "I organized it.",
+  "choice_2": "I decorated it.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

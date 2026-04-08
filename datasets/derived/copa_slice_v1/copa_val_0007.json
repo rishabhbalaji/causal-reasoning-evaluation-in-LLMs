@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_7",
+  "context": "My eyes became red and puffy.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "I was sobbing.",
+    "I was laughing."
+  ],
+  "choice_1": "I was sobbing.",
+  "choice_2": "I was laughing.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

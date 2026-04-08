@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_48",
+  "context": "I pulled the rubber band.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "It flung across the room.",
+    "It stretched."
+  ],
+  "choice_1": "It flung across the room.",
+  "choice_2": "It stretched.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

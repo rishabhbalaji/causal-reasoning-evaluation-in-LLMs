@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_90",
+  "context": "I lit the candle.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "Wax dripped off the candle.",
+    "The wax on the candle hardened."
+  ],
+  "choice_1": "Wax dripped off the candle.",
+  "choice_2": "The wax on the candle hardened.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

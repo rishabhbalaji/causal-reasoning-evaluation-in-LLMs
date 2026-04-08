@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_9",
+  "context": "The man drank heavily at the party.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "He had a headache the next day.",
+    "He had a runny nose the next day."
+  ],
+  "choice_1": "He had a headache the next day.",
+  "choice_2": "He had a runny nose the next day.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_22",
+  "context": "I put my hands under the running faucet.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The soap rinsed off my hands.",
+    "The water splashed in my face."
+  ],
+  "choice_1": "The soap rinsed off my hands.",
+  "choice_2": "The water splashed in my face.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

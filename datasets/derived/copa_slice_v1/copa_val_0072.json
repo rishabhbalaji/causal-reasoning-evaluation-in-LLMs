@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_72",
+  "context": "The teacher assigned homework to the students.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "The students passed notes.",
+    "The students groaned."
+  ],
+  "choice_1": "The students passed notes.",
+  "choice_2": "The students groaned.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_59",
+  "context": "The man lost the competition.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The competition was sabotaged.",
+    "He intimidated his competitors."
+  ],
+  "choice_1": "The competition was sabotaged.",
+  "choice_2": "He intimidated his competitors.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

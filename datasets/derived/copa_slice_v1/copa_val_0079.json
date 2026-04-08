@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_79",
+  "context": "The man's pocket jingled as he walked.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "His pocket was filled with coins.",
+    "He sewed the hole in his pocket."
+  ],
+  "choice_1": "His pocket was filled with coins.",
+  "choice_2": "He sewed the hole in his pocket.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

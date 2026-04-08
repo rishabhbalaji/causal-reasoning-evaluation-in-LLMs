@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_45",
+  "context": "The man defied the authorities of the church.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "He donated money to the church.",
+    "He was excommunicated from the church."
+  ],
+  "choice_1": "He donated money to the church.",
+  "choice_2": "He was excommunicated from the church.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

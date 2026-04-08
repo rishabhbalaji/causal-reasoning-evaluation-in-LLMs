@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_28",
+  "context": "The girl refused to eat her vegetables.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "Her father told her to drink her milk.",
+    "Her father took away her dessert."
+  ],
+  "choice_1": "Her father told her to drink her milk.",
+  "choice_2": "Her father took away her dessert.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_85",
+  "context": "The woman read the newspaper.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "She discovered the outcome of the election.",
+    "She casted a vote in the election."
+  ],
+  "choice_1": "She discovered the outcome of the election.",
+  "choice_2": "She casted a vote in the election.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

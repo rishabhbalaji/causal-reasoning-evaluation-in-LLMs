@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_94",
+  "context": "The girl wanted to wear earrings.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "She got her ears pierced.",
+    "She got a tattoo."
+  ],
+  "choice_1": "She got her ears pierced.",
+  "choice_2": "She got a tattoo.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

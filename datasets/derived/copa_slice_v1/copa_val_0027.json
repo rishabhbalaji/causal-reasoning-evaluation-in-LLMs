@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_27",
+  "context": "The driver turned on the car's headlights.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "He heard thunder.",
+    "The sun went down."
+  ],
+  "choice_1": "He heard thunder.",
+  "choice_2": "The sun went down.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_18",
+  "context": "The cook's eyes watered.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "He ran out of onions.",
+    "He cut an onion."
+  ],
+  "choice_1": "He ran out of onions.",
+  "choice_2": "He cut an onion.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

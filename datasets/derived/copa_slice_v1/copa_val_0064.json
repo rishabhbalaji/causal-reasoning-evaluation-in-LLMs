@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_64",
+  "context": "The animal species became endangered.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "Their habitat was destroyed.",
+    "Their predators went extinct."
+  ],
+  "choice_1": "Their habitat was destroyed.",
+  "choice_2": "Their predators went extinct.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

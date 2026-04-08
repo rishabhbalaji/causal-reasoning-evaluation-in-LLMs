@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_46",
+  "context": "The woman's hair fell in her face.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "She pulled her hair back with a clip.",
+    "She lathered shampoo into her hair."
+  ],
+  "choice_1": "She pulled her hair back with a clip.",
+  "choice_2": "She lathered shampoo into her hair.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

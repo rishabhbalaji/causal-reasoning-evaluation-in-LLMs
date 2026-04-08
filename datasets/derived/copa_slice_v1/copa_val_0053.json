@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_53",
+  "context": "The boy threw a temper tantrum.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "His brother took his toys from him.",
+    "He shared his toys with his brother."
+  ],
+  "choice_1": "His brother took his toys from him.",
+  "choice_2": "He shared his toys with his brother.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

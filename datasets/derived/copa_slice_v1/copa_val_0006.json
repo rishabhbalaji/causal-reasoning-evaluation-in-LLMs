@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_6",
+  "context": "I decided to stay home for the night.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The forecast called for storms.",
+    "My friends urged me to go out."
+  ],
+  "choice_1": "The forecast called for storms.",
+  "choice_2": "My friends urged me to go out.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

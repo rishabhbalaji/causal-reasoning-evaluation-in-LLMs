@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_86",
+  "context": "The sick child coughed on his friend.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "His friend got sick.",
+    "His friend sneezed."
+  ],
+  "choice_1": "His friend got sick.",
+  "choice_2": "His friend sneezed.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

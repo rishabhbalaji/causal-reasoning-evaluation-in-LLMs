@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_10",
+  "context": "The bowling ball knocked over the bowling pins.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "The man rolled the bowling ball down the alley.",
+    "The man dropped the bowling ball on his foot."
+  ],
+  "choice_1": "The man rolled the bowling ball down the alley.",
+  "choice_2": "The man dropped the bowling ball on his foot.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

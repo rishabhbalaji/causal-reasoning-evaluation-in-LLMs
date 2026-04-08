@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_69",
+  "context": "The couple was happy to see each other.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "They kissed.",
+    "They rested."
+  ],
+  "choice_1": "They kissed.",
+  "choice_2": "They rested.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

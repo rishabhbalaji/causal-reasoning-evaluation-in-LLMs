@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_13",
+  "context": "The woman resigned from her job.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "She aspired to hold an executive position in the firm.",
+    "She believed her superiors were acting unethically."
+  ],
+  "choice_1": "She aspired to hold an executive position in the firm.",
+  "choice_2": "She believed her superiors were acting unethically.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}

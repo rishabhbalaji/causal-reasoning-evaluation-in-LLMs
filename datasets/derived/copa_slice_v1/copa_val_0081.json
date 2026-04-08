@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_81",
+  "context": "The horse bucked.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "A fly bit the horse.",
+    "The rider stroked the horse."
+  ],
+  "choice_1": "A fly bit the horse.",
+  "choice_2": "The rider stroked the horse.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

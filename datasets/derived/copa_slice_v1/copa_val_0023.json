@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_23",
+  "context": "The man dressed in his best suit.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "He scheduled a meeting with an important client.",
+    "His wife bought him a new tie."
+  ],
+  "choice_1": "He scheduled a meeting with an important client.",
+  "choice_2": "His wife bought him a new tie.",
+  "label": 0,
+  "meta": {
+    "question_type": "cause"
+  }
+}

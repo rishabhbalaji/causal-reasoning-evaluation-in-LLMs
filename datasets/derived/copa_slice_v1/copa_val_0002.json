@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_2",
+  "context": "The woman retired.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "She received her pension.",
+    "She paid off her mortgage."
+  ],
+  "choice_1": "She received her pension.",
+  "choice_2": "She paid off her mortgage.",
+  "label": 0,
+  "meta": {
+    "question_type": "effect"
+  }
+}

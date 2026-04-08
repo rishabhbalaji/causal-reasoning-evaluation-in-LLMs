@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_83",
+  "context": "Political violence broke out in the nation.",
+  "question": "Which option is the most likely effect?",
+  "choices": [
+    "Many citizens relocated to the capitol.",
+    "Many citizens took refuge in other territories."
+  ],
+  "choice_1": "Many citizens relocated to the capitol.",
+  "choice_2": "Many citizens took refuge in other territories.",
+  "label": 1,
+  "meta": {
+    "question_type": "effect"
+  }
+}

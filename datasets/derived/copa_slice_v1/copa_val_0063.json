@@ -1,0 +1,15 @@
+{
+  "id": "copa_val_63",
+  "context": "I put rubber gloves on.",
+  "question": "Which option is the most likely cause?",
+  "choices": [
+    "I was preparing to wash my hands.",
+    "I was preparing to clean the bathroom."
+  ],
+  "choice_1": "I was preparing to wash my hands.",
+  "choice_2": "I was preparing to clean the bathroom.",
+  "label": 1,
+  "meta": {
+    "question_type": "cause"
+  }
+}
