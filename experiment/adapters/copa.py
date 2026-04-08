@@ -53,12 +53,10 @@ class CopaAdapter:
         """
 
         # Look for explicit 1 or 2
-        match = re.search(r"\b([12])\b", stdout)
-        if match:
-            return int(match.group(1)) - 1  # convert to 0/1
-
-        # Fallback: try matching option text (risky but useful)
-        return None
+        matches = list(re.finditer(r"\b([12])\b", stdout))
+        if not matches:
+            return None
+        return int(matches[-1].group(1)) - 1  # last match = model answer, not echoed option
 
     # -------------------------
     # Evaluation
