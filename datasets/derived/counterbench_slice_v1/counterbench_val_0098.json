@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0098",
+  "given_info": "We know that Praf causes Vank, Vank and Praf together cause Scud, Scud causes Wrenk, Wrenk causes not Yobb, and Yobb causes Klep.",
+  "question": "Assume not Praf, and based on this assumption, further suppose not Yobb. Would Klep occur?",
+  "ground_truth": "no",
+  "meta": {
+    "type": "nested",
+    "question_id": "569"
+  }
+}

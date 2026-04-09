@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0007",
+  "given_info": "We know that Nuv causes Splee, Splee causes Blen, Blen causes not Druk, Druk causes Plog, Plog causes Skrim, Skrim causes Zimb, and Zimb causes Wrox.",
+  "question": "Assume not Nuv, and based on this assumption, further suppose not Plog. Would Wrox occur?",
+  "ground_truth": "no",
+  "meta": {
+    "type": "nested",
+    "question_id": "964"
+  }
+}

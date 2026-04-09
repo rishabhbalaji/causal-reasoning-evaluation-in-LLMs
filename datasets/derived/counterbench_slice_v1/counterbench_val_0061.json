@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0061",
+  "given_info": "We know that Praf causes Vank and Wrenk, Vank causes not Scud, Scud and Wrenk together cause Klep. We observed not Vank.  ",
+  "question": "Would Klep occur if not Praf instead of Praf?",
+  "ground_truth": "no",
+  "meta": {
+    "type": "conditional",
+    "question_id": "482"
+  }
+}

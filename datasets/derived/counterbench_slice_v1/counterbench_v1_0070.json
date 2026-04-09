@@ -1,8 +1,0 @@
-{
-  "id": "counterbench_v1_0070",
-  "given_info": "We know that Ziklo causes not Blaf, Blaf causes Trune, Trune or Ziklo causes Vork, Vork causes Sline, and Sline causes Lumbo.",
-  "question": "Would Lumbo occur if not Ziklo instead of Ziklo?",
-  "answer": "yes",
-  "type": "basic",
-  "ground_truth": "yes"
-}

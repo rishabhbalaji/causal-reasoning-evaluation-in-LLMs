@@ -1,0 +1,17 @@
+experiment_name: counterbench_qwen25_14b_q4km_v1
+
+model:
+  name: qwen2.5-14b-instruct
+  file: models/gguf/Qwen2.5-14B-Instruct-Q4_K_M.gguf
+  quantisation: Q4_K_M
+
+data:
+  dataset_type: counterbench
+  dataset_path: datasets/slices/counterbench_slice_v1.json
+  derived_question_dir: datasets/derived/counterbench_slice_v1
+
+prompt:
+  template_path: prompts/active/counterbench_v1.txt
+
+logging:
+  output_dir: logs/runs/counterbench_qwen25_14b_q4km_v1.jsonl

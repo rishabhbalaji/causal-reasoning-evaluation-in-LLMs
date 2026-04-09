@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0038",
+  "given_info": "We know that Fizo causes Blorn, Blorn causes not Plim, Plim and Quaz together cause Skul, Skul causes Triv, Triv and Fizo together cause Yex, and Yex causes Jext. We observed Plim and Quaz",
+  "question": "Would Jext occur if not Fizo instead of Fizo?",
+  "ground_truth": "yes",
+  "meta": {
+    "type": "conditional",
+    "question_id": "673"
+  }
+}

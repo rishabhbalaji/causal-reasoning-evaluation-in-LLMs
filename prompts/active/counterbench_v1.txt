@@ -1,7 +1,3 @@
-Answer the following counterfactual reasoning question with only "Yes" or "No".
-
-Given information: {{GIVEN_INFO}}
-
+Scenario: {{GIVEN_INFO}}
 Question: {{QUESTION}}
-
-Answer (write only Yes or No):
+Answer the question with a single word: "Yes" or "No".

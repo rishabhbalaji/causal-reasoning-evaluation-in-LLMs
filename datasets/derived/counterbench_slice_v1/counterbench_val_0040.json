@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0040",
+  "given_info": "We know that Praf causes Vank and Scud, Scud causes Wrenk, Wrenk causes Yobb, Yobb causes Glim, Glim causes Spog and Torb, and Torb causes Klep.",
+  "question": "Would Klep occur if not Praf instead of Praf?",
+  "ground_truth": "no",
+  "meta": {
+    "type": "basic",
+    "question_id": "499"
+  }
+}
