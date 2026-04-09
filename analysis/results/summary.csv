@@ -1,0 +1,15 @@
+dataset,model,version,n_items,em_correct,em_accuracy,mean_f1,null_predictions
+aviation,llama32_3b_q4km,v1,2,0,0.0000,,2
+aviation,llama32_3b_q4km,v2,100,13,0.1300,0.3278,0
+aviation,llama32_3b_q4km,v4,101,13,0.1287,0.5714,0
+aviation,phi4_q4ks,v1,100,5,0.0500,0.2628,1
+aviation,qwen25_14b_q4km,v1,100,5,0.0500,0.1642,0
+causalbench,llama32_3b_q4km,v1,100,52,0.5200,,0
+causalbench,phi4_q4ks,v1,100,84,0.8400,,0
+causalbench,qwen25_14b_q4km,v1,100,74,0.7400,,0
+copa,llama32_3b_q4km,v1,100,81,0.8100,,0
+copa,phi4_q4ks,v1,100,45,0.4500,,0
+copa,qwen25_14b_q4km,v1,100,98,0.9800,,0
+counterbench,llama32_3b_q4km,v1,100,55,0.5500,0.5500,0
+counterbench,phi4_q4ks,v1,100,56,0.5600,0.5600,0
+counterbench,qwen25_14b_q4km,v1,100,61,0.6100,0.6100,0
