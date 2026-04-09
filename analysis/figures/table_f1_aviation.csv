@@ -1,0 +1,5 @@
+Model,n_items,em_correct,em_accuracy,mean_f1
+Llama 3.2 3B,100,13,0.1300,0.3278
+Phi-4 14B,100,5,0.0500,0.2628
+Qwen 2.5 14B,100,5,0.0500,0.1642
+* phi4 n_items=100 but 1 null prediction excluded from F1 mean
