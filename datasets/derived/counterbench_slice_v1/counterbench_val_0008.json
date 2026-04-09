@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0008",
+  "given_info": "We know that Ziklo causes Blaf, Blaf causes Trune, Trune or not Blaf causes Vork, Vork causes Sline, Sline causes Frim, Frim causes Qado, and Qado and Sline together cause Lumbo.",
+  "question": "Assume not Ziklo, and based on this assumption, further suppose not Trune. Would Lumbo occur?",
+  "ground_truth": "yes",
+  "meta": {
+    "type": "nested",
+    "question_id": "155"
+  }
+}

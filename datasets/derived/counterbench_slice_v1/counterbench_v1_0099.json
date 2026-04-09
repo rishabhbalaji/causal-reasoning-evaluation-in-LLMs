@@ -1,8 +1,0 @@
-{
-  "id": "counterbench_v1_0099",
-  "given_info": "We know that Nuv causes not Splee, Splee and Blen together cause Druk, Druk causes Plog, and Plog causes Wrox. We observed Blen.",
-  "question": "Would Wrox occur if not Nuv instead of Nuv?",
-  "answer": "yes",
-  "type": "conditional",
-  "ground_truth": "yes"
-}

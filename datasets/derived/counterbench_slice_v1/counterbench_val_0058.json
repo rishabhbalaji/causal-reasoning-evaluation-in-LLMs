@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0058",
+  "given_info": "We know that Glent causes not Razz, Razz causes Pex, Pex or Glent causes Zurn, Zurn causes not Melf, and Melf causes Zlim.",
+  "question": "Would Zlim occur if not Glent and not Zurn?",
+  "ground_truth": "yes",
+  "meta": {
+    "type": "joint",
+    "question_id": "337"
+  }
+}

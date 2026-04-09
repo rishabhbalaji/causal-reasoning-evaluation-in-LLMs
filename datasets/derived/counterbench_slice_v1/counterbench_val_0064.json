@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0064",
+  "given_info": "We know that Glent causes Razz, Razz causes Pex, Pex causes not Zurn, Zurn causes Melf, Melf causes Crip, Crip causes Flen, and Flen causes Zlim.",
+  "question": "Assume not Glent, and based on this assumption, further suppose not Melf. Would Zlim occur?",
+  "ground_truth": "no",
+  "meta": {
+    "type": "nested",
+    "question_id": "364"
+  }
+}

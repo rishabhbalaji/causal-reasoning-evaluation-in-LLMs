@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0018",
+  "given_info": "We know that Nuv causes not Splee, Nuv causes Blen, Splee and Blen and Druk together cause Plog, Blen or Plog cause not Druk, Druk causes Skrim, and Skrim causes Wrox. We observed Splee",
+  "question": "Would Wrox occur if not Nuv instead of Nuv?",
+  "ground_truth": "yes",
+  "meta": {
+    "type": "conditional",
+    "question_id": "865"
+  }
+}

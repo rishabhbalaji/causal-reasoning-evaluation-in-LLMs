@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0068",
+  "given_info": "We know that Praf causes Vank, Vank and Praf together cause Scud, Scud and Vank together cause Wrenk, Wrenk causes Yobb, Yobb and Wrenk together cause Glim, Glim causes Spog, and Spog causes Klep.",
+  "question": "Would Klep occur if not Praf and not Vank?",
+  "ground_truth": "no",
+  "meta": {
+    "type": "joint",
+    "question_id": "513"
+  }
+}

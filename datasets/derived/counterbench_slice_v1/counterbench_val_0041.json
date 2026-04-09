@@ -1,0 +1,10 @@
+{
+  "id": "counterbench_val_0041",
+  "given_info": "We know that Glent causes Razz and Pex, Pex causes Zurn, Zurn causes Melf, Melf causes Crip, Crip causes Flen and Tork, and Tork causes Zlim.",
+  "question": "Assume not Glent, and based on this assumption, further suppose not Melf. Would Zlim occur?",
+  "ground_truth": "no",
+  "meta": {
+    "type": "nested",
+    "question_id": "352"
+  }
+}
