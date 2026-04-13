@@ -1,0 +1,7 @@
+{{CONTEXT}}
+
+{{QUESTION}}
+
+First consider: what would happen if the intervention were in the opposite direction? Now answer the original question.
+Answer ONLY with exactly one word: Yes or No.
+Answer:

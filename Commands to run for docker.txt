@@ -12,3 +12,37 @@ Commands to run for docker
 python run_experiment.py configs/experiments/aviation_qa_llama32_3b_q4km_q001_v1.yaml
 
 gemini --resume 465546f2-89b2-4dac-97b1-711ae7e87227
+
+watch -n1 'python3 -c "
+import glob, json, os
+files = glob.glob(\"logs/runs/*.jsonl\")
+if not files:
+    print(\"No logs found.\")
+    exit(0)
+progress, latest, accuracy = [], [], []
+for f in sorted(files):
+    fname = os.path.basename(f)
+    name = fname.replace(\".jsonl\", \"\")
+    with open(f, \"r\", encoding=\"utf-8\") as file:
+        lines = [l.strip() for l in file if l.strip()]
+
+    c = len(lines)
+    progress.append(f\"{c}/100  {fname}\")
+
+    if c > 0:
+        # Latest EM
+        last_d = json.loads(lines[-1])
+        score = last_d.get(\"evaluation\", {}).get(\"score\")
+        em = score.get(\"em\", \"?\") if isinstance(score, dict) else score
+        latest.append(f\"em={em}  {name}\")
+
+        # Complete Accuracy
+        s = 0
+        for l in lines:
+            sc = json.loads(l).get(\"evaluation\", {}).get(\"score\")
+            s += sc.get(\"em\", 0) if isinstance(sc, dict) else (int(sc) if sc is not None else 0)
+        accuracy.append(f\"{s}/{c} ({s/c:.1%})  {name}\")
+print(\"=== Progress ===\n\" + \"\n\".join(progress))
+print(\"\n=== Latest EM scores ===\n\" + \"\n\".join(latest))
+print(\"\n=== Complete EM Accuracy ===\n\" + \"\n\".join(accuracy))
+"'

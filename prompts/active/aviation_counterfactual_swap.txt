@@ -1,0 +1,10 @@
+Provide a direct answer to the question using only the information given. Do not explain your reasoning unless the question explicitly requests explanation.
+
+Context:
+{{CONTEXT}}
+
+Question:
+{{QUESTION}}
+
+Before answering, consider: if the sequence of events had unfolded differently, how would the outcome change? Now answer the original question directly.
+Answer:

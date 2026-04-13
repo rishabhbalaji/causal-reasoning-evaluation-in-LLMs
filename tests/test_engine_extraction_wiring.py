@@ -48,12 +48,18 @@ def test_output_extraction_version_in_experiment_inputs(tmp_path):
     # Create dummy files for Path fields
     d_path = tmp_path / "dataset.csv"
     dq_path = tmp_path / "dq.json"
-    t_path = tmp_path / "template.txt"
+    t_path = tmp_path / "prompts" / "aviation_baseline.txt"
     m_path = tmp_path / "model.gguf"
     l_path = tmp_path / "llama"
+    prompts_root = tmp_path / "prompts"
     
-    for p in [d_path, dq_path, t_path, m_path, l_path]:
-        p.write_text("dummy")
+    # Create all necessary files and directories
+    d_path.write_text("dummy")
+    dq_path.write_text("dummy")
+    prompts_root.mkdir(exist_ok=True)
+    t_path.write_text("dummy")
+    m_path.write_text("dummy")
+    l_path.write_text("dummy")
 
     cfg = ExperimentConfig(
         experiment_name="test_exp",
@@ -65,9 +71,10 @@ def test_output_extraction_version_in_experiment_inputs(tmp_path):
         sampling_policy={"temp": 0.0},
         threads=1,
         timeout_seconds=10,
-        dataset_type="aviation"
+        dataset_type="aviation",
+        active_prompt_root=prompts_root
     )
     
-    inputs = prepare_experiment_inputs(cfg)
+    inputs = prepare_experiment_inputs(cfg, prompts_root)
     assert "output_extraction_version" in inputs
     assert inputs["output_extraction_version"] == OUTPUT_EXTRACTION_VERSION

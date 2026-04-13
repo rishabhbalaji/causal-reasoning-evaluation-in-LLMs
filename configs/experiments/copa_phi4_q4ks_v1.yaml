@@ -8,10 +8,10 @@ model:
 data:
   dataset_type: copa
   dataset_path: datasets/slices/copa_slice_v1.json
-  derived_question_path: datasets/derived/copa_slice_v1/copa_val_0000.json
+  derived_question_path: datasets/derived/copa_slice_v1
 
 prompt:
-  template_path: prompts/active/copa_v1.txt
+  template_path: prompts/active/baseline_v2.txt
 
 logging:
   output_dir: logs/runs/copa_phi4_q4ks_v1.jsonl

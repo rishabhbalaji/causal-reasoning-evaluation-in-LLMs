@@ -8,6 +8,7 @@ PATTERN = re.compile(
     r"^(?P<dataset>aviation|copa|causalbench|counterbench)"
     r"_(?P<model>llama32_3b_q4km|phi4_q4ks|qwen25_14b_q4km)"
     r"(?:_q\d+)?"          # skip optional question-ID segment (e.g. _q001)
+    r"_(?P<variant>baseline|counterfactual_swap|minimal_assumption|temporal_reversal)"
     r"_(?P<version>v\d+)"
     r"\.jsonl$"
 )
@@ -27,6 +28,7 @@ def main():
             
         dataset = match.group("dataset")
         model = match.group("model")
+        variant = match.group("variant")
         version = match.group("version")
         
         n_items = 0
@@ -77,6 +79,7 @@ def main():
         rows.append({
             "dataset": dataset,
             "model": model,
+            "prompt_variant": variant,
             "version": version,
             "n_items": n_items,
             "em_correct": em_correct,
@@ -85,13 +88,13 @@ def main():
             "null_predictions": null_predictions
         })
 
-    rows.sort(key=lambda x: (x["dataset"], x["model"], x["version"]))
+    rows.sort(key=lambda x: (x["dataset"], x["model"], x["prompt_variant"], x["version"]))
     
     out_dir = Path("analysis/results")
     out_dir.mkdir(parents=True, exist_ok=True)
     out_file = out_dir / "summary.csv"
     
-    fieldnames = ["dataset", "model", "version", "n_items", "em_correct", "em_accuracy", "mean_f1", "null_predictions"]
+    fieldnames = ["dataset", "model", "prompt_variant", "version", "n_items", "em_correct", "em_accuracy", "mean_f1", "null_predictions"]
     
     with open(out_file, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)

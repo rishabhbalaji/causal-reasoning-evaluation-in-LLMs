@@ -25,13 +25,15 @@ class CausalBenchAdapter:
 
     @staticmethod
     def parse_output(stdout: str) -> Optional[str]:
-        matches = list(re.finditer(r"\b(Yes|No)\b", stdout, re.IGNORECASE))
+        stdout = re.sub(r"\[end of text\].*", "", stdout, flags=re.DOTALL)
+        matches = list(re.finditer(r"\b(yes|no)\b", stdout, re.IGNORECASE))
         if not matches:
             return None
-        return matches[-1].group(1).capitalize()
+        return matches[-1].group(1).lower()
 
     @staticmethod
     def evaluate(prediction: Optional[str], ground_truth: str) -> Dict[str, int]:
         if prediction is None:
             return {"em": 0}
-        return {"em": int(prediction == ground_truth)}
+        match = int(prediction.strip().lower() == ground_truth.strip().lower())
+        return {"em": match}

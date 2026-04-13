@@ -42,10 +42,13 @@ def _ensure_file_exists(path: Path, label: str) -> None:
 # -----------------------------
 
 
-def prepare_experiment_inputs(cfg: ExperimentConfig) -> dict:
+def prepare_experiment_inputs(cfg: ExperimentConfig, prompts_root: Path) -> dict:
     _ensure_file_exists(cfg.dataset_path, "Dataset file")
     _ensure_file_exists(cfg.derived_question_path, "Derived question file")
-    _ensure_file_exists(cfg.template_path, "Template file")
+    
+    template_path = prompts_root / f"{cfg.dataset_type}_{cfg.prompt_variant}.txt"
+    _ensure_file_exists(template_path, "Template file")
+    
     _ensure_file_exists(cfg.model_file_path, "Model file")
     _ensure_file_exists(cfg.llama_binary_path, "LLaMA binary")
 
@@ -59,7 +62,7 @@ def prepare_experiment_inputs(cfg: ExperimentConfig) -> dict:
         "inputs": {
             "dataset_path": str(cfg.dataset_path.resolve()),
             "derived_question_path": str(cfg.derived_question_path.resolve()),
-            "template_path": str(cfg.template_path.resolve()),
+            "template_path": str(template_path.resolve()),
             "model_file_path": str(cfg.model_file_path.resolve()),
             "llama_binary_path": str(cfg.llama_binary_path.resolve()),
             "threads": cfg.threads,
@@ -248,7 +251,7 @@ def evaluate_output(
     adapter = get_adapter(dataset_type)
     input_data = adapter.build_input(derived_question)
 
-    extraction_result = extract(stdout_text)
+    extraction_result = extract(stdout_text, task_type=dataset_type)
     prediction = adapter.parse_output(extraction_result.stripped)
 
     # Use "label" for COPA, "ground_truth" for others
@@ -276,7 +279,7 @@ def run_experiment(
     cfg: ExperimentConfig,
     prompts_root: Path,
 ) -> dict:
-    experiment_inputs = prepare_experiment_inputs(cfg)
+    experiment_inputs = prepare_experiment_inputs(cfg, prompts_root)
 
     derived_question, dataset_block = build_dataset_provenance(experiment_inputs)
 
@@ -292,15 +295,24 @@ def run_experiment(
         experiment_inputs,
     )
 
+    stdout_text = output_block["stdout"]
+    if stdout_text.startswith(rendered_prompt):
+        stdout_text = stdout_text[len(rendered_prompt):]
+
     evaluation_block = evaluate_output(
         cfg.dataset_type,
         derived_question,
-        output_block["stdout"],
+        stdout_text,
     )
 
     result = {
+        "run_id": str(uuid4()),
+        "model": cfg.model_file_path.stem,
+        "dataset": cfg.dataset_type,
+        "version": "v1",
+        "prompt_variant": cfg.prompt_variant,
         "experiment": experiment_inputs,
-        "dataset": dataset_block,
+        "dataset_block": dataset_block,
         "stimulus": stimulus_block,
         "runtime": runtime_block,
         "output": {

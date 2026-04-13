@@ -1,0 +1,3 @@
+{{GIVEN_INFO}}
+Question: {{QUESTION}}
+First consider what occurs in the actual world. Then consider what changes when the stated condition is reversed. Based on this, answer: Yes or No.

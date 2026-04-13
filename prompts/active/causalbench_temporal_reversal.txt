@@ -1,0 +1,8 @@
+Consider the following causal system. Working backwards from the target variable, determine whether the intervention would propagate.
+
+{{CONTEXT}}
+
+{{QUESTION}}
+
+Answer ONLY with exactly one word: Yes or No.
+Answer:

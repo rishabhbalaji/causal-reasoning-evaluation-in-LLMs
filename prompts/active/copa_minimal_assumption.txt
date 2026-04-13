@@ -1,0 +1,5 @@
+{{CONTEXT}}
+{{QUESTION}}
+1. {{ choice_1 }}
+2. {{ choice_2 }}
+Answer:

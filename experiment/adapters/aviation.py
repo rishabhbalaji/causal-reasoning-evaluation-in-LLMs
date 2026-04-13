@@ -45,10 +45,10 @@ class AviationAdapter:
         stdout = re.sub(r"\[end of text\].*", "", stdout, flags=re.DOTALL)
 
         match = re.search(r"Answer:\s*", stdout)
-        if not match:
-            return None
-
-        answer_raw = stdout[match.end():].strip()
+        if match:
+            answer_raw = stdout[match.end():].strip()
+        else:
+            answer_raw = stdout.strip()
 
         markers = [
             r"\n\s*\n\s*\*\*\*",
@@ -68,7 +68,7 @@ class AviationAdapter:
         if "\n\n" in answer_clean:
             answer_clean = answer_clean.split("\n\n")[0].strip()
 
-        return answer_clean if answer_clean else None
+        return answer_clean if answer_clean else answer_raw.strip()
 
     # -------------------------
     # Evaluation

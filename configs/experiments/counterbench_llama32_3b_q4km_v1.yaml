@@ -8,10 +8,10 @@ model:
 data:
   dataset_type: counterbench
   dataset_path: datasets/slices/counterbench_slice_v1.json
-  derived_question_dir: datasets/derived/counterbench_slice_v1
+  derived_question_path: datasets/derived/counterbench_slice_v1
 
 prompt:
-  template_path: prompts/active/counterbench_v1.txt
+  template_path: prompts/active/baseline_v2.txt
 
 logging:
   output_dir: logs/runs/counterbench_llama32_3b_q4km_v1.jsonl

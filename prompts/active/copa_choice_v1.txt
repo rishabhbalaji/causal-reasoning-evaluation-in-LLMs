@@ -3,7 +3,7 @@
 {{QUESTION}}
 
 Options:
-1. {{CHOICE_1}}
-2. {{CHOICE_2}}
+1. {{ choice_1 }}
+2. {{ choice_2 }}
 
 Answer (ONLY write 1 or 2):

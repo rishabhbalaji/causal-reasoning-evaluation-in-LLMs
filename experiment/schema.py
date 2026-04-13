@@ -25,6 +25,7 @@ class ExperimentConfig:
     timeout_seconds: int
 
     dataset_type: str  # "aviation" | "copa" | "causalbench" | "counterbench"
+    prompt_variant: str = "baseline"
 
     active_prompt_root: Path = field(default_factory=lambda: Path("."))
     log_output_path: Path = field(default_factory=lambda: Path("logs/output.log"))

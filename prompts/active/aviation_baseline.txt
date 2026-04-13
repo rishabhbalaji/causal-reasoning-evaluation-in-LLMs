@@ -1,0 +1,9 @@
+Provide a direct answer to the question using only the information given. Do not explain your reasoning unless the question explicitly requests explanation.
+
+Context:
+{{CONTEXT}}
+
+Question:
+{{QUESTION}}
+
+Answer:

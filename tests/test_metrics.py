@@ -1,6 +1,7 @@
 import pytest
 from experiment.metrics import normalize_text, f1_score
 from experiment.adapters.aviation import AviationAdapter
+from experiment.adapters.causalbench import CausalBenchAdapter
 
 def test_normalize_text_lowercases():
     assert normalize_text("Hello World") == "hello world"
@@ -43,3 +44,41 @@ def test_aviation_evaluate_returns_dict():
     assert "f1" in result
     assert result["em"] == 0
     assert result["f1"] > 0.5
+
+def test_causalbench_evaluate_lowercase_matches():
+    """Test that CausalBench evaluation is case-insensitive."""
+    adapter = CausalBenchAdapter()
+    
+    # Test lowercase prediction vs capitalized ground truth
+    result1 = adapter.evaluate("yes", "Yes")
+    assert result1["em"] == 1, "yes should match Yes"
+    
+    result2 = adapter.evaluate("no", "No")
+    assert result2["em"] == 1, "no should match No"
+    
+    # Test mixed casing
+    result3 = adapter.evaluate("YES", "yes")
+    assert result3["em"] == 1, "YES should match yes"
+    
+    result4 = adapter.evaluate("No", "NO")
+    assert result4["em"] == 1, "No should match NO"
+    
+    # Test mismatches still fail
+    result5 = adapter.evaluate("yes", "No")
+    assert result5["em"] == 0, "yes should not match No"
+
+def test_causalbench_parse_output_returns_lowercase():
+    """Test that CausalBench parse_output returns lowercase for consistency."""
+    adapter = CausalBenchAdapter()
+    
+    # Test uppercase in output
+    result1 = adapter.parse_output("Answer: YES")
+    assert result1 == "yes", "parse_output should return lowercase"
+    
+    # Test mixed case
+    result2 = adapter.parse_output("Answer: No")
+    assert result2 == "no", "parse_output should return lowercase"
+    
+    # Test lowercase in output
+    result3 = adapter.parse_output("Answer: yes")
+    assert result3 == "yes", "parse_output should return lowercase"

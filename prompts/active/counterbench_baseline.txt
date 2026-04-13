@@ -1,0 +1,3 @@
+{{GIVEN_INFO}}
+Question: {{QUESTION}}
+Answer the question with a single word: "Yes" or "No".

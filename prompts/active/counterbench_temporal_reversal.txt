@@ -1,0 +1,5 @@
+In the following causal chain, trace the consequences backwards from the final outcome. Now answer whether the counterfactual intervention would reach that outcome.
+
+{{GIVEN_INFO}}
+Question: {{QUESTION}}
+Yes or No:

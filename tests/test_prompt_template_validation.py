@@ -100,3 +100,32 @@ def test_given_info_without_question_fails(tmp_path):
 
     with pytest.raises(PromptTemplateError, match=f"\\{QUESTION_TOKEN} must appear exactly once"):
         load_and_validate_template(cfg)
+
+def test_all_active_templates_pass():
+    """Smoke test: All templates in prompts/active must pass validation."""
+    active_dir = Path(__file__).resolve().parents[1] / "prompts" / "active"
+    
+    if not active_dir.is_dir():
+        pytest.skip(f"Active prompts directory not found: {active_dir}")
+    
+    # Collect all .txt files in active/
+    template_files = sorted(active_dir.glob("*.txt"))
+    
+    if not template_files:
+        pytest.skip(f"No template files found in {active_dir}")
+    
+    failures = []
+    for template_path in template_files:
+        try:
+            cfg = PromptConfig(
+                template_path=template_path,
+                active_root=active_dir
+            )
+            load_and_validate_template(cfg)
+        except Exception as e:
+            failures.append((template_path.name, str(e)))
+    
+    if failures:
+        failure_msg = "\n".join([f"  {name}: {error}" for name, error in failures])
+        pytest.fail(f"The following active templates failed validation:\n{failure_msg}")
+

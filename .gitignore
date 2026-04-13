@@ -70,3 +70,7 @@ output.txt
 
 .gemini/
 build/
+logs/runs/*.jsonl
+logs/dummy.jsonl
+logs/failed/
+.vscode/

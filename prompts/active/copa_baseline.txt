@@ -1,0 +1,11 @@
+Select the correct answer.
+
+Context: {{CONTEXT}}
+
+Question: {{QUESTION}}
+
+Options:
+1. {{ choice_1 }}
+2. {{ choice_2 }}
+
+Answer (ONLY write 1 or 2):

@@ -1,0 +1,11 @@
+Select the correct answer.
+
+Context: {{CONTEXT}}
+
+Question: {{QUESTION}}
+
+Options:
+1. {{ choice_1 }}
+2. {{ choice_2 }}
+
+Before selecting, consider what would happen if the cause were reversed. Which option remains the most plausible effect or cause? Answer (ONLY write 1 or 2):
