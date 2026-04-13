@@ -1,5 +1,10 @@
-Model,n_items,em_correct,em_accuracy,mean_f1
-Llama 3.2 3B,100,13,0.1300,0.3278
-Phi-4 14B,100,5,0.0500,0.2628
-Qwen 2.5 14B,100,5,0.0500,0.1642
-* phi4 n_items=100 but 1 null prediction excluded from F1 mean
+Variant,Model,n_items,em_correct,em_accuracy,mean_f1,mean_bertscore_f1
+baseline,Llama 3.2 3B,100,12,0.1200,0.3220,0.2752
+baseline,Phi-4 14B,100,1,0.0100,0.0412,0.0347
+baseline,Qwen 2.5 14B,100,2,0.0200,0.1465,0.1026
+counterfactual_swap,Llama 3.2 3B,100,13,0.1300,0.3213,0.2645
+counterfactual_swap,Phi-4 14B,100,2,0.0200,0.1797,0.1433
+counterfactual_swap,Qwen 2.5 14B,100,0,0.0000,0.1365,0.0996
+minimal_assumption,Llama 3.2 3B,100,0,0.0000,0.0980,0.0326
+minimal_assumption,Phi-4 14B,100,0,0.0000,0.0506,-0.0122
+minimal_assumption,Qwen 2.5 14B,100,0,0.0000,0.1202,0.0923

@@ -15,8 +15,7 @@ def main():
     canonical_rows = []
     for row in raw_rows:
         n_items = int(row['n_items'])
-        nulls = int(row['null_predictions'])
-        if n_items == 100 and nulls == 0:
+        if n_items == 100:
             canonical_rows.append(row)
 
     DATASET_LABELS = {
@@ -80,7 +79,7 @@ def main():
     out_b = out_dir / "table_f1_aviation.csv"
     with open(out_b, 'w', newline='', encoding='utf-8') as f:
         writer = csv.writer(f)
-        writer.writerow(["Variant", "Model", "n_items", "em_correct", "em_accuracy", "mean_f1"])
+        writer.writerow(["Variant", "Model", "n_items", "em_correct", "em_accuracy", "mean_f1", "mean_bertscore_f1"])
         for var in VARIANT_ORDER:
             for mod in MODEL_ORDER:
                 val = data[var]["aviation"].get(mod)
@@ -91,7 +90,8 @@ def main():
                         val['n_items'],
                         val['em_correct'],
                         f"{float(val['em_accuracy']):.4f}",
-                        val['mean_f1']
+                        val['mean_f1'],
+                        val.get('mean_bertscore_f1', '')
                     ])
 
     # OUTPUT C: fig_em_by_dataset.png
@@ -183,6 +183,34 @@ def main():
         
     plt.tight_layout()
     plt.savefig(fig_e, bbox_inches='tight')
+    plt.close()
+
+    # OUTPUT F: fig_bertscore_aviation.png
+    fig_f = out_dir / "fig_bertscore_aviation.png"
+    fig, ax = plt.subplots(figsize=(10, 6), dpi=300)
+    
+    x_var = np.arange(len(VARIANT_ORDER))
+    width = 0.25
+    for i, mod in enumerate(MODEL_ORDER):
+        b_f1_vals = []
+        for var in VARIANT_ORDER:
+            val = data[var]["aviation"].get(mod)
+            if val and val.get('mean_bertscore_f1'):
+                b_f1_vals.append(float(val['mean_bertscore_f1']))
+            else:
+                b_f1_vals.append(0.0)
+        offset = (i - 1) * width
+        ax.bar(x_var + offset, b_f1_vals, width, label=MODEL_LABELS[mod])
+        
+    ax.set_ylabel('Mean BERTScore F1')
+    ax.set_title('Aviation — Mean BERTScore F1 by Model and Variant')
+    ax.set_xticks(x_var)
+    ax.set_xticklabels(VARIANT_ORDER)
+    ax.set_ylim(0, 1.0)
+    ax.legend(loc='upper right')
+    
+    plt.tight_layout()
+    plt.savefig(fig_f, bbox_inches='tight')
     plt.close()
 
     print("All outputs generated in analysis/figures/")

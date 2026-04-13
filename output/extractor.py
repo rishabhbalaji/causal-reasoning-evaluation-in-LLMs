@@ -4,12 +4,12 @@ import string
 from output.schema import ExtractionResult
 
 def _extract_after_answer_marker(stdout: str) -> str | None:
-    marker = "Answer:"
-    idx = stdout.rfind(marker)
-    if idx == -1:
+    matches = list(re.finditer(r'Answer[^:]*:', stdout))
+    if not matches:
         return None
     
-    after = stdout[idx + len(marker):]
+    last_match = matches[-1]
+    after = stdout[last_match.end():]
     after = after.strip()
     
     after = after.replace("[end of text]", "")
@@ -25,9 +25,19 @@ def extract(raw_stdout: str, task_type: str = "copa") -> ExtractionResult:
         if task_type == "aviation":
             stripped = after_answer
         else:
-            tokens = after_answer.split()
+            after_answer_stripped = after_answer.strip()
+            tokens = after_answer_stripped.split()
             if tokens:
-                stripped = tokens[0].strip(string.punctuation)
+                first_token = tokens[0].rstrip(".,")
+                first_token_lower = first_token.lower()
+                if first_token_lower in ("1", "2"):
+                    stripped = first_token_lower
+                elif first_token_lower == "yes":
+                    stripped = "Yes"
+                elif first_token_lower == "no":
+                    stripped = "No"
+                else:
+                    stripped = after_answer_stripped
             else:
                 stripped = ""
     else:

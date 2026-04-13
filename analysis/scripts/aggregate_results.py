@@ -34,6 +34,7 @@ def main():
         n_items = 0
         em_correct = 0
         f1_values = []
+        bertscore_f1_values = []
         null_predictions = 0
         
         with open(path, "r", encoding="utf-8") as f:
@@ -54,16 +55,20 @@ def main():
                     null_predictions += 1
                 
                 score = eval_block.get("score")
-                if isinstance(score, dict):
-                    em = score.get("em", 0)
-                    f1 = score.get("f1", None)
-                else:
+                if dataset == "copa":
                     em = int(score) if score is not None else 0
                     f1 = None
+                    bertscore_f1 = eval_block.get("bertscore_f1", None)
+                else:
+                    em = score.get("em", 0) if isinstance(score, dict) else 0
+                    f1 = score.get("f1", None) if isinstance(score, dict) else None
+                    bertscore_f1 = score.get("bertscore_f1", None) if isinstance(score, dict) else None
                 
                 em_correct += em
                 if f1 is not None:
                     f1_values.append(f1)
+                if bertscore_f1 is not None:
+                    bertscore_f1_values.append(bertscore_f1)
 
         if n_items == 0:
             continue
@@ -76,6 +81,12 @@ def main():
         else:
             mean_f1_str = ""
             
+        if bertscore_f1_values:
+            mean_bertscore_f1 = sum(bertscore_f1_values) / len(bertscore_f1_values)
+            mean_bertscore_f1_str = f"{mean_bertscore_f1:.4f}"
+        else:
+            mean_bertscore_f1_str = ""
+            
         rows.append({
             "dataset": dataset,
             "model": model,
@@ -85,6 +96,7 @@ def main():
             "em_correct": em_correct,
             "em_accuracy": f"{em_accuracy:.4f}",
             "mean_f1": mean_f1_str,
+            "mean_bertscore_f1": mean_bertscore_f1_str,
             "null_predictions": null_predictions
         })
 
@@ -94,7 +106,7 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     out_file = out_dir / "summary.csv"
     
-    fieldnames = ["dataset", "model", "prompt_variant", "version", "n_items", "em_correct", "em_accuracy", "mean_f1", "null_predictions"]
+    fieldnames = ["dataset", "model", "prompt_variant", "version", "n_items", "em_correct", "em_accuracy", "mean_f1", "mean_bertscore_f1", "null_predictions"]
     
     with open(out_file, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)

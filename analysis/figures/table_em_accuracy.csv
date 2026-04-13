@@ -1,5 +1,18 @@
-Dataset,Llama 3.2 3B,Phi-4 14B,Qwen 2.5 14B,Random Baseline
-Level 1: Causal QA (Extractive),13.0%,5.0%,5.0%,N/A
-Level 2: Causal Reasoning (Choice),81.0%,45.0%,98.0%,50.0%
-Level 3a: Causal Discovery (Binary),52.0%,84.0%,74.0%,50.0%
-Level 3b: Counterfactual Reasoning (Binary),55.0%,56.0%,61.0%,50.0%
+Variant,Dataset,Llama 3.2 3B,Phi-4 14B,Qwen 2.5 14B,Random Baseline
+baseline,Level 1: Causal QA (Extractive),12.0%,1.0%,2.0%,N/A
+,Level 2: Causal Reasoning (Choice),90.0%,0.0%,96.0%,50.0%
+,Level 3a: Causal Discovery (Binary),52.0%,85.0%,76.0%,50.0%
+,Level 3b: Counterfactual Reasoning (Binary),66.0%,57.0%,73.0%,50.0%
+counterfactual_swap,Level 1: Causal QA (Extractive),13.0%,2.0%,0.0%,N/A
+,Level 2: Causal Reasoning (Choice),86.0%,0.0%,98.0%,50.0%
+,Level 3a: Causal Discovery (Binary),50.0%,70.0%,70.0%,50.0%
+,Level 3b: Counterfactual Reasoning (Binary),58.0%,63.0%,75.0%,50.0%
+minimal_assumption,Level 1: Causal QA (Extractive),0.0%,0.0%,0.0%,N/A
+,Level 2: Causal Reasoning (Choice),91.0%,90.0%,96.0%,50.0%
+,Level 3a: Causal Discovery (Binary),44.0%,46.0%,59.0%,50.0%
+,Level 3b: Counterfactual Reasoning (Binary),48.0%,3.0%,69.0%,50.0%
+temporal_reversal,Level 1: Causal QA (Extractive),N/A,N/A,N/A,N/A
+,Level 2: Causal Reasoning (Choice),81.0%,36.0%,97.0%,50.0%
+,Level 3a: Causal Discovery (Binary),50.0%,80.0%,74.0%,50.0%
+,Level 3b: Counterfactual Reasoning (Binary),61.0%,56.0%,46.0%,50.0%
+* Human Approx. comment in the footnote string only
