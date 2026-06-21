@@ -212,10 +212,11 @@ def run_batch_experiment(
     status = "done"
     try:
         for i, file_path in enumerate(json_files[completed_items:], start=completed_items):
+            actual_variant = f"binary_{variant}" if dataset == "aviation_causal_v3" else variant
             cfg = replace(
                 base_cfg,
                 derived_question_path=file_path,
-                prompt_variant=variant,
+                prompt_variant=actual_variant,
                 log_output_path=out_log_path
             )
             run_experiment(cfg, prompts_root)
@@ -256,7 +257,7 @@ def main():
         "phi4_q4ks",
         "qwen25_14b_q4km"
     ]
-    DATASETS: List[str] = ["aviation", "copa", "causalbench", "counterbench"]
+    DATASETS: List[str] = ["aviation", "copa", "causalbench", "counterbench", "aviation_causal_v3"]
     VARIANTS: List[str] = [
         "minimal_assumption", 
         "baseline", 
@@ -278,10 +279,15 @@ def main():
                 run_idx += 1
                 
                 # Configuration discovery
-                config_patterns = [
-                    f"configs/experiments/{dataset}_{model}_v*.yaml",
-                    f"configs/experiments/{dataset}_{model}.yaml"
-                ]
+                if dataset == "aviation_causal_v3":
+                    config_patterns = [
+                        f"configs/experiments/{dataset}_binary_{variant}_{model}.yaml"
+                    ]
+                else:
+                    config_patterns = [
+                        f"configs/experiments/{dataset}_{model}_v*.yaml",
+                        f"configs/experiments/{dataset}_{model}.yaml"
+                    ]
                 config_file = None
                 for pattern in config_patterns:
                     matches = glob.glob(str(project_root / pattern))
@@ -328,7 +334,10 @@ def main():
                     continue
 
                 actual_items = len(json_files)
-                out_log_name = f"{dataset}_{model}_{variant}_v1.jsonl"
+                if dataset == "aviation_causal_v3":
+                    out_log_name = f"{dataset}_binary_{variant}_{model}.jsonl"
+                else:
+                    out_log_name = f"{dataset}_{model}_{variant}_v1.jsonl"
                 out_log_path = project_root / "logs" / "runs" / out_log_name
                 
                 # Execute batch

@@ -13,7 +13,7 @@ from prompt.validator import load_and_validate_template
 from prompt.renderer import render_prompt
 from prompt.version import PROMPT_LAYER_VERSION
 from experiment.adapters import get_adapter
-from output.extractor import extract
+from experiment.adapters.extraction_utils import extract
 
 from extraction.hashing import sha256_bytes, sha256_file_bytes
 

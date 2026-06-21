@@ -1,0 +1,17 @@
+experiment_name: aviation_causal_v3_binary_baseline_phi4_q4ks
+model:
+  name: phi-4
+  file: models/gguf/phi-4-Q4_K_S.gguf
+  quantisation: Q4_K_S
+data:
+  dataset_type: aviation
+  dataset_path: datasets/raw/aviation_qa_v1.1.json
+  derived_question_path: datasets/derived/aviation_causal_v3
+prompt:
+  template_path: prompts/active/aviation_binary_baseline.txt
+sampling:
+  max_tokens: 96
+logging:
+  output_dir: logs/runs/aviation_causal_v3_binary_baseline_phi4_q4ks.jsonl
+runtime:
+  timeout_seconds: 900

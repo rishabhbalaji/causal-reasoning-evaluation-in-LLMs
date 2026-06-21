@@ -1,0 +1,84 @@
+=== Llama-3.2-3B-Instruct-Q4_K_M × binary_counterfactual_swap_llama32_3b_q4km ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 0 | Model No: 100
+4. Empty/Null Answers: 0
+5. Missing question_ids: None
+
+=== Qwen2.5-14B-Instruct-Q4_K_M × binary_minimal_assumption_qwen25_14b_q4km ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 0 | Model No: 0
+4. Empty/Null Answers: 0
+5. Missing question_ids: None
+
+=== phi-4-Q4_K_S × binary_baseline_phi4_q4ks ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 0 | Model No: 1
+4. Empty/Null Answers: 98
+5. Missing question_ids: None
+
+=== Qwen2.5-14B-Instruct-Q4_K_M × binary_temporal_reversal_qwen25_14b_q4km ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 0 | Model No: 0
+4. Empty/Null Answers: 0
+5. Missing question_ids: None
+
+=== phi-4-Q4_K_S × binary_counterfactual_swap_phi4_q4ks ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 0 | Model No: 3
+4. Empty/Null Answers: 97
+5. Missing question_ids: None
+
+=== Llama-3.2-3B-Instruct-Q4_K_M × binary_minimal_assumption_llama32_3b_q4km ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 0 | Model No: 99
+4. Empty/Null Answers: 0
+5. Missing question_ids: None
+
+=== phi-4-Q4_K_S × binary_temporal_reversal_phi4_q4ks ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 8 | Model No: 1
+4. Empty/Null Answers: 59
+5. Missing question_ids: None
+
+=== Llama-3.2-3B-Instruct-Q4_K_M × binary_baseline_llama32_3b_q4km ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 4 | Model No: 96
+4. Empty/Null Answers: 0
+5. Missing question_ids: None
+
+=== Llama-3.2-3B-Instruct-Q4_K_M × binary_temporal_reversal_llama32_3b_q4km ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 3 | Model No: 97
+4. Empty/Null Answers: 0
+5. Missing question_ids: None
+
+=== Qwen2.5-14B-Instruct-Q4_K_M × binary_baseline_qwen25_14b_q4km ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 14 | Model No: 0
+4. Empty/Null Answers: 0
+5. Missing question_ids: None
+
+=== phi-4-Q4_K_S × binary_minimal_assumption_phi4_q4ks ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 21 | Model No: 20
+4. Empty/Null Answers: 35
+5. Missing question_ids: None
+
+=== Qwen2.5-14B-Instruct-Q4_K_M × binary_counterfactual_swap_qwen25_14b_q4km ===
+1. Total log entries: 100
+2. GT Yes: 53 | GT No: 47
+3. Model Yes: 16 | Model No: 0
+4. Empty/Null Answers: 0
+5. Missing question_ids: None
+

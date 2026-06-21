@@ -1,0 +1,10 @@
+Given the following outcome described in the context, identify what sequence of decisions or events led to this result. Then answer the question.
+
+Context:
+{{CONTEXT}}
+
+Question:
+{{QUESTION}}
+
+Answer ONLY with exactly one word: Yes or No.
+Answer:

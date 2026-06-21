@@ -1,0 +1,15 @@
+experiment_name: trick_test_baseline_llama32_3b_q4km
+model:
+  name: llama-3.2-3b-instruct
+  file: models/gguf/Llama-3.2-3B-Instruct-Q4_K_M.gguf
+  quantisation: Q4_K_M
+data:
+  dataset_type: aviation
+  dataset_path: datasets/raw/aviation_qa_v1.1.json
+  derived_question_path: datasets/derived/trick_test_slice
+prompt:
+  template_path: prompts/active/aviation_binary_baseline.txt
+sampling:
+  max_tokens: 96
+logging:
+  output_dir: logs/runs/trick_test_baseline_llama32_3b_q4km.jsonl

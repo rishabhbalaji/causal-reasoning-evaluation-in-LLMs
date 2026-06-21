@@ -1,0 +1,37 @@
+Question ID                    | Baseline  | Minimal  | Counter       | Temporal
+------------------------------------------------------------------------------
+aviation1099704subq003         | C         | C        | C             | C       
+aviation119313subq023          | X         | X        | X             | X       
+aviation20001206X02324subq015  | C         | C        | C             | C       
+aviation20001207X03059subq003  | X         | X        | X             | X       
+aviation20001207X04270subq008  | C         | C        | C             | C       
+aviation20001207X04534subq004  | C         | C        | C             | C       
+aviation20001208X06125subq003  | C         | C        | C             | C       
+aviation20001208X06602subq008  | C         | C        | C             | C       
+aviation20001208X06636subq003  | X         | X        | X             | X       
+aviation20001208X08097subq004  | C         | C        | C             | C       
+aviation20001211X10368subq009  | C         | C        | C             | C       
+aviation20001212X20037subq009  | X         | X        | X             | X       
+aviation20001220X45455subq008  | C         | C        | C             | C       
+aviation20011207X02361subq003  | X         | X        | X             | X       
+aviation20030221X00250subq005  | C         | C        | C             | C       
+aviation20040408X00431subq006  | C         | C        | C             | C       
+aviation20050107X00027subq014  | C         | C        | C             | C       
+aviation20060522X00600subq023  | X         | X        | X             | X       
+aviation20061114X01672subq009  | C         | C        | C             | C       
+aviation20071004X01511subq003  | C         | C        | C             | C       
+aviation20090625X74714subq012  | C         | C        | C             | X       
+aviation20100811X41759subq006  | X         | X        | X             | X       
+aviation20110505X31752subq006  | C         | C        | C             | C       
+aviation20120523X33839subq014  | X         | X        | X             | X       
+aviation20121213X95000subq006  | C         | C        | C             | C       
+aviation20150827X40535subq015  | X         | X        | X             | X       
+aviation20151123X12442subq014  | C         | C        | C             | C       
+aviation20160330X31626subq003  | C         | C        | C             | C       
+aviation20160807X20843subq003  | C         | C        | C             | C       
+aviation20160926X03410subq015  | C         | C        | C             | C       
+aviation20201029102210subq022  | C         | C        | C             | C       
+aviation20201209102391subq005  | X         | X        | X             | X       
+aviation283645subq021          | X         | X        | X             | X       
+aviation447882subq025          | C         | C        | C             | C       
+aviation454720subq003          | X         | X        | X             | X       

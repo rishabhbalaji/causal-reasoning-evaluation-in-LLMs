@@ -1,0 +1,10 @@
+Provide a direct answer to the question using only the information given. Do not explain your reasoning.
+
+Context:
+{{CONTEXT}}
+
+Question:
+{{QUESTION}}
+
+Answer ONLY with exactly one word: Yes or No.
+Answer:

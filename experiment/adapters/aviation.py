@@ -1,7 +1,7 @@
 from typing import Dict, Any, Optional
 import re
 from experiment.metrics import normalize_text, f1_score
-
+from experiment.adapters.extraction_utils import extract_yes_no
 
 class AviationAdapter:
     """
@@ -41,34 +41,8 @@ class AviationAdapter:
     def parse_output(stdout: str) -> Optional[str]:
         if not stdout:
             return None
-
-        stdout = re.sub(r"\[end of text\].*", "", stdout, flags=re.DOTALL)
-
-        match = re.search(r"Answer:\s*", stdout)
-        if match:
-            answer_raw = stdout[match.end():].strip()
-        else:
-            answer_raw = stdout.strip()
-
-        markers = [
-            r"\n\s*\n\s*\*\*\*",
-            r"\n\s*\n\s*Context:",
-            r"\n\s*\n\s*Question:",
-            r"\n\s*\n\s*Answer:",
-            r"<\|"
-        ]
-        earliest = len(answer_raw)
-        for marker in markers:
-            m = re.search(marker, answer_raw)
-            if m and m.start() < earliest:
-                earliest = m.start()
-
-        answer_clean = answer_raw[:earliest].strip()
-
-        if "\n\n" in answer_clean:
-            answer_clean = answer_clean.split("\n\n")[0].strip()
-
-        return answer_clean if answer_clean else answer_raw.strip()
+        stripped = extract_yes_no(stdout)
+        return stripped if stripped else stdout.strip()
 
     # -------------------------
     # Evaluation

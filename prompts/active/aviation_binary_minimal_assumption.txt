@@ -1,0 +1,5 @@
+Context: {{CONTEXT}}
+
+Q: {{QUESTION}}
+Answer ONLY with exactly one word: Yes or No.
+Answer:

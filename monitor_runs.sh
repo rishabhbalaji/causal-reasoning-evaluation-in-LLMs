@@ -21,13 +21,13 @@ set -u
 #   - Set MONITOR_CHARSET=ascii for universal fallback
 
 LOG_DIR="logs/runs"
-TOTAL_RUNS=48
+TOTAL_RUNS=60
 LOGS_PER_RUN=100
 REFRESH_SECONDS="${MONITOR_REFRESH_SECONDS:-1}"
 ORIG_ARGS=("$@")
 
 MODELS=(   "llama32_3b_q4km" "phi4_q4ks" "qwen25_14b_q4km" )
-DATASETS=( "aviation" "copa" "causalbench" "counterbench" )
+DATASETS=( "aviation" "copa" "causalbench" "counterbench" "aviation_causal_v3" )
 VARIANTS=( "minimal_assumption" "baseline" "counterfactual_swap" "temporal_reversal" )
 
 # Pre-build ordered file+key lists once
@@ -36,7 +36,11 @@ for _ds in "${DATASETS[@]}"; do
   for _mo in "${MODELS[@]}"; do
     ROW_KEYS+=("${_ds}|${_mo}")
     for _va in "${VARIANTS[@]}"; do
-      ALL_FILES+=("$LOG_DIR/${_ds}_${_mo}_${_va}_v1.jsonl")
+      if [[ "$_ds" == "aviation_causal_v3" ]]; then
+        ALL_FILES+=("$LOG_DIR/${_ds}_binary_${_va}_${_mo}.jsonl")
+      else
+        ALL_FILES+=("$LOG_DIR/${_ds}_${_mo}_${_va}_v1.jsonl")
+      fi
       FILE_KEYS+=("${_ds}|${_mo}|${_va}")
     done
   done
@@ -98,11 +102,13 @@ CHR_BORDER_DOT="."
 # 34  ──────── table bottom rule
 # 35  per-model accuracy header
 # 36-40  3 model summary rows (blank line between rows)
-R_HEADER=2; R_CONTROLS=3
-R_SUMMARY=5; R_PROGRESS=6
-R_TABLE_START=10
-R_TABLE_PITCH=2
-R_MODEL_START=36
+R_HEADER=1; R_CONTROLS=1
+R_SUMMARY=2; R_PROGRESS=3
+R_TABLE_START=5
+R_TABLE_PITCH=1
+NUM_ROWS=$(( ${#DATASETS[@]} * ${#MODELS[@]} ))
+R_TABLE_END=$(( R_TABLE_START + NUM_ROWS * R_TABLE_PITCH ))
+R_MODEL_START=$(( R_TABLE_END + 2 ))
 
 declare -A METRICS       # key -> "count\tem\tcorrect\taccuracy\tstate"
 declare -A PREV_COUNTS   # stall detection: key -> count from last cycle
@@ -348,7 +354,11 @@ collect_metrics() {
     (( g_em_correct     += correct ))
 
     IFS='|' read -r ds mo va <<< "$key"
-    local file="$LOG_DIR/${ds}_${mo}_${va}_v1.jsonl"
+    if [[ "$ds" == "aviation_causal_v3" ]]; then
+      local file="$LOG_DIR/${ds}_binary_${va}_${mo}.jsonl"
+    else
+      local file="$LOG_DIR/${ds}_${mo}_${va}_v1.jsonl"
+    fi
 
     if [[ -f "$file" ]]; then
       if   (( count >= LOGS_PER_RUN )); then
@@ -508,16 +518,12 @@ draw_frame() {
   local tbar; tbar="$(repeat_char "$w" "$CHR_BORDER_RULE")"
   local dbar; dbar="$(repeat_char "$w" "$CHR_BORDER_DOT")"
   printf '\033[2J'
-  printf '\033[1;1H%s%s%s'   "$BOLD$BLUE" "$hbar" "$RESET"
-  printf '\033[4;1H%s%s%s'   "$BOLD$BLUE" "$hbar" "$RESET"
-  printf '\033[7;1H%s%s%s'   "$SLATE"     "$tbar" "$RESET"
-  printf '\033[9;1H%s%s%s'   "$SLATE"     "$dbar" "$RESET"
-  printf '\033[34;1H%s%s%s'  "$SLATE"     "$tbar" "$RESET"
-  printf '\033[8;1H%s  %-3s %-*s %-*s %-*s %-*s %-*s %-*s%s' \
+  printf '\033[5;1H%s  %-3s %-*s %-*s %-*s %-*s %-*s %-*s%s' \
     "$BOLD$SKY" "#" "$DS_W" "DATASET" "$MO_W" "MODEL" \
     "$CELL_W" "$H1" "$CELL_W" "$H2" "$CELL_W" "$H3" "$CELL_W" "$H4" \
     "$RESET"
-  printf '\033[35;1H%s%s━━ Model Health Summary ━━%s' "$BOLD" "$MINT" "$RESET"
+  printf '\033[%d;1H%s%s%s'  "$R_TABLE_END" "$SLATE" "$tbar" "$RESET"
+  printf '\033[%d;1H%s%s━━ Model Health Summary ━━%s' "$((R_MODEL_START - 1))" "$BOLD" "$MINT" "$RESET"
 }
 
 # ── update live rows — buffered, single atomic flush ─────────────────────────
@@ -543,14 +549,7 @@ update_values() {
   # Row 2 — timestamp / elapsed
   _row $R_HEADER
   OUT+="  ${BOLD}${MINT}CAUSAL ASSURANCE RUN MONITOR${RESET} ${DIM}|${RESET} ${DIM}${now}${RESET} ${DIM}| elapsed${RESET} ${BOLD}${elapsed}${RESET}"
-
-  # Row 3 — keybinds (only location)
-  _row $R_CONTROLS
-  OUT+="  [${BOLD}q${RESET}] quit  "
-  OUT+="[${BOLD}r${RESET}] refresh  "
-  OUT+="[${BOLD}s${RESET}] sort=${CYAN}${SORT_MODES[$SORT_IDX]}${RESET}  "
-  OUT+="[${BOLD}v${RESET}] view=${CYAN}${VIEW_LABELS[$VIEW_IDX]}${RESET}  "
-  OUT+="[${BOLD}+/-${RESET}] interval=${CYAN}${REFRESH_SECONDS}s${RESET}"
+  OUT+="    [${BOLD}q${RESET}] quit [${BOLD}r${RESET}] ref [${BOLD}s${RESET}] sort=${CYAN}${SORT_MODES[$SORT_IDX]}${RESET} [${BOLD}v${RESET}] view=${CYAN}${VIEW_LABELS[$VIEW_IDX]}${RESET}"
 
   # Row 5 — summary
   _row $R_SUMMARY
@@ -681,7 +680,7 @@ update_values() {
       model_color="$GREEN"
     fi
 
-    _row $(( R_MODEL_START + mi * 2 ))
+    _row $(( R_MODEL_START + mi ))
     OUT+="  ${model_color}$(printf '%-20s' "$mo")${RESET}"
     OUT+="  ${model_color}$(mini_bar "$ml" "$runs_per_model" 16)${RESET}"
     OUT+="  ${model_color}lines${RESET} ${BOLD}$(printf '%5d' $ml)${RESET}"
@@ -693,7 +692,7 @@ update_values() {
   done
 
   # Park cursor
-  OUT+=$(printf '\033[42;1H')
+  OUT+=$(printf '\033[%d;1H' "$((R_MODEL_START + 2 * ${#MODELS[@]}))")
 
   # ── atomic write ─────────────────────────────────────────────────────────
   printf '%s' "$OUT"

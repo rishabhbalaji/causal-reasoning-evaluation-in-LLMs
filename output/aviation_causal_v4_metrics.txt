@@ -1,0 +1,14 @@
+Model              | Prompt                 | N_valid | Accuracy | MCC     | Kappa  
+---------------------------------------------------------------------------
+llama32_3b_q4km    | baseline               | 30      | 0.5000   | 0.0000  | 0.0000 
+llama32_3b_q4km    | minimal_assumption     | 30      | 0.5000   | 0.0000  | 0.0000 
+llama32_3b_q4km    | counterfactual_swap    | 30      | 0.5000   | 0.0000  | 0.0000 
+llama32_3b_q4km    | temporal_reversal      | 30      | 0.5000   | 0.0000  | 0.0000 
+phi4_q4ks          | baseline               | 30      | 0.0000   | -1.0000 | -1.0000
+phi4_q4ks          | minimal_assumption     | 30      | 0.0333   | -0.9354 | -0.9333
+phi4_q4ks          | counterfactual_swap    | 30      | 0.0333   | -0.9354 | -0.9333
+phi4_q4ks          | temporal_reversal      | 30      | 0.0333   | -0.9354 | -0.9333
+qwen25_14b_q4km    | baseline               | 30      | 0.6667   | 0.4472  | 0.3333 
+qwen25_14b_q4km    | minimal_assumption     | 30      | 0.6667   | 0.4472  | 0.3333 
+qwen25_14b_q4km    | counterfactual_swap    | 30      | 0.6667   | 0.4472  | 0.3333 
+qwen25_14b_q4km    | temporal_reversal      | 30      | 0.6667   | 0.4472  | 0.3333 

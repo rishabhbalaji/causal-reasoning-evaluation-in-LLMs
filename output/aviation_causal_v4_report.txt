@@ -1,0 +1,283 @@
+Kept 30 out of 100 questions.
+
+Rejected questions:
+- aviation1415266subq018:
+  Question: Is it true that the answer to 'What steps did the flight crew take to prevent losing control?' is 'He made a three point landing'?
+  Reason: Asks for factual sequence of actions.
+
+- aviation1744709subq025:
+  Question: Is it true that the answer to 'What was the damage to the aircraft after impact?' is 'the prop struck the ground'?
+  Reason: Asks for factual description of damage.
+
+- aviation20001205X00565subq026:
+  Question: Is it true that the answer to 'What kind of damage did the aircraft sustain upon impact?' is 'buckling in the forward fuselage and firewall area, as well as jamming of the elevator controls'?
+  Reason: Asks for factual description of damage.
+
+- aviation20001206X01229subq017:
+  Question: Is it true that the answer to 'What effects did the incident have on those inside the aircraft?' is 'the pilot was not injured'?
+  Reason: Asks for factual effects/results.
+
+- aviation20001206X02074subq025:
+  Question: Is it true that the answer to 'How many injuries occurred due to loss of directional control?' is 'The certificated private pilot, the sole occupant, was not injured'?
+  Reason: Asks for factual injury counts.
+
+- aviation20001206X02324subq015:
+  Question: Is it true that the answer to 'What was the impact of the engine failure on the aircraft's electrical systems?' is 'buckling in the forward fuselage and firewall area, as well as jamming of the elevator controls'?
+  Reason: Asks for factual effects/results.
+
+- aviation20001207X02825subq017:
+  Question: Is it true that the answer to 'What effect did the incident have on the people inside the aircraft?' is 'The private pilot was not injured'?
+  Reason: Asks for factual effects/results.
+
+- aviation20001207X02890subq028:
+  Question: Is it true that the answer to 'How many injuries occurred due to loss of directional control?' is 'The airline transport certificated pilot and pilot-rated passenger received minor injuries'?
+  Reason: Asks for factual injury counts.
+
+- aviation20001207X02940subq012:
+  Question: Is it true that the answer to 'How much damage did the incident cause to the aircraft?' is 'was substantially damaged'?
+  Reason: Asks for factual description of damage.
+
+- aviation20001207X02946subq022:
+  Question: Is it true that the answer to 'How did the loss of directional control impact the passengers and crew on board the aircraft?' is 'The solo student pilot, who was practicing takeoffs and landings, reported no injuries'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20001207X03722subq015:
+  Question: Is it true that the answer to 'What kind of structural impact did the aircraft sustain?' is 'structural damage to the right wing spar and fuselage'?
+  Reason: Asks for factual description of damage.
+
+- aviation20001207X03763subq009:
+  Question: Is it true that the answer to 'What steps did the flight crew take to prevent losing control?' is 'the passenger received serious injuries'?
+  Reason: Asks for factual sequence of actions.
+
+- aviation20001208X05663subq023:
+  Question: Is it true that the answer to 'What effect did the control loss have on the people inside the aircraft?' is 'The private pilot and pilot rated passenger were not injured'?
+  Reason: Asks for factual effects/results.
+
+- aviation20001208X07850subq006:
+  Question: Is it true that the answer to 'What was the effect of the incident on the aircraft?' is 'structural damage to the right wing spar and fuselage'?
+  Reason: Asks for factual effects/results.
+
+- aviation20001211X09461subq025:
+  Question: Is it true that the answer to 'How many injuries occurred due to loss of directional control?' is 'collided with terrain'?
+  Reason: Asks for factual injury counts.
+
+- aviation20001211X09813subq006:
+  Question: Is it true that the answer to 'What was the effect of the incident on the aircraft?' is 'was destroyed during an uncontrolled descent into the Pacific Ocean'?
+  Reason: Asks for factual effects/results.
+
+- aviation20001211X10313subq006:
+  Question: Is it true that the answer to 'What steps did the flight crew take to prevent losing control?' is 'the pilot was not injured'?
+  Reason: Asks for factual sequence of actions.
+
+- aviation20001211X10577subq015:
+  Question: Is it true that the answer to 'What kind of structural impact did the aircraft sustain?' is 'was substantially damaged'?
+  Reason: Asks for factual description of damage.
+
+- aviation20001211X11599subq037:
+  Question: Is it true that the answer to 'How did the loss of directional control impact the passengers and crew on board the aircraft?' is 'was substantially damaged'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20001211X13220subq016:
+  Question: Is it true that the answer to 'How did the incident affect the passengers and crew on board the aircraft?' is 'The forward fuselage was substantially damaged'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20001212X18847subq015:
+  Question: Is it true that the answer to 'What kind of structural impact did the aircraft sustain?' is 'a strong gust moved across the field'?
+  Reason: Asks for factual description of damage.
+
+- aviation20001212X18985subq025:
+  Question: Is it true that the answer to 'What was the damage to the aircraft after impact?' is 'was substantially damaged'?
+  Reason: Asks for factual description of damage.
+
+- aviation20001212X19497subq006:
+  Question: Is it true that the answer to 'What steps did the flight crew take to prevent losing control?' is 'He made a three point landing'?
+  Reason: Asks for factual sequence of actions.
+
+- aviation20001212X20464subq027:
+  Question: Is it true that the answer to 'How many passengers or crew members sustained injuries due to the control loss?' is 'The pilot reported no injuries to himself or his two passengers'?
+  Reason: Asks for factual injury counts.
+
+- aviation20001212X20786subq016:
+  Question: Is it true that the answer to 'How did the incident affect the passengers and crew on board the aircraft?' is 'was substantially damaged'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20001212X21221subq006:
+  Question: Is it true that the answer to 'What steps did the flight crew take to prevent losing control?' is 'corrected directional control'?
+  Reason: Asks for factual sequence of actions.
+
+- aviation20001212X21331subq030:
+  Question: Is it true that the answer to 'How many passengers or crew members sustained injuries due to the control loss?' is 'The commercial pilot, the sole occupant, received minor injuries'?
+  Reason: Asks for factual injury counts.
+
+- aviation20001212X21433subq028:
+  Question: Is it true that the answer to 'How many injuries occurred due to loss of directional control?' is 'The pilot and passenger reported no injuries'?
+  Reason: Asks for factual injury counts.
+
+- aviation20001212X21780subq015:
+  Question: Is it true that the answer to 'What kind of structural impact did the aircraft sustain?' is 'The instrument rated private pilot, the sole occupant, was fatally injured'?
+  Reason: Asks for factual description of damage.
+
+- aviation20001212X21888subq017:
+  Question: Is it true that the answer to 'What effects did the incident have on those inside the aircraft?' is 'collided with terrain and was substantially damaged while landing'?
+  Reason: Asks for factual effects/results.
+
+- aviation20010514X00935subq025:
+  Question: Is it true that the answer to 'How many injuries occurred due to loss of directional control?' is 'The private pilot and one passenger were not injured'?
+  Reason: Asks for factual injury counts.
+
+- aviation20010611X01143subq003:
+  Question: Is it true that the answer to 'What was the effect of the incident on the aircraft?' is 'The private pilot and two passengers were not injured'?
+  Reason: Asks for factual effects/results.
+
+- aviation20010829X01817subq025:
+  Question: Is it true that the answer to 'How many injuries occurred due to loss of directional control?' is 'The commercial certificated pilot and one passenger were not injured'?
+  Reason: Asks for factual injury counts.
+
+- aviation20040219X00203subq030:
+  Question: Is it true that the answer to 'How many passengers or crew members sustained injuries due to the control loss?' is 'The private certificated pilot, and the one passenger, were not injured'?
+  Reason: Asks for factual injury counts.
+
+- aviation20040826X01290subq012:
+  Question: Is it true that the answer to 'How much damage did the incident cause to the aircraft?' is 'The instrument rated private pilot, the sole occupant, was fatally injured'?
+  Reason: Asks for factual description of damage.
+
+- aviation20041006X01584subq030:
+  Question: Is it true that the answer to 'How many passengers or crew members sustained injuries due to the control loss?' is 'The private pilot and pilot-rated passenger were not injured'?
+  Reason: Asks for factual injury counts.
+
+- aviation20050404X00399subq009:
+  Question: Is it true that the answer to 'What steps did the flight crew take to prevent losing control?' is 'was turning the airplane to the right to taxi to his parking spot'?
+  Reason: Asks for factual sequence of actions.
+
+- aviation20050719X01054subq012:
+  Question: Is it true that the answer to 'How much damage did the incident cause to the aircraft?' is 'damage to the helicopters tail boom, tail rotor blades, and skids'?
+  Reason: Asks for factual description of damage.
+
+- aviation20050817X01270subq021:
+  Question: Is it true that the answer to 'How many passengers or crew members sustained injuries due to the control loss?' is 'The private pilot and passenger received serious injuries'?
+  Reason: Asks for factual injury counts.
+
+- aviation20050926X01526subq012:
+  Question: Is it true that the answer to 'How much damage did the incident cause to the aircraft?' is 'the airplane continued left'?
+  Reason: Asks for factual description of damage.
+
+- aviation20060519X00594subq009:
+  Question: Is it true that the answer to 'What steps did the flight crew take to prevent losing control?' is 'The private pilot was not injured'?
+  Reason: Asks for factual sequence of actions.
+
+- aviation20060522X00600subq023:
+  Question: Is it true that the answer to 'How did the crewâ€™s response affect the aircraft after losing power?' is 'the failure of the instructor pilot to follow the cautions in the helicopter's flight manual resulted in the loss of power'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20061106X01612subq031:
+  Question: Is it true that the answer to 'How did the loss of control affect the passengers and crew on board the aircraft?' is 'was substantially damaged'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20070907X01325subq025:
+  Question: Is it true that the answer to 'How did the loss of directional control impact the passengers and crew on board the aircraft?' is 'the aircraft's right wing struck the ground during takeoff'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20070908X01329subq022:
+  Question: Is it true that the answer to 'How did the loss of directional control impact the passengers and crew on board the aircraft?' is 'The private pilot and pilot rated passenger were not injured'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20070926X01451subq003:
+  Question: Is it true that the answer to 'What was the effect of the incident on the aircraft?' is 'was destroyed during collision with trees and a postcrash fire after takeoff'?
+  Reason: Asks for factual effects/results.
+
+- aviation20080319X00330subq026:
+  Question: Is it true that the answer to 'What effect did the control loss have on the people inside the aircraft?' is 'The certificated private pilot sustained serious injuries'?
+  Reason: Asks for factual effects/results.
+
+- aviation20080626X00918subq040:
+  Question: Is it true that the answer to 'How many injuries occurred due to loss of directional control?' is 'she 'pulled the nose up too soon' during takeoff'?
+  Reason: Asks for factual injury counts.
+
+- aviation20080828X01352subq009:
+  Question: Is it true that the answer to 'What steps did the crew take while the aircraft was accelerating on the runway?' is 'he aborted the takeoff'?
+  Reason: Asks for factual sequence of actions.
+
+- aviation20081020X40333subq009:
+  Question: Is it true that the answer to 'What steps did the flight crew take to prevent losing control?' is 'The pilot applied right rudder and left brake'?
+  Reason: Asks for factual sequence of actions.
+
+- aviation20081029X01756subq003:
+  Question: Is it true that the answer to 'What was the effect of the incident on the aircraft?' is 'The solo student pilot, who was practicing takeoffs and landings, reported no injuries'?
+  Reason: Asks for factual effects/results.
+
+- aviation20090513X30919subq037:
+  Question: Is it true that the answer to 'How did the loss of directional control impact the passengers and crew on board the aircraft?' is 'The commercial pilot, the sole occupant, sustained serious injuries'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20090519X20324subq002:
+  Question: Is it true that the answer to 'How was the aircraft affected by the incident?' is 'experienced an in-flight fire during landing approach'?
+  Reason: Asks for factual effects/results.
+
+- aviation20090625X74714subq012:
+  Question: Is it true that the answer to 'What was the aircraft's response to the crew's efforts to regain control?' is 'The airplane then overran the end of the runway'?
+  Reason: Asks for factual state or description.
+
+- aviation20100316X73912subq018:
+  Question: Is it true that the answer to 'What kind of structural impact did the aircraft sustain?' is 'damage to the right main gear, right and left wings, and the rear engine propeller'?
+  Reason: Asks for factual description of damage.
+
+- aviation20100804X02630subq017:
+  Question: Is it true that the answer to 'What effects did the incident have on those inside the aircraft?' is 'The commercial pilot, the sole occupant, was seriously injured'?
+  Reason: Asks for factual effects/results.
+
+- aviation20110103X42941subq016:
+  Question: Is it true that the answer to 'How did the incident affect the passengers and crew on board the aircraft?' is 'shifting and gusting winds'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20110719X03707subq030:
+  Question: Is it true that the answer to 'How many passengers or crew members sustained injuries due to the control loss?' is 'experienced an in-flight fire during landing approach'?
+  Reason: Asks for factual injury counts.
+
+- aviation20130620X71043subq006:
+  Question: Is it true that the answer to 'What was the effect of the incident on the aircraft?' is 'METAL PROTRUDING BELOW THE STABILIZER'?
+  Reason: Asks for factual effects/results.
+
+- aviation20131114X31956subq018:
+  Question: Is it true that the answer to 'What kind of structural impact did the aircraft sustain?' is 'He applied full power, retracted the flaps, and set the mixture control to full rich'?
+  Reason: Asks for factual description of damage.
+
+- aviation20150522X44142subq017:
+  Question: Is it true that the answer to 'What effects did the incident have on those inside the aircraft?' is 'The airplane was substantially damaged'?
+  Reason: Asks for factual effects/results.
+
+- aviation20150827X40535subq015:
+  Question: Is it true that the answer to 'What was the impact of the engine failure on the aircraft's electrical systems?' is 'the engine would not respond'?
+  Reason: Asks for factual effects/results.
+
+- aviation20160906X15846subq009:
+  Question: Is it true that the answer to 'What steps did the flight crew take to prevent losing control?' is 'applied rudder, slowly lowered the tailwheel to the ground, and applied pressure to both wheel brakes'?
+  Reason: Asks for factual sequence of actions.
+
+- aviation20170320X00003subq038:
+  Question: Is it true that the answer to 'What effect did the control loss have on the people inside the aircraft?' is 'The airline transport pilot was not injured.'?
+  Reason: Asks for factual effects/results.
+
+- aviation20181119X93520subq028:
+  Question: Is it true that the answer to 'How many injuries occurred due to loss of directional control?' is 'The private pilot and two passengers were not injured'?
+  Reason: Asks for factual injury counts.
+
+- aviation20190425X83902subq016:
+  Question: Is it true that the answer to 'How did the incident affect the passengers and crew on board the aircraft?' is 'WE HAD DEPARTED RWY 10L INSTEAD OF RWY 10R'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20190916X44957subq026:
+  Question: Is it true that the answer to 'What effect did the control loss have on the people inside the aircraft?' is '1 passenger was seriously injured'?
+  Reason: Asks for factual effects/results.
+
+- aviation20200206X90234subq016:
+  Question: Is it true that the answer to 'How did the incident affect the passengers and crew on board the aircraft?' is 'The pilot and 2 passengers sustained fatal injuries'?
+  Reason: Asks about factual effects/impacts rather than causes.
+
+- aviation20201029102210subq022:
+  Question: Is it true that the answer to 'What condition affected the aircraft's ability to stop during landing?' is 'was destroyed during collision with trees and a postcrash fire after takeoff'?
+  Reason: Asks for factual condition affecting rather than explicit cause.
+
+- aviation674045subq030:
+  Question: Is it true that the answer to 'What kind of structural impact did the aircraft sustain?' is 'METAL PROTRUDING BELOW THE STABILIZER'?
+  Reason: Asks for factual description of damage.
+

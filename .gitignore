@@ -56,17 +56,15 @@ models/
 *.swp
 *.tmp
 
-# Tree dumps
+# Tree dumps and sandbox/scratch outputs
 tree.md
-tree_top.mdoutput.md
-output.txt
-summary.md
-output.md
-output.txt
 tree_top.md
 summary.md
 output.md
 output.txt
+out.txt
+out2.txt
+*.log
 
 .gemini/
 build/
@@ -74,3 +72,6 @@ logs/runs/*.jsonl
 logs/dummy.jsonl
 logs/failed/
 .vscode/
+node_modules
+*:Zone.Identifier
+*Zone.Identifier

@@ -96,7 +96,7 @@ def main():
     prompts_root = project_root / "prompts" / "active"
 
     # Get sorted list of .json files
-    json_files = sorted(list(derived_dir.glob("*.json")))
+    json_files = sorted([f for f in derived_dir.glob("*.json") if f.name != "inverted_questions.json" and f.name != "causal_audit.json"])
     total_items = len(json_files)
 
     if total_items == 0:
@@ -131,6 +131,8 @@ def main():
             
         except Exception as e:
             failed += 1
+            import traceback
+            traceback.print_exc()
             print(f"[{i}/{total_items}] {item_id} — FAILED: {e}")
 
     # Final summary
